@@ -98,10 +98,10 @@ candidats:
   - programme: attal-renaissance
     annonce:
       texte: >-
-        « Toutes les propositions que nous formulerons durant la campagne seront financées » ; « 150 milliards d'euros
-        d'économies, dont les deux tiers sur les dépenses sociales, avec un retour du déficit public sous les 3 % du PIB
-        avant la fin du mandat » (23 septembre 2026). Aucune hausse d'impôt. Pas de coût total publié.
-      source: https://attalpresident.fr/actualites/gabriel-attal-presente-un-plan-de-desendettement-et-un-messmer-ii-pour-sortir-des-dependances-francaises
+        Programme du 2 décembre 2026 : « Un plan de 150 Mds€ d’économies sur le quinquennat, avec un frein d’urgence de
+        20 Mds€ dès l'été 2027 », déficit sous 3 % du PIB avant 2032, équilibre en 2037, aucune hausse d'impôts. Suppression
+        de la CSG sur les 3 000 premiers euros de salaire : « environ 40 milliards d'euros ». Pas de coût total publié.
+      source: https://doc.attal.app/programme.pdf
     references:
       - auteur: Institut Montaigne
         objet: "programme d'Ensemble pour la République (Renaissance, MoDem, Horizons), législatives 2024"
@@ -126,9 +126,10 @@ candidats:
     ecarts: >-
       Les références portent sur d'autres programmes et un autre candidat (Emmanuel Macron en 2022, la coalition
       Ensemble en 2024). L'essentiel de notre montant vient d'une mesure de 2026 absente de ces programmes : la
-      suppression de la part salariale de la cotisation vieillesse (« équivalent d'un 13ᵉ mois », environ 41 Md€ par
-      an). L'enveloppe de 120 à 150 Md€ d'économies, sans mesures détaillées, n'est pas comptée, faute de mesure à
-      chiffrer. Les soldes positifs de l'IFRAP (+27 Md€ en 2022, +4 Md€ en 2024) incluent des recettes et économies
+      suppression de la CSG sur les 3 000 premiers euros de chaque salaire (environ 71 Md€ par an en 2032 ; le
+      candidat annonce 40 Md€, montant que son programme rattache aussi aux seuls salaires inférieurs à 3 000 €). Le plan
+      de 150 Md€ d'économies n'est compté que pour ses lignes à levier identifiable (16 Md€).
+      Les soldes positifs de l'IFRAP (+27 Md€ en 2022, +4 Md€ en 2024) incluent des recettes et économies
       liées à la reprise de l'activité (2022), effets que nous ne comptons pas. Ces références sont en euros de 2022
       ou 2024 ou à l'horizon 2027, le nôtre en euros 2032.
   - programme: philippe-horizons

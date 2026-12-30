@@ -504,6 +504,25 @@ leviers:
       '2030': 1.0
       '2031': 1.0
       '2032': 1.0
+  - id: suppression-3000-euros
+    libelle: La supprimer sur les 3 000 premiers euros de chaque salaire (jusqu'à 270 € nets par mois)
+    effet:
+      central: -70.92
+      bas: -80.72
+      haut: -29.4
+    reprend:
+    - attal-renaissance/droit-au-brut-csg-3000-euros
+    calcul: Chiffrage Attal repris (franchise pour tous les salariés, nette du retour d'impôt sur le revenu). Le candidat
+      annonce environ 40 Md€, montant que son programme rattache aussi aux seuls salaires inférieurs à 3 000 €.
+    candidats:
+    - attal-renaissance
+    montee:
+      '2027': 0.5
+      '2028': 1.0
+      '2029': 1.0
+      '2030': 1.0
+      '2031': 1.0
+      '2032': 1.0
   - id: baisse-salaires
     libelle: La baisser sur les salaires ou les revenus d'activité (environ 15 Md€ rendus)
     effet:
@@ -565,25 +584,22 @@ leviers:
   axe: prelevements
   options:
   - id: baisse-forte
-    libelle: Les baisser fortement (plus de 40 Md€ ; gains annoncés de 200 à 400 € nets par mois)
+    libelle: Les baisser fortement (environ 90 Md€ ; gain annoncé de près de 400 € nets par mois)
     effet:
-      central: -40.91
-      bas: -89.87
-      haut: -39.7
+      central: -89.68
+      bas: -91.81
+      haut: -72.99
     reprend:
-    - attal-renaissance/droit-au-brut-13e-mois
     - lisnard-nouvelle-energie/cotisations-salaires-120md
-    calcul: Chiffrage Attal repris (« droit au brut »). [Recalé le 2026-09-29 sur le chiffrage de attal-renaissance.] [Recalé
-      le 2026-11-02 sur le chiffrage de attal-renaissance.]
+    calcul: Chiffrage Lisnard repris (120 Md€ rendus aux actifs, moins la baisse de CSG comptée à part).
     candidats:
-    - attal-renaissance
     - lisnard-nouvelle-energie
     montee:
       '2027': 0.0
-      '2028': 1.0
-      '2029': 1.0
-      '2030': 1.0
-      '2031': 1.0
+      '2028': 0.2
+      '2029': 0.4
+      '2030': 0.6
+      '2031': 0.8
       '2032': 1.0
   - id: baisse-15-md
     libelle: Les baisser d'environ 15 Md€ (gain annoncé d'environ 500 € nets par an au salaire médian)
@@ -2306,12 +2322,15 @@ leviers:
     unite: Md€
     md_par_unite: 1
     positions:
+      attal-renaissance: 0.22
       melenchon-lfi: 69.69
       tondelier-ecologistes: 7.52
       le-pen-rn: -1.19
       zemmour-reconquete: -0.75
       villepin-france-humaniste: 5.4
     reprend:
+      attal-renaissance:
+      - assistants-medicaux-20000
       melenchon-lfi:
       - cent-pour-cent-secu
       - protections-periodiques-gratuites
@@ -2347,11 +2366,15 @@ leviers:
     unite: Md€
     md_par_unite: 1
     positions:
+      attal-renaissance: 4.1
       melenchon-lfi: 23.26
       philippe-horizons: 1.5
       glucksmann-place-publique: 4.49
       villepin-france-humaniste: 0.16
     reprend:
+      attal-renaissance:
+      - defense-3-pct-pib-2032
+      - service-civique-obligatoire-un-mois
       melenchon-lfi:
       - conscription-citoyenne
       philippe-horizons:
@@ -2381,7 +2404,7 @@ leviers:
       melenchon-lfi: 3.0
       tondelier-ecologistes: 3.38
       glucksmann-place-publique: 1.0
-      attal-renaissance: 0.09
+      attal-renaissance: 0.54
       zemmour-reconquete: -0.06
     reprend:
       villepin-france-humaniste:
@@ -2396,6 +2419,7 @@ leviers:
       - plan-violences-sexistes-1-md
       attal-renaissance:
       - justice-3000-magistrats-prisons
+      - retention-3000-places
       zemmour-reconquete:
       - aide-juridictionnelle-francais
 - id: education
@@ -2414,12 +2438,15 @@ leviers:
     unite: Md€
     md_par_unite: 1
     positions:
+      attal-renaissance: 1.56
       melenchon-lfi: 33.9
       tondelier-ecologistes: -2.26
       retailleau-lr: -0.88
       le-pen-rn: -0.12
       zemmour-reconquete: -0.12
     reprend:
+      attal-renaissance:
+      - creches-90000-places
       melenchon-lfi:
       - petite-enfance-500000-places
       - gratuite-ecole-cantine
@@ -2500,7 +2527,7 @@ leviers:
     unite: Md€
     md_par_unite: 1
     positions:
-      attal-renaissance: 10.0
+      attal-renaissance: 7.69
       melenchon-lfi: 2.74
       philippe-horizons: 3.41
       retailleau-lr: 1.6

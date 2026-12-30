@@ -47,6 +47,12 @@ de programme dit, dans `statut_candidature`, la date et la source de la déclara
    - **Enveloppe globale** (« 100 Md€ d'économies », sans périmètre) : ce n'est pas une mesure. `central` = la
      part documentée par des mesures identifiables et chiffrées par ailleurs dans le programme (sans double compte,
      donc souvent 0), `haut` = montant annoncé, `bas` = 0. La différence est l'écart d'affichage.
+     Un **tableau qui répartit l'enveloppe par poste** ne change rien à lui seul : une ligne ne compte que si elle
+     désigne un levier identifiable (une règle de droit, un taux, un nombre de postes, une durée, un organisme ou un
+     dispositif supprimé). « Année blanche sur les prestations sociales » ou « suppression de 100 000 postes »
+     comptent, avec notre chiffrage ; « améliorer l'efficacité de la dépense de santé, 15 Md€ » nomme un domaine et
+     un montant, pas un levier : la ligne reste dans la borne haute de l'enveloppe. Un gel de crédits que la loi
+     n'indexe pas (budget de l'État, dotations) vaut zéro par rapport à la référence, sans hausse automatique.
    - **Économie ciblée sur un périmètre nommé** (« −20 % sur les agences », « 50 Md€ d'aides aux entreprises en
      moins ») : c'est une mesure, chiffrée comme si elle était appliquée, symétriquement aux dépenses promises.
      `central` = montant annoncé, **plafonné** par le budget réel du périmètre visé (source à l'appui) et par ce que

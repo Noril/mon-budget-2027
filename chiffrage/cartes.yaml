@@ -539,7 +539,7 @@ cartes:
     levier: csg
     texte: "Sur la fiche de paie, la CSG pèse lourd. On la baisse sur les salaires, pour environ 15 Md€ ?"
     gauche: {libelle: "CSG inchangée", option: inchangee, suite: csg-progressive}
-    droite: {libelle: "Baisser sur les salaires", option: baisse-salaires, suite: csg-suppression}
+    droite: {libelle: "Baisser sur les salaires", option: baisse-salaires, suite: csg-3000-euros}
   - id: csg-progressive
     suite_seulement: true
     personnage: directeur-budget
@@ -547,12 +547,19 @@ cartes:
     texte: "Un point de CSG sur tous les revenus rapporte environ 18 Md€. On la rend progressive et on la relève d'un point ?"
     gauche: {libelle: "CSG inchangée", option: inchangee}
     droite: {libelle: "Progressive, +1 point", option: hausse-progressive}
+  - id: csg-3000-euros
+    suite_seulement: true
+    personnage: patronne-pme
+    levier: csg
+    texte: "Et la supprimer sur les 3 000 premiers euros de chaque salaire ? Jusqu'à 270 € nets de plus par mois, environ 71 Md€ par an."
+    gauche: {libelle: "Baisse d'environ 15 Md€", option: baisse-salaires}
+    droite: {libelle: "Supprimer jusqu'à 3 000 €", option: suppression-3000-euros, suite: csg-suppression}
   - id: csg-suppression
     suite_seulement: true
     personnage: syndicaliste
     levier: csg
     texte: "Et la supprimer sur tous les revenus d'activité ? Plus de 100 Md€ rendus aux actifs."
-    gauche: {libelle: "Baisse d'environ 15 Md€", option: baisse-salaires}
+    gauche: {libelle: "Seulement jusqu'à 3 000 €", option: suppression-3000-euros}
     droite: {libelle: "Suppression sur l'activité", option: suppression-activite}
 
   # 19. Transition écologique (curseur)
@@ -724,11 +731,11 @@ cartes:
     droite: {libelle: "Baisse d'environ 15 Md€", option: baisse-15-md, suite: cotisations-salaries-baisse-forte}
   - id: cotisations-salaries-baisse-forte
     suite_seulement: true
-    personnage: etudiante
+    personnage: patronne-pme
     levier: cotisations-salaries
-    texte: "Aller jusqu'à 200 à 400 € nets de plus par mois, comme certains le proposent ? Plus de 40 Md€ par an."
+    texte: "Aller jusqu'à près de 400 € nets de plus par mois, comme certains le proposent ? Environ 90 Md€ par an."
     gauche: {libelle: "Baisse d'environ 15 Md€", option: baisse-15-md}
-    droite: {libelle: "Baisse forte (plus de 40 Md€)", option: baisse-forte}
+    droite: {libelle: "Baisse forte (environ 90 Md€)", option: baisse-forte}
 
   # 26. Revenus du capital
   - id: revenus-capital
