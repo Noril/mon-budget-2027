@@ -65,17 +65,17 @@
     avec crédit à l'OTAN (section « Sources et licences » du tableau de bord) ; tout usage commercial exclu.
 
 - id: armees-militaires-carriere-contrat
-  titre: Évolution de la répartition des militaires de carrière et sous contrat par armée, sur 24 ans
+  titre: Évolution de la répartition des militaires de carrière et sous contrat par armée, sur 25 ans
   producteur: Ministère des Armées (SGA, Observatoire social de la défense)
-  doc: https://www.data.gouv.fr/datasets/evolution-de-la-repartition-des-militaires-de-carriere-et-sous-contrat-sur-24-ans
+  doc: https://www.data.gouv.fr/datasets/evolution-de-la-repartition-des-militaires-de-carriere-et-sous-contrat-sur-25-ans
   acces:
     mode: fichier
-    urls: [https://static.data.gouv.fr/resources/evolution-de-la-repartition-des-militaires-de-carriere-et-sous-contrat-sur-24-ans/20251003-080950/0-maj2025-evolution-de-la-repartition-des-militaires-de-carriere-et-sous-contrat-par-armee-sur-24-ans.xls]
+    urls: [https://static.data.gouv.fr/resources/evolution-de-la-repartition-des-militaires-de-carriere-et-sous-contrat-sur-25-ans/20261105-134046/histo-pm-evolution-de-la-repartition-des-militaires-de-carriere-et-sous-contrat-par-armee-sur-25-ans-05112026.xls]
     format: XLS (Excel 97), un onglet, effectifs en ETPT par année, catégorie, armée et statut
     auth: aucune
   licence: Licence Ouverte 1.0 (fr-lo)
   maille: [france]
-  millesime: annuel (bilan social, mise à jour en octobre pour l'année N-1 ; édition 2025 couvrant 2001-2024)
+  millesime: annuel (bilan social, mise à jour en octobre pour l'année N-1 ; édition 2026 couvrant 2001-2025)
   fraicheur_max_jours: 450
   domaines: [defense]
   normalisation: armees_effectifs

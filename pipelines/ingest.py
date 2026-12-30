@@ -11,6 +11,7 @@ import argparse
 import shutil
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 import duckdb
 
@@ -68,8 +69,41 @@ def ingerer(source: dict, force: bool = False) -> dict:
     return manifeste
 
 
-def controler(source: dict, lignes: int, colonnes: set[str], manifeste: dict, lignes_avant: int | None) -> list[str]:
-    """Renvoie les alertes non bloquantes ; lève ControleEchoue si un contrôle bloque."""
+def lignes_par_periode(parquet: Path) -> dict[str, int]:
+    """Nombre de lignes par TIME_PERIOD ; vide si la source n'a pas cette colonne."""
+    if "TIME_PERIOD" not in {c[0] for c in duckdb.sql(f"DESCRIBE SELECT * FROM read_parquet('{parquet}')").fetchall()}:
+        return {}
+    return dict(duckdb.sql(f"SELECT CAST(TIME_PERIOD AS VARCHAR), count(*) FROM read_parquet('{parquet}') GROUP BY 1").fetchall())
+
+
+def nouveau_millesime(avant: dict[str, int], apres: dict[str, int]) -> list[str]:
+    """Périodes ajoutées si elles seules expliquent la variation, sinon liste vide.
+
+    Il faut que les nouvelles périodes soient postérieures à toutes les anciennes, que chaque ancienne période garde
+    son nombre de lignes à 20 % près, et qu'aucune nouvelle période ne soit plus de 20 % plus fournie que la plus
+    fournie des anciennes (des lignes en double, par exemple).
+    """
+    nouvelles = sorted(set(apres) - set(avant))
+    if not avant or not nouvelles or nouvelles[0] <= max(avant):
+        return []
+    if any(abs(apres.get(p, 0) - n) / n > 0.2 for p, n in avant.items()):
+        return []
+    if any(apres[p] > 1.2 * max(avant.values()) for p in nouvelles):
+        return []
+    return nouvelles
+
+
+def controler(
+    source: dict,
+    lignes: int,
+    colonnes: set[str],
+    manifeste: dict,
+    lignes_avant: int | None,
+    millesimes: list[str] | None = None,
+) -> list[str]:
+    """Renvoie les alertes non bloquantes ; lève ControleEchoue si un contrôle bloque.
+
+    `millesimes` : périodes ajoutées qui expliquent à elles seules la variation du nombre de lignes."""
     alertes = []
     controles = source.get("controles", {})
     if manquantes := set(controles.get("colonnes", [])) - colonnes:
@@ -77,7 +111,10 @@ def controler(source: dict, lignes: int, colonnes: set[str], manifeste: dict, li
     if lignes < controles.get("lignes_min", 0):
         raise ControleEchoue(f"{source['id']} : {lignes} lignes, minimum attendu {controles['lignes_min']}")
     if lignes_avant and abs(lignes - lignes_avant) / lignes_avant > 0.2:
-        raise ControleEchoue(f"{source['id']} : {lignes} lignes contre {lignes_avant} à l'ingestion précédente (écart > 20 %)")
+        ecart = f"{source['id']} : {lignes} lignes contre {lignes_avant} à l'ingestion précédente (écart > 20 %)"
+        if not millesimes:
+            raise ControleEchoue(ecart)
+        alertes.append(f"{ecart}, expliqué par le nouveau millésime {', '.join(millesimes)}")
     modifie = manifeste["producteur"].get("modifie_le")
     if modifie and "fraicheur_max_jours" in source:
         date = datetime.fromisoformat(modifie)
@@ -99,8 +136,9 @@ def normaliser_et_controler(source: dict, manifeste: dict) -> list[str]:
     lignes = next(iter(duckdb.sql(f"SELECT count(*) FROM read_parquet('{provisoire}')").fetchall()), None)[0]
     colonnes = {c[0] for c in duckdb.sql(f"DESCRIBE SELECT * FROM read_parquet('{provisoire}')").fetchall()}
     lignes_avant = avant["lignes"] if avant and avant["recupere_le"] != manifeste["recupere_le"] else None
+    millesimes = nouveau_millesime(lignes_par_periode(sortie), lignes_par_periode(provisoire)) if lignes_avant and sortie.exists() else []
     try:
-        alertes = controler(source, lignes, colonnes, manifeste, lignes_avant)
+        alertes = controler(source, lignes, colonnes, manifeste, lignes_avant, millesimes)
     except ControleEchoue:
         provisoire.unlink()
         raise

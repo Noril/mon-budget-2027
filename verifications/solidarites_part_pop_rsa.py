@@ -1,7 +1,7 @@
 """Recalcul indépendant de solidarites.part_pop_rsa.
 
 Numérateur : personnes couvertes par la RSA (CAF, décembre de chaque année).
-Dénominateur : population municipale 2023 (populations de référence INSEE), fixe pour toutes les années.
+Dénominateur : population municipale 2025 (populations de référence INSEE), fixe pour toutes les années.
 """
 
 from __future__ import annotations
