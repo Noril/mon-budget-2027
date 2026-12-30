@@ -8,7 +8,7 @@ formule: indicateurs/numerique/ia_generative_particuliers.sql
 format: "{:.1f} %"
 limites: >
   Déclaratif (enquête TIC auprès des ménages, 16 à 74 ans) ; tout usage, privé, professionnel ou scolaire, sans
-  mesure de fréquence. Première collecte en 2025 : pas encore d'évolution.
+  mesure de fréquence. Première collecte en 2025 : deux points seulement (2025 et 2026).
 construction: >
   Eurostat isoc_ai_iaiu, lignes ind_type = IND_TOTAL, indic_is = I_IUAI, unit = PC_IND (en % de tous les
   particuliers, pas des seuls internautes). Valeur = OBS_VALUE telle que publiée, lignes vides exclues. Période =

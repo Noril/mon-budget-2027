@@ -56,24 +56,24 @@
   statut: actif
 
 - id: insee-populations-reference
-  titre: Populations de référence 2023
+  titre: Populations de référence 2025
   producteur: INSEE
-  doc: https://www.insee.fr/fr/statistiques/8681011
+  doc: https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_POPULATIONS_REFERENCE
   acces:
     mode: fichier
-    urls: [https://api.insee.fr/melodi/file/DS_POPULATIONS_REFERENCE/DS_POPULATIONS_REFERENCE_2023_CSV_FR]
+    urls: [https://api.insee.fr/melodi/file/DS_POPULATIONS_REFERENCE/DS_POPULATIONS_REFERENCE_2025_CSV_FR]
     motif: "*_data.csv"
     auth: aucune
   licence: Licence Ouverte 2.0
   maille: [commune, departement, region, france]
-  millesime: annuel (population au 1er janvier 2023, limites au 1er janvier 2025)
+  millesime: annuel (population au 1er janvier 2025, limites au 1er janvier 2026)
   fraicheur_max_jours: 400
   domaines: [transverse]
   controles:
     lignes_min: 100000
     colonnes: [GEO, GEO_OBJECT, POPREF_MEASURE, TIME_PERIOD, OBS_VALUE]
   statut: actif
-  notes: Format long Melodi ; POPREF_MEASURE = PMUN (municipale), PCAP (comptée à part), PTOT.
+  notes: Format long Melodi ; POPREF_MEASURE = PMUN (municipale), PCAP (comptée à part), PTOT. L'identifiant du fichier change à chaque millésime (décembre).
 
 - id: insee-estimations-population
   titre: Estimations de population au 1er janvier, par département, région et France (1975-2026)

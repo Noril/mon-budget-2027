@@ -1,4 +1,4 @@
--- Part de la population couverte par la prime d'activité (personnes des foyers allocataires CAF en décembre / population municipale 2023).
+-- Part de la population couverte par la prime d'activité (personnes des foyers allocataires CAF en décembre / population municipale 2025).
 -- Les lignes multiples d'un même mois et département sont additionnées. France = départements ayant une population de référence.
 WITH caf AS (
     SELECT CAST(year(dtreffre) AS VARCHAR) AS periode, numdep, sum(indnbp_ppa) AS couverts
