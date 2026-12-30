@@ -1,10 +1,17 @@
-# Programme Gabriel Attal (Renaissance) — citations verbatim (phase 1) et chiffrage (phase 2).
+# Programme Gabriel Attal (Renaissance) : citations verbatim (phase 1) et chiffrage (phase 2).
 id: attal-renaissance
 candidat: Gabriel Attal
 parti: Renaissance
-statut_candidature: déclaré le 23 mai 2026 (Mur-de-Barrez, Aveyron) ; premier meeting régional à Lyon le 10 octobre 2026
-date_collecte: '2026-10-11'
+statut_candidature: déclaré le 23 mai 2026 (Mur-de-Barrez, Aveyron) ; programme présenté le 2 décembre 2026 ; candidature
+  maintenue mi-décembre 2026, sans primaire de la droite et du centre (site de campagne)
+date_collecte: '2026-12-30'
 sources:
+- titre: Programme « Prenons un temps d’avance » (72 pages, 74 engagements)
+  url: https://doc.attal.app/programme.pdf
+  date: '2026-12-02'
+- titre: attalpresident.fr, fiches du programme (224 fiches mesures relues)
+  url: https://attalpresident.fr/programme/mesures/droit-au-brut
+  date: consulté le 2026-12-30
 - titre: attalpresident.fr, Mes engagements (chantiers capitaux et dettes à résorber)
   url: https://attalpresident.fr/programme
   date: consulté le 2026-09-29
@@ -67,63 +74,53 @@ sources:
   date: '2026-10-11'
 annonce_candidat:
   cout_md: null
-  financement_md: null
-  texte: '« Toutes les propositions que nous formulerons durant la campagne seront financées » (site, Dette de l''État). Trajectoire
-    : « 150 milliards d’euros d’économies, dont les deux tiers sur les dépenses sociales, avec un retour du déficit public
-    sous les 3 % du PIB avant la fin du mandat, un équilibre des comptes sociaux en 2032 et un retour à l’équilibre de l’ensemble
-    des finances publiques en 2037 » (23 sept. 2026) ; « 120 milliards d’euros d’économies durant les cinq premières années
-    » (LCI, 25 août 2026). Aucune hausse d''impôt. Coût revendiqué de la hausse des salaires enseignants : 2,5 à 3 Md€. Le Parisien (4 oct. 2026,
-    compte rendu du site) : « dès son arrivée à l’Élysée, Gabriel Attal sera en mesure d’actionner un frein d’urgence budgétaire
-    de 15 milliards d’euros pour éviter une crise de la dette. Il mettra ensuite en œuvre son vaste plan de 150 milliards d’euros
-    d’économies » (le frein d''urgence est une étape de cette enveloppe, sans poste détaillé).'
-  url: https://attalpresident.fr/actualites/gabriel-attal-presente-un-plan-de-desendettement-et-un-messmer-ii-pour-sortir-des-dependances-francaises
-notes: 'Programme en construction : six pages thématiques sur attalpresident.fr et environ 75 comptes rendus d''entretiens
-  et de déplacements (mai-septembre 2026), tous récupérés. Les comptes rendus du site sont rédigés par la campagne (citations
-  du candidat entre guillemets, le reste paraphrasé par l''équipe). Deux mesures ne sont connues que par le comparateur IFRAP (défiscalisation des heures supplémentaires, 2 Md€
-  de baisse d''impôts) : source primaire introuvable (passe sources du 29 septembre 2026, recherche du 30 septembre 2026
-  sur les 136 pages du site de campagne et dans la presse), toutes deux non chiffrables. Deux détails IFRAP (abondement
-  familial du compte bébé, objectif de 400 000 logements) sont signalés comme tels et n''entrent dans aucun montant.
-  Grand meeting à Lyon le 10 octobre 2026 : nouvelles mesures probables. Phase 2 (29 septembre 2026) : chiffrage à droit constant
-  (chiffrage/REFERENCE.md) avec les barèmes communs ; mesures non budgétaires préfixées NON_BUDGETAIRE. L''enveloppe de 120
-  à 150 Md€ ne porte que l''écart d''affichage (règle 6) ; le « droit au brut » est chiffré brut, son financement annoncé
-  par des économies sociales étant compté dans les lignes d''économies. Veille du 29 septembre au 11 octobre 2026 : meeting
-  de Lyon (10 octobre, « pacte pour la jeunesse ») et comptes rendus du site relus ; la plupart des annonces reprennent des
-  mesures déjà présentes (hausse de 200 à 500 € net des enseignants en milieu de carrière, moins d''élèves par classe, certificat
-  d''études, brevet obligatoire, système universel sans âge légal, compte retraite de 1 000 € à la naissance, fléchage de 50
-  % de l''intéressement vers l''épargne retraite, règle d''or). Ajouts non chiffrables : adaptation au climat de tous les établissements
-  scolaires en cinq ans, engagement civique d''un mois avant 25 ans. Pistes non retenues faute de paramètres : « double règle
-  d''or » (équilibre et dépenses d''avenir), loi de programmation du logement sur cinq ans (Batimat, 28 septembre), donations
-  facilitées aux petits-enfants et petits-neveux (AFER, 29 septembre), « révolution du temps scolaire » (sport et culture
-  à partir de 15 h), justice des mineurs. PLF 2027 (présenté le 1er octobre) : « Ce budget n’est pas celui que nous souhaitons,
-  mais la France doit adopter un budget pour sécuriser nos services publics » (site de campagne, compte rendu du Parisien,
-  4 octobre) ; « Si des mesures avec lesquelles nous sommes en désaccord sont adoptées, je reviendrai dessus si je suis élu
-  président de la République. » (CNEWS, 30 septembre), sans liste des mesures visées.'
+  financement_md: 150
+  texte: 'Programme du 2 décembre 2026 (p. 20-21) : « Un plan de 150 Mds€ d’économies sur le quinquennat, avec un frein d’urgence
+    de 20 Mds€ dès l''été 2027 », déficit sous 3 % du PIB avant 2032, équilibre en 2037. Tableau publié : été 2027, 20 Md€
+    (gel des enveloppes 17, arrêts maladie et transports sanitaires 3) ; budget 2028, 32 Md€ (État et opérateurs 10, prestations
+    sociales 8, santé 5, collectivités 5, assurés 3, chômage 1) ; « économies cumulées sur la période 2029-2032 », 98 Md€
+    (train de vie de l''État 22, dépenses sociales 16, santé 15, chômage et reprise du travail 12, mille-feuille 12, fraudes
+    8, durée effective de travail 5, taux d''emploi 5, 100 000 postes 3). Aucune hausse d''impôts. Suppression de la CSG sur
+    les 3 000 premiers euros : « environ 40 milliards d''euros » selon le candidat. Pas de coût total publié. Montant revendiqué,
+    non additionné (règle 6).'
+  url: https://doc.attal.app/programme.pdf
+notes: 'Passe complète du 30 décembre 2026 sur le programme publié le 2 décembre (PDF de 72 pages et 224 fiches du site),
+  à la place des entretiens et comptes rendus de mai à octobre. Droit constant (chiffrage/REFERENCE.md), barèmes communs.
+  Tableau de 150 Md€ : seules comptent les lignes qui désignent un levier identifiable (année blanche des prestations, assurance
+  chômage, 100 000 postes, 15,99 Md€ en 2032) ; les autres restent dans la borne haute de l''enveloppe (règle 6). Droit au
+  brut : la version de juillet (part salariale de la cotisation vieillesse) est remplacée par la suppression de la CSG sur
+  les 3 000 premiers euros de chaque salaire ; notre chiffrage du texte dépasse nettement les 40 Md€ annoncés (voir la mesure).
+  Retirées, car absentes du programme publié (que le site dit encore à compléter) : complémentaire santé publique à 1 € par
+  jour (promesse de 2024), défiscalisation des heures supplémentaires et baisse de 2 Md€ d''impôts (comparateur IFRAP, sans
+  source primaire). Non budgétaires et non reprises une à une : institutions, justice pénale, laïcité, normes, diplomatie,
+  bien-être animal, orientation scolaire.'
 mesures:
 - id: economies-120-150md
-  libelle: 'Plan de désendettement : 120 à 150 Md€ d''économies, déficit sous 3 % avant 2032, équilibre en 2037'
+  libelle: Plan de 150 Md€ d'économies sur le quinquennat, déficit sous 3 % avant 2032, équilibre en 2037
   domaine: finances publiques
   citation:
-    texte: 'Il fixe un cap clair : atteindre le zéro déficit public à l''horizon 2037. Pour structurer cet effort inédit,
-      qui représente entre 120 et 150 milliards d''euros d’économies, le candidat propose une méthode rigoureuse jalonnée
-      d''étapes incontournables avec un refroidissement immédiat de la dépense publique sera enclenché dès le début de son
-      mandat, un retour du déficit public sous la barre des 3% est prévu avant 2032, un retour à l''équilibre strict des comptes
-      de la Sécurité sociale sera effectif avant la fin du quinquennat.'
-    url: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-    date: '2026-07-03'
-    support: site du candidat (compte rendu de l'entretien au Parisien)
+    texte: Repasser sous les 3 % avant 2032 exige 150 milliards d'euros d'économies, dont les deux tiers sur les dépenses
+      sociales.
+    url: https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
-  interpretation: 'Enveloppe traitée selon la règle 6. Montants lus comme des niveaux annuels d''économies (120 Md€ en 2032,
-    150 Md€ en 2037), pas comme des cumuls (voir verification). Le 25 août (LCI) : « 120 milliards d’euros d’économies durant les cinq
-    premières années » ; le 23 septembre : « 150 milliards d’euros d’économies, dont les deux tiers sur les dépenses sociales
-    ». Les mesures identifiées sont chiffrées ligne à ligne ; cette ligne ne porte que l''écart d''affichage entre les
-    120 Md€ et ces mesures : central et bas nuls, haut = écart entier (104,01 Md€). Pas de double compte.'
+  interpretation: 'Enveloppe traitée selon la règle 6. Le programme publie un tableau par poste (PDF, p. 21), en majorité
+    des domaines assortis d''un montant (« Réduire le train de vie de l’Etat et de ses opérateurs », 22 Md€ ; « Améliorer
+    l’efficacité de la dépense de santé », 15 Md€) sans dire quelle règle, quel organisme ou quel taux change. Trois lignes
+    désignent un levier qui change la dépense par rapport au droit en vigueur et sont chiffrées à part : année blanche des
+    prestations, assurance chômage, 100 000 postes. L''année blanche de l''État vaut zéro dans notre référence, qui ne prévoit
+    aucune hausse automatique des crédits (annee-blanche-etat-operateurs). Le reste n''entre que dans la borne haute. Le tableau
+    dit les 98 Md€ de 2029-2032 « cumulées » : lus comme des économies durables qui s''ajoutent d''année en année, ils donnent
+    150 Md€ par an en 2032 ; lus comme une somme d''économies annuelles, le niveau de 2032 serait bien plus bas (de l''ordre
+    de 90 Md€). La borne haute retient la première lecture, la plus favorable au candidat.'
   chiffrable: true
   nature: economie
   effet_solde_primaire:
     central: 0.0
     bas: 0.0
-    haut: 104.01
-    montee_en_charge: &id001
+    haut: 134.01
+    montee_en_charge:
       '2027': 0
       '2028': 0.2
       '2029': 0.4
@@ -134,32 +131,50 @@ mesures:
     formule: part * (annonce - documente)
     parametres:
       annonce:
-        valeur: 120
+        valeur: 150
         unite: Md€ d'économies sur le quinquennat
-        source: https://attalpresident.fr/actualites/lci-gabriel-attal-defend-un-projet-de-rupture-pour-repondre-aux-grands-defis-du-pays
-        note: « 120 milliards d’euros d’économies durant les cinq premières années » (150 Md€ jusqu'en 2037)
+        source: https://doc.attal.app/programme.pdf
+        note: 'tableau p. 21, « Total effort quinquennat » : 20 (été 2027) + 32 (budget 2028) + 98 (2029-2032)'
       documente:
         valeur: 15.99
         unite: Md€ 2032
-        source: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-        note: 'somme des économies centrales déjà chiffrées dans ce programme : annee-blanche-2028 (8,31), assurance-chomage-5md (5,45),
-          fonctionnaires-moins-100000 (2,23)'
+        source: https://doc.attal.app/programme.pdf
+        note: 'somme des économies centrales déjà chiffrées dans ce programme : annee-blanche-2028 (8,31), assurance-chomage-5md
+          (5,45), fonctionnaires-moins-100000 (2,23)'
       part:
         valeur: 0.0
         unite: part de l'écart d'affichage réputée documentée
-        source: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-        note: 'règle 6 : aucune autre économie identifiée'
-    explication: 'Règle 6 : les économies identifiées (paramètre documente, 15,99 Md€ en 2032) sont déjà comptées ligne à
-      ligne ; cette ligne ne porte que l''écart d''affichage, nul en central et en bas, entier en haut (120 − 15,99 = 104,01
-      Md€). Les 120 Md€ du candidat
-      se mesurent par rapport à une évolution tendancielle de la dépense ; notre référence est le droit voté sans tendanciel
-      : l''écart d''affichage est donc un majorant.'
+        source: https://doc.attal.app/programme.pdf
+        note: 'règle 6 : aucune autre ligne du tableau ne désigne un levier identifiable'
+    explication: 'Règle 6 : les économies à levier identifiable (15,99 Md€ en 2032) sont déjà comptées ligne à ligne ; cette
+      ligne ne porte que l''écart d''affichage, nul en central et en bas, entier en haut (150 − 15,99 = 134,01 Md€). Les 150
+      Md€ se mesurent par rapport à une évolution tendancielle de la dépense ; notre référence est le droit voté sans tendanciel
+      : l''écart est un majorant.'
   confiance: faible
   verification:
     statut: ok
     par: passe-sources
-    date: '2026-09-29'
-    commentaire: "Passe sources : cumul ou annuel tranché en faveur d'un niveau annuel. Sources relues : « 120 milliards d’euros d’économies durant les cinq premières années » (LCI, 25 août 2026), « 150 milliards d’euros d’économies [...] retour du déficit public sous les 3 % du PIB avant la fin du mandat [...] équilibre [...] en 2037 » (site, 23 sept. 2026 ; Politico, sept. 2026), « un montant d’économies de 120 à 150 milliards à réaliser sur cette période » (comparateur IFRAP, https://www.ifrap.org/comparateurs/presidentielles-2027). Aucune source ne dit « cumulé ». Lecture : 120 Md€ = niveau annuel d'économies atteint en 2032 par rapport au tendanciel, 150 Md€ = niveau en 2037 ; un cumul de 120 Md€ sur cinq ans (≈ 40 Md€ en 2032 au profil 0,2 à 1) ne suffirait pas à ramener le déficit sous 3 %, ni 150 Md€ cumulés à l'équilibre. Haut inchangé (106,86 = 120 − 13,14) ; il reste un majorant parce que les économies du candidat se mesurent contre un tendanciel et les nôtres contre le droit constant. Vérification précédente (verificateur-sonnet, 29/09, corrige) : Citation retrouvée dans la source (récupérée le 2026-09-29). Règle 6 (enveloppe globale) correctement appliquée : central 0, bas 0, haut = 120 − économies identifiées. Mise à jour du haut (103,11 → 103,70) après la correction de l'année blanche. Réserve d'interprétation : « 120 milliards durant les cinq premières années » est lu comme un effort annuel atteint en 2032 ; en cumul sur cinq ans (ramp 0,2 à 1), le haut serait de l'ordre de 40 − 16 Md€. L'unité du paramètre annonce est ambiguë. Recalé sur les conventions communes du 29/09 : économies identifiées ramenées de 16,3 à 13,14 Md€ (annee-blanche-2028 6,47, fonctionnaires-moins-100000 2,23) ; haut 103,7 → 106,86. Recalé sur le FMI WEO d'octobre 2026 : économies documentées 14,03 → 15,99 Md€ (annee-blanche-2028 6,36 → 8,31, assurance-chomage-5md 5,44 → 5,45), haut 105,97 → 104,01 ; central et bas nuls inchangés."
+    date: '2026-12-30'
+    commentaire: 'Passe sources : cumul ou annuel tranché en faveur d''un niveau annuel. Sources relues : « 120 milliards
+      d’euros d’économies durant les cinq premières années » (LCI, 25 août 2026), « 150 milliards d’euros d’économies [...]
+      retour du déficit public sous les 3 % du PIB avant la fin du mandat [...] équilibre [...] en 2037 » (site, 23 sept.
+      2026 ; Politico, sept. 2026), « un montant d’économies de 120 à 150 milliards à réaliser sur cette période » (comparateur
+      IFRAP, https://www.ifrap.org/comparateurs/presidentielles-2027). Aucune source ne dit « cumulé ». Lecture : 120 Md€
+      = niveau annuel d''économies atteint en 2032 par rapport au tendanciel, 150 Md€ = niveau en 2037 ; un cumul de 120 Md€
+      sur cinq ans (≈ 40 Md€ en 2032 au profil 0,2 à 1) ne suffirait pas à ramener le déficit sous 3 %, ni 150 Md€ cumulés
+      à l''équilibre. Haut inchangé (106,86 = 120 − 13,14) ; il reste un majorant parce que les économies du candidat se mesurent
+      contre un tendanciel et les nôtres contre le droit constant. Vérification précédente (verificateur-sonnet, 29/09, corrige)
+      : Citation retrouvée dans la source (récupérée le 2026-09-29). Règle 6 (enveloppe globale) correctement appliquée :
+      central 0, bas 0, haut = 120 − économies identifiées. Mise à jour du haut (103,11 → 103,70) après la correction de l''année
+      blanche. Réserve d''interprétation : « 120 milliards durant les cinq premières années » est lu comme un effort annuel
+      atteint en 2032 ; en cumul sur cinq ans (ramp 0,2 à 1), le haut serait de l''ordre de 40 − 16 Md€. L''unité du paramètre
+      annonce est ambiguë. Recalé sur les conventions communes du 29/09 : économies identifiées ramenées de 16,3 à 13,14 Md€
+      (annee-blanche-2028 6,47, fonctionnaires-moins-100000 2,23) ; haut 103,7 → 106,86. Recalé sur le FMI WEO d''octobre
+      2026 : économies documentées 14,03 → 15,99 Md€ (annee-blanche-2028 6,36 → 8,31, assurance-chomage-5md 5,44 → 5,45),
+      haut 105,97 → 104,01 ; central et bas nuls inchangés. Programme du 2 décembre 2026 : 150 Md€ dès le quinquennat (et
+      non plus 120 en 2032 et 150 en 2037) ; haut 104,01 → 134,01, central et bas nuls inchangés. Le mot « cumulées » figure
+      désormais dans le tableau (98 Md€, 2029-2032) : la mention précédente « Aucune source ne dit cumulé » ne vaut que pour
+      les sources de l''été 2026.'
 - id: annee-blanche-2028
   libelle: Année blanche sur l'ensemble des prestations sociales en 2028, sauf petites retraites
   domaine: prestations sociales / retraites
@@ -195,14 +210,14 @@ mesures:
         bareme: inflation_ipc_2027
         unite: '% de revalorisation 2028 évitée'
         source: https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/FRA.PCPIPCH.A
-        note: 'la revalorisation légale de 2028 (pensions au 1er janvier, prestations au 1er avril) suit l''inflation de 2027 :
-          prix à la consommation 2027 du FMI (WEO octobre 2026, 2,24 %, série PCPIPCH ingérée dans data/normalise/fmi-weo).
+        note: 'la revalorisation légale de 2028 (pensions au 1er janvier, prestations au 1er avril) suit l''inflation de 2027
+          : prix à la consommation 2027 du FMI (WEO octobre 2026, 2,24 %, série PCPIPCH ingérée dans data/normalise/fmi-weo).
           Première rédaction : déflateur du PIB 2028 (1,862 %), qui n''est ni l''indice légal ni l''année de référence'
       prestations:
         valeur: 1.0
         unite: Md€ par point (2026)
         bareme: prestations_hors_retraites_revalo_1pct
-      f: &id003
+      f:
         valeur: 1.2177
         bareme: facteur_pib_2025_2032
         unite: facteur 2025→2032
@@ -225,32 +240,43 @@ mesures:
         bareme: retour_prelevements_pensions
         note: 'convention commune 3 ; bas 0,20 (haut du barème : petites pensions épargnées, pensions gelées plus imposées),
           haut 0,16 ; prestations hors retraites sans retour (minima et prestations non imposables)'
-    explication: 'Gel en 2028 de la revalorisation légale (inflation 2027 ≈ 2,24 %) : prestations hors retraites (1 Md€ par point,
-      × 1,2177) et pensions des régimes de base (3,5 Md€ par point en 2032) hors « petites retraites » (15,4 % de la
-      masse, pensions < 1 200 €), nettes des prélèvements qui reviennent aux APU (convention commune 3 : × (1 − 0,16))
-      : 8,31 Md€. Effet de niveau permanent (pas de rattrapage annoncé). Haut : pensions complémentaires gelées aussi
-      (5,0 Md€ par point), seuil de petite retraite à 1 000 € (9,6 %) et masse de prestations haute (1,15) : 11,66 ; bas :
-      seuil à 1 400 € (23 %), masse de prestations basse (0,85) et retour de 0,20 : 7,16. Convention de droit constant :
-      l''indexation est la référence, la sous-indexation une économie.'
+    explication: 'Gel en 2028 de la revalorisation légale (inflation 2027 ≈ 2,24 %) : prestations hors retraites (1 Md€ par
+      point, × 1,2177) et pensions des régimes de base (3,5 Md€ par point en 2032) hors « petites retraites » (15,4 % de la
+      masse, pensions < 1 200 €), nettes des prélèvements qui reviennent aux APU (convention commune 3 : × (1 − 0,16)) : 8,31
+      Md€. Effet de niveau permanent (pas de rattrapage annoncé). Haut : pensions complémentaires gelées aussi (5,0 Md€ par
+      point), seuil de petite retraite à 1 000 € (9,6 %) et masse de prestations haute (1,15) : 11,66 ; bas : seuil à 1 400
+      € (23 %), masse de prestations basse (0,85) et retour de 0,20 : 7,16. Convention de droit constant : l''indexation est
+      la référence, la sous-indexation une économie.'
   confiance: moyenne
   verification:
     statut: corrige
     par: verificateur-sonnet
     date: '2026-09-29'
-    commentaire: "Citation retrouvée dans la source (récupérée le 2026-09-29). Source : « gèlera temporairement » (effet de niveau conservé). Correction : la revalorisation légale de 2028 suit l'inflation de 2027 (prix à la consommation 1,72 % selon le FMI, série PCPIPCH présente dans data/normalise), et non le déflateur du PIB de 2028 (1,862 %). Central 7,77 → 7,18 Md€ (bas 6,41, haut 10,18). Part des petites retraites (15,4 % pour < 1 200 €) recalculée à partir du tableau 5 de la DREES : exacte, mais la table porte sur la pension de base seule (les seuils en pension totale protègent moins de monde : bas 23 %, haut 9,6 % couvrent la fourchette). Barème retraites_revalo_1pct brut de CSG et d'IR (retour non déduit, environ 0,5 Md€). Recalé sur les conventions communes du 29/09 : économie sur les pensions nette de retour_prelevements_pensions (0,14 au central et au haut, 0,18 au bas, les pensions gelées étant les plus élevées ; prestations hors retraites sans retour) ; central 7,18 → 6,47, bas 6,41 → 5,57, haut 10,18 → 9,09. Facteur de projection renvoyé au barème facteur_pib_2025_2032 (valeur inchangée). Recalé sur les barèmes sourcés du 29/09 : retour_prelevements_pensions 0,14 → 0,16 (bas 0,18 → 0,20, haut du barème) ; central 6,47 → 6,36, bas 5,57 → 5,48, haut 9,09 → 8,93. Recalé sur le FMI WEO d'octobre 2026 : central 6,36 → 8,31 (bas 5,48 → 7,16, haut 8,93 → 11,66)."
+    commentaire: 'Citation retrouvée dans la source (récupérée le 2026-09-29). Source : « gèlera temporairement » (effet de
+      niveau conservé). Correction : la revalorisation légale de 2028 suit l''inflation de 2027 (prix à la consommation 1,72
+      % selon le FMI, série PCPIPCH présente dans data/normalise), et non le déflateur du PIB de 2028 (1,862 %). Central 7,77
+      → 7,18 Md€ (bas 6,41, haut 10,18). Part des petites retraites (15,4 % pour < 1 200 €) recalculée à partir du tableau
+      5 de la DREES : exacte, mais la table porte sur la pension de base seule (les seuils en pension totale protègent moins
+      de monde : bas 23 %, haut 9,6 % couvrent la fourchette). Barème retraites_revalo_1pct brut de CSG et d''IR (retour non
+      déduit, environ 0,5 Md€). Recalé sur les conventions communes du 29/09 : économie sur les pensions nette de retour_prelevements_pensions
+      (0,14 au central et au haut, 0,18 au bas, les pensions gelées étant les plus élevées ; prestations hors retraites sans
+      retour) ; central 7,18 → 6,47, bas 6,41 → 5,57, haut 10,18 → 9,09. Facteur de projection renvoyé au barème facteur_pib_2025_2032
+      (valeur inchangée). Recalé sur les barèmes sourcés du 29/09 : retour_prelevements_pensions 0,14 → 0,16 (bas 0,18 → 0,20,
+      haut du barème) ; central 6,47 → 6,36, bas 5,57 → 5,48, haut 9,09 → 8,93. Recalé sur le FMI WEO d''octobre 2026 : central
+      6,36 → 8,31 (bas 5,48 → 7,16, haut 8,93 → 11,66).'
 - id: assurance-chomage-5md
-  libelle: Reprendre la réforme de l'assurance chômage (5 Md€ d'économies)
+  libelle: 'Assurance chômage : indemnisation limitée à 15 mois, 8 mois de cotisation pour ouvrir des droits (5 Md€ annoncés)'
   domaine: assurance chômage
   citation:
-    texte: Ce dispositif s'accompagnera de réformes de fond immédiates, à commencer par la reprise de la réforme de l'assurance
-      chômage initiée lorsqu'il était Premier ministre afin de remettre les Français en emploi et de générer 5 milliards d'euros
-      d'économies.
-    url: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-    date: '2026-07-03'
-    support: site du candidat (compte rendu de l'entretien au Parisien)
-  precision: partielle
-  interpretation: Réforme de 2024 non entrée en vigueur (durée d'affiliation, durée d'indemnisation). Le chiffre de 5 Md€
-    est celui du candidat.
+    texte: La réforme porte la durée maximale d'indemnisation à 15 mois et la durée de cotisation minimale ouvrant des droits
+      à 8 mois.
+    url: https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  interpretation: 'Paramètres de la réforme de juin 2024, jamais entrée en vigueur (15 mois au plus, 8 mois de cotisation),
+    publiés dans le programme. 5 Md€ : montant du candidat ; le tableau p. 21 n''en inscrit que 1 au budget 2028, le reste
+    étant fondu dans une ligne de 12 Md€ sur 2029-2032.'
   chiffrages_tiers:
   - auteur: Gabriel Attal (montant revendiqué)
     montant_md: 5.0
@@ -284,48 +310,47 @@ mesures:
         valeur: 4.7
         bareme: assurance_chomage_regles_2024_economie
         unite: Md€/an (économie en régime de croisière, Unédic)
-        note: barème commun (Unédic) ; le gouvernement affichait 3,6 Md€ en 2024 (HuffPost), chiffre sans source primaire publiée
+        note: barème commun (Unédic) ; le gouvernement affichait 3,6 Md€ en 2024 (HuffPost), chiffre sans source primaire
+          publiée
       f:
         valeur: 1.1592
         bareme: facteur_pib_2027_2032
         unite: facteur PIB nominal 2027→2032
         note: barème facteur_pib_2027_2032 (FMI WEO octobre 2026, plan/hypotheses.yaml)
-    explication: >-
-      Économie en régime de croisière des règles de juin 2024 selon l'Unédic (barème
-      assurance_chomage_regles_2024_economie : 4,7 Md€ au centre d'une fourchette de 4,0 à 5,4 Md€), projetée de
-      2027 à 2032 comme les autres chiffrages de l'Unédic (facteur_pib_2027_2032, × 1,1592) : 4,7 × 1,1592 = 5,45 Md€.
-      Bas : 4,0 × 1,1592 = 4,64 ; haut : 5,4 × 1,1592 = 6,26, proche des 5 Md€ annoncés par le candidat. Les règles
-      de la convention de 2025 ont repris d'autres paramètres (1,4 à 2,3 Md€ sur quatre ans, Unédic) sans modifier la
-      condition d'affiliation. Même barème que Retailleau (chomage-regles-juin-2024).
+    explication: 'Économie en régime de croisière des règles de juin 2024 selon l''Unédic (barème assurance_chomage_regles_2024_economie
+      : 4,7 Md€ au centre d''une fourchette de 4,0 à 5,4 Md€), projetée de 2027 à 2032 comme les autres chiffrages de l''Unédic
+      (facteur_pib_2027_2032, × 1,1592) : 4,7 × 1,1592 = 5,45 Md€. Bas : 4,0 × 1,1592 = 4,64 ; haut : 5,4 × 1,1592 = 6,26,
+      proche des 5 Md€ annoncés par le candidat. Les règles de la convention de 2025 ont repris d''autres paramètres (1,4
+      à 2,3 Md€ sur quatre ans, Unédic) sans modifier la condition d''affiliation. Même barème que Retailleau (chomage-regles-juin-2024).'
   confiance: moyenne
   verification:
     statut: ok
     par: verificateur-sonnet
-    date: '2026-09-29'
-    commentaire: >-
-      Citation retrouvée dans la source (récupérée le 2026-09-29). Extrait HuffPost relu (3,6 Md€ pour 8 mois sur 20
-      mois), facteur 2024→2032 1,2336 cohérent ; bas 3,6, haut 5 (montant du candidat). Réserve : économie du
-      régime, sans déduction du basculement de fin de droits vers RSA/ASS. Recalé sur les conventions communes du
-      29/09 : facteur de projection renvoyé au barème facteur_pib_2024_2032 (valeur inchangée). Harmonisation des
-      paramètres (30/09/2026) : aligné sur le barème assurance_chomage_regles_2024_economie (Unédic, juin 2024 : 4,0
-      à 5,4 Md€ en régime de croisière, 4,7 au centre, au lieu des 3,6 Md€ gouvernementaux sans source primaire),
-      projeté de 2027 à 2032 (facteur_pib_2027_2032, 1,157) comme les autres chiffrages de l'Unédic ; central 4,44 →
-      5,44, bas 3,6 → 4,63 (4,0 × 1,157), haut 5,0 → 6,25 (5,4 × 1,157). Même barème que Retailleau (chomage-regles-
-      juin-2024).
-      Recalé sur le FMI WEO d'octobre 2026 : central 5,44 → 5,45 (bas 4,63 → 4,64, haut 6,25 → 6,26).
+    date: '2026-12-30'
+    commentaire: 'Citation retrouvée dans la source (récupérée le 2026-09-29). Extrait HuffPost relu (3,6 Md€ pour 8 mois
+      sur 20 mois), facteur 2024→2032 1,2336 cohérent ; bas 3,6, haut 5 (montant du candidat). Réserve : économie du régime,
+      sans déduction du basculement de fin de droits vers RSA/ASS. Recalé sur les conventions communes du 29/09 : facteur
+      de projection renvoyé au barème facteur_pib_2024_2032 (valeur inchangée). Harmonisation des paramètres (30/09/2026)
+      : aligné sur le barème assurance_chomage_regles_2024_economie (Unédic, juin 2024 : 4,0 à 5,4 Md€ en régime de croisière,
+      4,7 au centre, au lieu des 3,6 Md€ gouvernementaux sans source primaire), projeté de 2027 à 2032 (facteur_pib_2027_2032,
+      1,157) comme les autres chiffrages de l''Unédic ; central 4,44 → 5,44, bas 3,6 → 4,63 (4,0 × 1,157), haut 5,0 → 6,25
+      (5,4 × 1,157). Même barème que Retailleau (chomage-regles- juin-2024). Recalé sur le FMI WEO d''octobre 2026 : central
+      5,44 → 5,45 (bas 4,63 → 4,64, haut 6,25 → 6,26). Programme de décembre 2026 : paramètres identiques à ceux de juin 2024,
+      montants inchangés.'
 - id: arrets-maladie
-  libelle: Plan d'action contre la dérive des arrêts maladie
+  libelle: 'Arrêts maladie et transports sanitaires : 6 Md€ d''économies annoncées, sans règle précisée'
   domaine: santé / indemnités journalières
   citation:
-    texte: Une nouvelle réforme des retraites sera engagée, parallèlement à un plan d'action sévère contre la dérive des arrêts
-      maladie.
-    url: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-    date: '2026-07-03'
-    support: site du candidat (compte rendu de l'entretien au Parisien)
+    texte: Responsabilisation des assurés sur les arrêts maladie et transports sanitaires 3 Mds€
+    url: https://doc.attal.app/programme.pdf
+    date: '2026-12-02'
+    support: programme « Prenons un temps d’avance » (PDF, 72 pages, présenté le 2 décembre 2026), p. 21
   precision: vague
-  interpretation: 'Aucun paramètre : phase 2 à borner (bas 0) ou à déclarer non chiffrable.'
+  interpretation: 3 Md€ à l'été 2027 (« Reprise en main ») puis 3 Md€ au budget 2028 (« Responsabilisation des assurés »).
+    Montants compris dans l'enveloppe de 150 Md€.
   chiffrable: false
-  raison_non_chiffrable: 'Aucun paramètre (jours de carence, plafonds d''IJ, contrôles) : trop vague pour être chiffré.'
+  raison_non_chiffrable: 'Montant annoncé (3 + 3 Md€) sans levier : ni jours de carence, ni plafond d''indemnités, ni franchise.
+    Compris dans la borne haute de l''enveloppe (règle 6).'
   sens_probable: economie
   estimation_indicative:
     central: 0.75
@@ -336,20 +361,30 @@ mesures:
     sources:
     - https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/CNS%20-%20Fiche%2025%20-%20Les%20indemnit%C3%A9s%20journali%C3%A8res_0.pdf
     - facteur_pib_2024_2032
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Montants du tableau p. 21 ajoutés ; toujours sans paramètre.
 - id: fonctionnaires-moins-100000
   libelle: Supprimer 100 000 postes dans l'État et les collectivités (départs volontaires, non-remplacement)
   domaine: fonction publique
   citation:
-    texte: Il annonce un plan de départs volontaires combiné au non-remplacement d'une partie des fonctionnaires partant à
-      la retraite, fixant un objectif de 100 000 postes supprimés dans l'État et les collectivités. Les ministères régaliens
-      que sont l'Éducation nationale, les Armées, la Justice et l'Intérieur seront rigoureusement sanctuarisés.
-    url: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-    date: '2026-07-03'
-    support: site du candidat (compte rendu de l'entretien au Parisien)
+    texte: 'Gabriel Attal propose de supprimer 100 000 postes dans l''État et les collectivités, sans aucun licenciement :
+      la baisse passe par un plan de départs volontaires accompagné d''une prime de départ, combiné au non-remplacement d''une
+      partie des fonctionnaires qui partent à la retraite.'
+    url: https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: precise
   interpretation: Hors Éducation nationale, Armées, Justice, Intérieur. Coût des départs volontaires (indemnités) en montée
     en charge.
   chiffrages_tiers:
+  - auteur: Gabriel Attal (montant revendiqué, programme)
+    montant_md: 3.0
+    url: https://doc.attal.app/programme.pdf
+    date: '2026-12-02'
+    commentaire: « Suppression de 100 000 postes de fonctionnaires 3 Mds€ » (p. 21) ; 7 Md€ annoncés en juillet.
   - auteur: Gabriel Attal (montant revendiqué, rapporté par L'Opinion)
     montant_md: 7.0
     url: https://www.lopinion.fr/politique/presidentielle-2027-gabriel-attal-devoile-son-plan-pour-un-zero-deficit-en-2037
@@ -361,7 +396,13 @@ mesures:
     central: 2.23
     bas: 2.02
     haut: 3.21
-    montee_en_charge: *id001
+    montee_en_charge:
+      '2027': 0
+      '2028': 0.2
+      '2029': 0.4
+      '2030': 0.6
+      '2031': 0.8
+      '2032': 1
   calcul:
     formule: postes * brut_entrant / 1000 * (1 - retour)
     parametres:
@@ -374,43 +415,54 @@ mesures:
         bareme: fp_salaire_brut_entrant
         unite: € brut par an, hors cotisations employeurs
         source: https://www.fipeco.fr/fiche/Le-niveau-et-l%C3%A9volution-de-la-masse-salariale-publique
-        note: '« coût moyen des entrants (salaire brut des agents de moins de 30 ans en pratique) d''environ 31 000 € pour
-          l''État, 28 000 € pour les collectivités locales et 34 000 € pour les hôpitaux » ; même base que les barèmes
-          cout_*_apu ; non projeté (point d''indice gelé à droit constant)'
+        note: « coût moyen des entrants (salaire brut des agents de moins de 30 ans en pratique) d'environ 31 000 € pour l'État,
+          28 000 € pour les collectivités locales et 34 000 € pour les hôpitaux » ; même base que les barèmes cout_*_apu ;
+          non projeté (point d'indice gelé à droit constant)
       retour:
         valeur: 0.28
         unite: part de la rémunération brute revenant aux APU
         bareme: retour_prelevements_salaires_publics
-    explication: 'Convention commune 1 (postes supprimés) : 100 000 postes × coût d''un entrant pour le solde des APU
-      (31 000 € brut hors cotisations employeurs × (1 − 0,28) ≈ 22 300 €, comme les barèmes cout_*_apu). Les cotisations
-      employeurs vont à d''autres APU et ne comptent pas. Point d''indice gelé en référence : pas de projection au PIB. Bas :
-      entrant des collectivités (28 000 €). Haut : départs volontaires d''agents moyens (masse salariale brute APU hors
-      cotisations employeurs 248 Md€ / 5,8 M agents ≈ 42 760 € × (1 − 0,25)). Indemnités de départ volontaire (coût
-      transitoire) non comptées.'
+    explication: 'Convention commune 1 (postes supprimés) : 100 000 postes × coût d''un entrant pour le solde des APU (31
+      000 € brut hors cotisations employeurs × (1 − 0,28) ≈ 22 300 €, comme les barèmes cout_*_apu). Les cotisations employeurs
+      vont à d''autres APU et ne comptent pas. Point d''indice gelé en référence : pas de projection au PIB. Bas : entrant
+      des collectivités (28 000 €). Haut : départs volontaires d''agents moyens (masse salariale brute APU hors cotisations
+      employeurs 248 Md€ / 5,8 M agents ≈ 42 760 € × (1 − 0,25)). Indemnités de départ volontaire (coût transitoire) non comptées.'
   confiance: moyenne
   verification:
     statut: corrige
     par: verificateur-sonnet
-    date: '2026-09-29'
-    commentaire: "Citation retrouvée dans la source (récupérée le 2026-09-29). Extrait L'Opinion relu (« 100 000 postes supprimés pour 7 milliards d'euros économisés » : 70 000 € par poste, au-dessus du central 46 800 €). Réserve : la masse D1 par agent (62 400 €) inclut les cotisations employeurs imputées, intra-APU, et le retour de 25 % est un ordre de grandeur non sourcé (le rapport du Sénat cité ne le contient pas : note corrigée) ; le coût net réel pourrait être plus bas d'environ 1 Md€. Hors régaliens : le coût moyen des postes concernés peut différer de la moyenne des trois versants. Recalé sur les conventions communes du 29/09 : coût d'un poste ramené au coût d'un entrant pour le solde des APU (31 000 € brut hors cotisations employeurs × 0,72, convention 1) au lieu de la masse D1 par agent (cotisations employeurs comprises) et du « quart » non sourcé ; central 4,68 → 2,23, bas 4,5 → 2,02, haut 6,24 → 3,21."
+    date: '2026-12-30'
+    commentaire: 'Citation retrouvée dans la source (récupérée le 2026-09-29). Extrait L''Opinion relu (« 100 000 postes supprimés
+      pour 7 milliards d''euros économisés » : 70 000 € par poste, au-dessus du central 46 800 €). Réserve : la masse D1 par
+      agent (62 400 €) inclut les cotisations employeurs imputées, intra-APU, et le retour de 25 % est un ordre de grandeur
+      non sourcé (le rapport du Sénat cité ne le contient pas : note corrigée) ; le coût net réel pourrait être plus bas d''environ
+      1 Md€. Hors régaliens : le coût moyen des postes concernés peut différer de la moyenne des trois versants. Recalé sur
+      les conventions communes du 29/09 : coût d''un poste ramené au coût d''un entrant pour le solde des APU (31 000 € brut
+      hors cotisations employeurs × 0,72, convention 1) au lieu de la masse D1 par agent (cotisations employeurs comprises)
+      et du « quart » non sourcé ; central 4,68 → 2,23, bas 4,5 → 2,02, haut 6,24 → 3,21. Programme de décembre 2026 : montant
+      du candidat ramené de 7 à 3 Md€, proche de notre fourchette ; chiffrage inchangé.'
 - id: collectivites-strate
   libelle: Supprimer une strate de collectivités (« big bang » territorial)
   domaine: collectivités
   citation:
-    texte: 'Il fixe un cap pour les finances publiques : revenir sous les 3 % de déficit en 2032 et atteindre l’équilibre
-      en 2037, soit 120 milliards d’euros d’économies durant les cinq premières années. Parmi ses propositions : supprimer
-      100 000 postes dans la fonction publique et un échelon de collectivité territoriale.'
-    url: https://attalpresident.fr/actualites/lci-gabriel-attal-defend-un-projet-de-rupture-pour-repondre-aux-grands-defis-du-pays
-    date: '2026-08-25'
-    support: site du candidat (entretien LCI)
+    texte: Supprimer une strate de collectivités, clarifier les compétences selon le principe « qui décide paie » pour 7,5
+      milliards d'euros d'économies.
+    url: https://attalpresident.fr/programme/mesures/big-bang-territorial
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: vague
-  interpretation: Carte des « collectivités uniques » annoncée mais non publiée au 29 sept. 2026 ; économies de fusion très
-    incertaines.
+  interpretation: 'Strate supprimée non désignée. Montants du candidat non concordants : 7,5 Md€ (fiche et PDF p. 69), 7 à
+    10 Md€ (PDF p. 17), 12 Md€ avec les doublons administratifs (tableau p. 21).'
   chiffrable: false
-  raison_non_chiffrable: 'Carte des collectivités non publiée ; la Cour des comptes n''a pas constaté d''économie nette des
-    fusions de régions de 2016 (surcoût de régime indemnitaire d''environ 50 M€/an, Banque des Territoires) : aucune base
-    pour chiffrer une économie.'
+  raison_non_chiffrable: 'La strate supprimée et la carte des fusions ne sont pas publiées ; la Cour des comptes n''a pas
+    constaté d''économie nette des fusions de régions de 2016 (surcoût de régime indemnitaire d''environ 50 M€/an, Banque
+    des Territoires) : aucune base pour chiffrer une économie. Montant annoncé compris dans la borne haute de l''enveloppe.'
   sens_probable: incertain
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation et montants du programme de décembre 2026.
 - id: retraites-reprise-calendrier-2023
   libelle: Reprendre le calendrier de la réforme des retraites de 2023 à la fin de sa suspension
   domaine: retraites
@@ -432,12 +484,11 @@ mesures:
   libelle: Système universel sans âge légal, fondé sur la durée de cotisation
   domaine: retraites
   citation:
-    texte: 'Sa proposition repose sur un système plus simple et plus libre : supprimer l’âge légal de départ à la retraite
-      pour ne conserver que la durée de cotisation. Ceux qui partent plus tôt toucheraient moins, ceux qui travaillent plus
-      longtemps toucheraient davantage.'
-    url: https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne
-    date: '2026-06-01'
-    support: site du candidat (entretien RTL)
+    texte: Supprimer l'âge légal de départ et ne garder que la durée de cotisation, dans un système universel avec décote
+      et surcote.
+    url: https://attalpresident.fr/programme/mesures/retraite-duree-cotisation
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: vague
   interpretation: 'Effet budgétaire dépendant des barèmes de décote/surcote non publiés ; la suppression de l''âge légal peut
     coûter (départs anticipés si la décote n''est pas actuariellement neutre) ou rapporter. Hypothèse centrale : neutralité
@@ -446,16 +497,21 @@ mesures:
   raison_non_chiffrable: 'Barèmes de décote et de surcote non publiés ; le système est présenté comme actuariellement neutre
     : effet présumé nul, impossible à borner sans paramètres.'
   sens_probable: incertain
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Programme de décembre 2026 : principe confirmé, barèmes toujours non publiés (« de vraies surcotes et décotes
+      et une protection des plus fragiles », PDF).'
 - id: capitalisation-1000-euros-naissance
   libelle: Dotation de 1 000 € par l'État à chaque naissance sur un compte retraite bloqué
   domaine: retraites / capitalisation
   citation:
-    texte: Il s'engage à résorber le déficit en dix ans, notamment via une réforme systémique des retraites, libérée de l'âge
-      légal et intégrant une part de capitalisation dès la naissance (1000 euros versés par l'État sur un compte bloqué pour
-      chaque nouveau-né).
-    url: https://attalpresident.fr/actualites/meeting-de-gabriel-attal-a-paris-l-elan-d-une-france-qui-choisit-l-avenir
-    date: '2026-05-31'
-    support: site du candidat (compte rendu du meeting de Paris)
+    texte: Gabriel Attal propose qu'à la naissance de chaque enfant, l'État ouvre un plan d'épargne retraite abondé à hauteur
+      de 1 000 euros.
+    url: https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: precise
   interpretation: 1 000 € × naissances annuelles, versés à un fonds souverain ; dépense publique immédiate.
   chiffrages_tiers:
@@ -470,7 +526,7 @@ mesures:
     central: -0.64
     bas: -0.66
     haut: -0.56
-    montee_en_charge: &id002
+    montee_en_charge:
       '2027': 0
       '2028': 1
       '2029': 1
@@ -483,107 +539,137 @@ mesures:
       dotation:
         valeur: 1000
         unite: € par naissance (nominal)
-        source: https://attalpresident.fr/actualites/meeting-de-gabriel-attal-a-paris-l-elan-d-une-france-qui-choisit-l-avenir
-        note: « 1000 euros versés par l'État sur un compte bloqué pour chaque nouveau-né »
+        source: https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne
+        note: « abondé à hauteur de 1 000 euros »
       naissances:
         valeur: 643905
         bareme: naissances_annuelles
         unite: naissances par an (2025)
         source: https://www.insee.fr/fr/statistiques/9017867
-        note: '« En 2025, 643 905 bébés sont nés en France, soit une baisse de 2,3 % par rapport à 2024 » (Insee Focus n°
-          383, juillet 2026) ; la baisse se poursuit début 2026'
-    explication: '1 000 € (nominal, pas de revalorisation annoncée) × 643 905 naissances (Insee, 2025) = 0,64 Md€ par an. Bas
-      : 660 000 naissances (chiffrage franceinfo, 0,66). Haut : poursuite de la baisse de 2,3 % par an jusqu''en 2032 (≈ 550 000
-      à 560 000 naissances, 0,56). Abondement familial défiscalisé évoqué (comparateur IFRAP : « abondé par la famille jusqu''à
-      ses 18 ans, via un abattement fiscal ») non chiffré : paramètres inconnus. Il figurait dans l''amendement au budget 2026
-      déposé en novembre 2025 (« compléter ce montant jusqu''à la majorité de leur enfant, tout en profitant d''un abattement
-      fiscal sur les donations », 24matins, 11 novembre 2025,
-      https://www.24matins.fr/gabriel-attal-envisage-un-capital-de-1000-euros-a-la-naissance-pour-financer-les-retraites-1398384)
-      ; absent du site de campagne au 30 septembre 2026.'
+        note: « En 2025, 643 905 bébés sont nés en France, soit une baisse de 2,3 % par rapport à 2024 » (Insee Focus n° 383,
+          juillet 2026) ; la baisse se poursuit début 2026
+    explication: '1 000 € (nominal, pas de revalorisation annoncée) × 643 905 naissances (Insee, 2025) = 0,64 Md€ par an.
+      Bas : 660 000 naissances (chiffrage franceinfo, 0,66). Haut : poursuite de la baisse de 2,3 % par an jusqu''en 2032
+      (≈ 550 000 à 560 000 naissances, 0,56). Le programme ajoute que la famille « pourra le compléter sans impôt » : dépense
+      fiscale non chiffrée, sans plafond annoncé.'
   confiance: haute
   verification:
     statut: corrige
     par: passe-sources
-    date: '2026-09-29'
-    commentaire: "Passe sources : nombre de naissances pris à la source officielle (Insee Focus n° 383 : 643 905 en 2025) au lieu du chiffre de presse (660 000) ; central −0,66 → −0,64, haut −0,66 → −0,56 (baisse tendancielle des naissances), bas −0,66 inchangé. Vérification précédente (verificateur-sonnet, 29/09, ok) : extrait franceinfo relu (660 M€ par an) ; transfert vers un compte individuel bloqué, bien un coût APU."
-- id: droit-au-brut-13e-mois
-  libelle: '« Droit au brut » : suppression de la part salariale de la cotisation vieillesse, +250 € nets par mois au salaire
-    médian'
+    date: '2026-12-30'
+    commentaire: 'Passe sources : nombre de naissances pris à la source officielle (Insee Focus n° 383 : 643 905 en 2025)
+      au lieu du chiffre de presse (660 000) ; central −0,66 → −0,64, haut −0,66 → −0,56 (baisse tendancielle des naissances),
+      bas −0,66 inchangé. Vérification précédente (verificateur-sonnet, 29/09, ok) : extrait franceinfo relu (660 M€ par an)
+      ; transfert vers un compte individuel bloqué, bien un coût APU. Programme de décembre 2026 : montant confirmé, chiffrage
+      inchangé.'
+- id: droit-au-brut-csg-3000-euros
+  libelle: '« Droit au brut » : supprimer la CSG sur les 3 000 premiers euros bruts de chaque salaire (jusqu''à 270 € nets
+    par mois)'
   domaine: prélèvements sociaux / salaires
   citation:
-    texte: Dès le début de son mandat, il fixe l'objectif d'offrir l'équivalent d'un 13ᵉ mois pour les classes moyennes qui
-      travaillent, avec une hausse ciblée de 250 € nets par mois pour les salariés au salaire médian (2 200 €). Ce dispositif
-      s'accompagnera d'une suppression des cotisations financée à l'euro près par des économies sur le modèle social, ainsi
-      que par un investissement massif dans l'intelligence artificielle pour stimuler la productivité nationale et rattraper
-      le retard de croissance par rapport aux États-Unis.
-    url: https://attalpresident.fr/actualites/dans-le-telegramme-gabriel-attal-veut-un-choc-de-salaires-et-instaurer-le-droit-au-brut
-    date: '2026-07-22'
-    support: site du candidat (compte rendu de l'entretien au Télégramme)
-  precision: partielle
-  interpretation: 'Dispositif défini par le candidat lui-même : « Il y a les cotisations vieillesse sur lesquelles on peut agir
-    pour rapprocher le net du brut » (France 2, JT du 31 août 2026) ; en juin 2025 (Les Échos, repris par franceinfo/AFP le
-    29 juin 2025), il chiffrait déjà un « choc » de « 40 milliards d''euros de hausse de salaires » en « supprimant la part
-    salariale de la cotisation vieillesse ». Le site de campagne confirme une mesure générale : « supprimant des charges sur
-    le travail pour que chacun ait l''équivalent d''un 13ᵉ mois » (Bretagne, 22-24 juillet 2026), « scénario de réduction
-    directe des cotisations salariales » (Échos, 17 juin 2026). Lecture retenue : suppression de la cotisation salariale
-    d''assurance vieillesse du régime général (6,90 % sous plafond + 0,40 % déplafonnée) pour tous les salariés qui y cotisent
-    ; « ciblée » et « classes moyennes » décrivent l''effet au salaire médian, pas un périmètre. Cette lecture donne ≈ 206 €
-    nets au médian (7,3 % de ≈ 2 820 € bruts), un peu moins que les 250 € annoncés : la lecture « 250 € pour tous »
-    (≈ 8,9 % du brut) est la borne défavorable. Coût brut chiffré ici ; le financement « à l''euro près » par des économies
-    sociales est compté dans les lignes d''économies (pas de double compte).'
+    texte: Gabriel Attal veut supprimer la CSG sur les revenus d'activité de tous les salariés, sur les 3 000 premiers euros
+      bruts de leur salaire. Le gain va jusqu'à 270 euros nets par mois, soit plus de 3 200 euros par an.
+    url: https://attalpresident.fr/programme/mesures/droit-au-brut
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  interpretation: 'Le programme contient deux descriptions qui ne coûtent pas la même chose. La fiche de la mesure vise «
+    tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » : une franchise, dont profitent aussi les salaires
+    supérieurs (lecture centrale, la plus compatible avec « Jusqu’à 270 € d’augmentation nette par mois pour tous les salariés
+    », PDF p. 16). L''encadré de financement (PDF p. 17) chiffre, lui, « La suppression de la CSG sur les salaires inférieurs
+    à 3 000 € bruts », à « environ 40 Mds€ » : lecture avec seuil, retenue en borne haute. La fiche reprend le même montant
+    de 40 Md€ pour la franchise. Remplace la suppression de la part salariale de la cotisation vieillesse annoncée en juillet
+    2026. Seuil supposé suivre les salaires après 2027 ; salariés du privé et agents publics ; indépendants exclus.'
   chiffrable: true
   nature: baisse_recette
   effet_solde_primaire:
-    central: -40.91
-    bas: -89.87
-    haut: -39.7
-    montee_en_charge: *id002
+    central: -70.92
+    bas: -80.72
+    haut: -29.4
+    montee_en_charge:
+      '2027': 0.5
+      '2028': 1
+      '2029': 1
+      '2030': 1
+      '2031': 1
+      '2032': 1
   calcul:
-    formule: -cout_2025 * f * (1 - retour_ir)
+    formule: -(csg_prive * part_prive + csg_public * part_public) * f * (1 - retour_ir * deductible / taux)
     parametres:
-      cout_2025:
-        valeur: 40.0
-        unite: Md€ par an (euros 2025), part salariale de la cotisation vieillesse du régime général
-        source: https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/gabriel-attal-propose-de-reformer-le-systeme-des-retraites-sans-age-legal-de-depart_7345485.html
-        note: '« le chef de file des députés Renaissance dit vouloir mettre en œuvre un "choc" de "40 milliards d''euros de hausse
-          de salaires" en "supprimant la part salariale de la cotisation vieillesse" » (franceinfo/AFP, 29 juin 2025) ; même
-          ordre de grandeur repris par France 2 le 31 août 2026 (« Coût estimé de la mesure : 40 milliards d''euros », https://www.franceinfo.fr/replay-jt/france-2/20-heures/rapprocher-le-salaire-net-du-brut-une-mesure-possible-ou-pas_8171264.html).
-          Contrôle : 0,40 % × 740 Md€ (barème masse_salariale_privee) ≈ 3,0 Md€ + 6,90 % de l''assiette plafonnée ; 40 Md€
-          supposent une assiette plafonnée de ≈ 72 % de la masse déplafonnée, 46 Md€ une part de 85 % : le montant du
-          candidat est le bas de cette plage'
-      f: *id003
+      csg_prive:
+        valeur: 75.047
+        unite: Md€ (2026, prévision)
+        source: https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%c3%a9_V2.pdf
+        note: 'CCSS mai 2026, fiche 1.3, tableau 2 : CSG sur les revenus d''activité, secteur privé 75 047 M€'
+      csg_public:
+        valeur: 20.268
+        unite: Md€ (2026, prévision)
+        source: https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%c3%a9_V2.pdf
+        note: 'même tableau : secteur public 20 268 M€'
+      part_prive:
+        valeur: 0.69
+        unite: part de la masse salariale située sous 3 000 € bruts par mois
+        source: https://www.insee.fr/fr/statistiques/9087193
+        note: 'calcul sur les déciles de salaire net en équivalent temps plein de l''Insee (2025 : D1 1 519 €, médiane 2 238
+          €, D9 4 441 €, moyenne 2 797 € nets et 3 693 € bruts) : interpolation entre déciles, queue de Pareto calée sur la
+          moyenne (elle redonne D95 et D99 à 1 % près), seuil ramené en euros 2025 (÷ 1,05), net/brut 0,785 au voisinage du
+          seuil'
+      part_public:
+        valeur: 0.774
+        unite: part de la masse salariale située sous 3 000 € bruts par mois
+        source: https://www.insee.fr/fr/statistiques/8733095
+        note: 'même méthode sur la fonction publique (Insee, 2024 : D1 1 730 €, Q1 2 000 €, médiane 2 450 €, Q3 3 120 €, D9
+          3 950 €, moyenne 2 740 € nets), net/brut 0,81 au seuil, seuil ramené en euros 2024 (÷ 1,07)'
+      f:
+        valeur: 1.1921
+        bareme: facteur_pib_2026_2032
+        unite: facteur 2026→2032
       retour_ir:
         valeur: 0.16
-        unite: part du gain net qui revient en impôt sur le revenu
-        bareme: retour_ir_cotisation_salariale
-        note: 'la cotisation salariale vieillesse est, comme la CSG déductible, déduite du revenu imposable (CGI, art. 83) ;
-          sa suppression accroît l''IR dans la même proportion (barème : 0,16 au central, 0,185 au haut, 0,14 au bas). Baisse
-          induite de la prime d''activité non comptée (minorant du retour)'
-    explication: 'Part salariale de la cotisation vieillesse du régime général (40 Md€ en 2025, chiffre du candidat) portée en
-      euros 2032 (× 1,2177), nette du retour d''impôt sur le revenu (× 0,84) : 40 × 1,2177 × 0,84 = 40,9 Md€. Haut : même
-      assiette, retour de 0,185 (39,5). Bas : lecture « 250 € nets pour tous » (11,4 % du net) appliquée à toute la masse
-      salariale privée (740 × 0,759 × 11,4 % × 1,2177 ≈ 78,0 Md€) et étendue aux agents publics (× (1 + 5,8 / 17,1) = 103,9),
-      retour de 0,14 : 89,4. Les salariés dont la pension de base ne relève pas du régime général (fonctionnaires : retenue
-      pour pension de 11,10 %) ne sont couverts que dans le bas.'
-  effets_retour: Hausse du pouvoir d'achat et de l'offre de travail invoquée ; non comptée. Les droits à pension restant acquis
-    sans cotisation salariale, le déficit du régime de retraite se creuse d'autant, sauf compensation (non chiffrée ici).
-  chiffrages_tiers:
-  - auteur: Gabriel Attal (montant revendiqué, juin 2025)
-    montant_md: 40.0
-    url: https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/gabriel-attal-propose-de-reformer-le-systeme-des-retraites-sans-age-legal-de-depart_7345485.html
-    date: '2025-06-29'
-    commentaire: "« 40 milliards d'euros de hausse de salaires » en « supprimant la part salariale de la cotisation vieillesse » ; euros 2025, avant retour d'IR."
-  - auteur: France 2 (JT du 31 août 2026)
-    montant_md: 40.0
-    url: https://www.franceinfo.fr/replay-jt/france-2/20-heures/rapprocher-le-salaire-net-du-brut-une-mesure-possible-ou-pas_8171264.html
-    date: '2026-08-31'
-    commentaire: "« Coût estimé de la mesure : 40 milliards d'euros », après la citation du candidat sur les cotisations vieillesse ; estimation non attribuée."
+        bareme: retour_ir_csg_deductible
+        unite: part de la CSG déductible supprimée qui revient en impôt sur le revenu
+      deductible:
+        valeur: 6.8
+        bareme: csg_taux_activite_deductible
+        unite: points
+      taux:
+        valeur: 9.2
+        bareme: csg_taux_activite
+        unite: points
+    explication: 'CSG payée par les salariés en 2026 (95,3 Md€) × part de la masse salariale sous 3 000 € par mois (69 % dans
+      le privé, 77,4 % dans le public) = 67,5 Md€, portés en 2032 (× 1,1921) et nets du retour d''impôt sur le revenu (la
+      CSG déductible, 6,8 points sur 9,2, disparaît) : 70,9 Md€. Moitié en 2027 (« dès l''été 2027 »). Le candidat annonce
+      environ 40 Md€. Haut (29,4) : CSG supprimée seulement pour les salaires inférieurs à 3 000 € (30,5 % de la masse privée,
+      28 % de la masse publique, soit 28,6 Md€ de 2026 ; retour d''IR 0,185). Les déciles sont en équivalent temps plein :
+      avec les temps partiels, cette lecture coûterait davantage. Les 40 Md€ du candidat donnent environ 42 Md€ en 2032 après
+      retour d''impôt : entre les deux lectures, dans la fourchette. Bas (80,7) : temps partiels pris en compte (parts portées
+      à 75 % et 81 %, convention), 75 % de la CSG des salariés agricoles et autres (3,8 Md€), retour d''IR 0,14. Seuil laissé
+      à 3 000 € sans revalorisation jusqu''en 2032 : environ 65 Md€, dans la fourchette.'
   confiance: moyenne
+  effets_retour: Hausse du pouvoir d'achat invoquée ; non comptée. Baisse induite de la prime d'activité (favorable au solde)
+    non comptée, faute de barème, comme pour les baisses de CSG des autres programmes. Compensation à la sécurité sociale
+    non précisée (neutre pour l'ensemble des administrations).
+  chiffrages_tiers:
+  - auteur: Gabriel Attal (montant revendiqué)
+    montant_md: 40.0
+    url: https://attalpresident.fr/programme/mesures/droit-au-brut
+    date: '2026-12-02'
+    commentaire: « La mesure coûte environ 40 milliards d'euros » ; le PDF (p. 17) rattache ce montant aux « salaires inférieurs
+      à 3 000 € bruts ».
+  - auteur: Gabriel Attal (TF1-LCI, rapporté par Politique Matin)
+    montant_md: 50.0
+    url: https://www.politiquematin.fr/gabriel-attal-tf1-lci-csg-270-euros-16-novembre-2026
+    date: '2026-11-16'
+    commentaire: « a estimé le coût de sa mesure autour de 50 milliards d’euros »
   verification:
-    statut: corrige
-    par: passe-sources
-    date: '2026-09-29'
-    commentaire: "Passe sources : contestation tranchée. Le dispositif est défini par le candidat (suppression de la part salariale de la cotisation vieillesse : Les Échos / franceinfo-AFP 29 juin 2025, 40 Md€ ; France 2 31 août 2026, « cotisations vieillesse ») et s'applique à tous (« pour que chacun ait l'équivalent d'un 13ᵉ mois », site, Bretagne, juillet 2026). La convention part = 0,75 (non sourcée) et le salaire moyen tiré d'un site commercial (Raisin) sont abandonnés ; formule refaite sur le montant du candidat projeté en 2032 et net du retour d'IR (convention CSG déductible). Central −46,63 → −42,61 ; bas −103,9 → −93,51 (retour d'IR 0,10) ; haut −31,09 → −41,16 (la lecture « ciblée sur la moitié des salariés » n'a plus de support). Écart résiduel : 7,3 % du brut donne ≈ 206 € au médian contre 250 € promis. Vérification précédente (verificateur-sonnet, 29/09, conteste) : périmètre non défini, part 0,75 non défendable, masse 740 Md€ et salaire moyen vérifiés, bas corrigé de −77,6 à −103,9 (agents publics). Recalé sur les barèmes sourcés du 29/09 : retour d'IR renvoyé au barème retour_ir_cotisation_salariale, 0,12 (0,10-0,15, convention non sourcée) → 0,16 (0,14-0,185) ; central −42,61 → −40,68, bas −93,51 → −89,35, haut −41,16 → −39,47. Recalé sur le FMI WEO d'octobre 2026 : central −40,68 → −40,91 (bas −89,35 → −89,87, haut −39,47 → −39,7)."
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Mesure nouvelle (programme du 2 décembre 2026), remplace droit-au-brut-13e-mois (−40,91). Montants CCSS
+      relus dans le rapport ; déciles relus dans Insee Première n° 2132 et Insee Références. Relecture indépendante le 30/12
+      : part privée retrouvée par une autre méthode (histogramme Insee, 68,8 à 69,9 %), part publique corrigée (0,795 → 0,774,
+      moyenne et seuil 2024), montée en charge de 2027 ajoutée. Écart avec les 40 Md€ du candidat expliqué par la lecture
+      : franchise pour tous (fiche) ou salaires sous le seuil (encadré p. 17).'
 - id: cout-travail-hausses-2024
   libelle: Revenir sur les hausses du coût du travail intervenues depuis 2024
   domaine: prélèvements sociaux / entreprises
@@ -597,8 +683,8 @@ mesures:
     date: '2026-08-27'
     support: presse (débat du Medef)
   precision: partielle
-  interpretation: 'Source primaire introuvable (le compte rendu du débat sur le site de campagne ne reprend pas la phrase ; citation
-    LCP conservée). Mesures visées à inventorier : réforme des allègements généraux (LFSS 2025-2026), aides à l''apprentissage,
+  interpretation: 'Source primaire introuvable (le compte rendu du débat sur le site de campagne ne reprend pas la phrase
+    ; citation LCP conservée). Mesures visées à inventorier : réforme des allègements généraux (LFSS 2025-2026), aides à l''apprentissage,
     JEI, etc. Coût = recettes rendues par rapport à la législation au 1er janvier 2027. Phase 2 : hausses de 2024-2026 non
     inventoriées au-delà des allègements généraux.'
   chiffrable: true
@@ -607,7 +693,13 @@ mesures:
     central: -1.91
     bas: -1.91
     haut: -1.6
-    montee_en_charge: *id002
+    montee_en_charge:
+      '2027': 0
+      '2028': 1
+      '2029': 1
+      '2030': 1
+      '2031': 1
+      '2032': 1
   calcul:
     formule: -rabot * f
     parametres:
@@ -629,17 +721,20 @@ mesures:
     statut: ok
     par: verificateur-sonnet
     date: '2026-09-29'
-    commentaire: "Citation retrouvée dans la source (récupérée le 2026-09-29). Rabot de 1,6 Md€ (allègements généraux 2026) repris ; le reste des hausses depuis 2024 (apprentissage, JEI, cotisations employeur) non inventorié : sous-estimation signalée par le chiffrage, pas d'erreur de calcul. Recalé sur les conventions communes du 29/09 : facteur de projection renvoyé au barème facteur_pib_2026_2032 (valeur inchangée). Recalé sur le FMI WEO d'octobre 2026 : central −1,89 → −1,91 (bas −1,89 → −1,91)."
+    commentaire: 'Citation retrouvée dans la source (récupérée le 2026-09-29). Rabot de 1,6 Md€ (allègements généraux 2026)
+      repris ; le reste des hausses depuis 2024 (apprentissage, JEI, cotisations employeur) non inventorié : sous-estimation
+      signalée par le chiffrage, pas d''erreur de calcul. Recalé sur les conventions communes du 29/09 : facteur de projection
+      renvoyé au barème facteur_pib_2026_2032 (valeur inchangée). Recalé sur le FMI WEO d''octobre 2026 : central −1,89 →
+      −1,91 (bas −1,89 → −1,91).'
 - id: cvae-suppression
   libelle: Mener à terme la suppression de la CVAE et poursuivre la baisse des impôts de production
   domaine: fiscalité des entreprises
   citation:
-    texte: Il souhaite parallèlement mener enfin à terme la suppression de la CVAE (cotisation sur la valeur ajoutée des entreprises),
-      un impôt de production payé par les entreprises , pénalisant pour les entreprises françaises face notamment à leurs
-      concurrentes allemandes.
-    url: https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027
-    date: '2026-08-27'
-    support: site du candidat (compte rendu du débat du Medef)
+    texte: Il veut mener enfin à terme la suppression de la CVAE, un impôt de production qui pénalise les entreprises françaises
+      face à leurs concurrentes allemandes.
+    url: https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   interpretation: 'Référence : calendrier de suppression de la CVAE en vigueur au 1er janvier 2027 (repoussé à 2030). En 2032
     l''effet de croisière peut être nul si la suppression est déjà légiférée ; seul l''avancement de calendrier coûte.'
@@ -663,7 +758,11 @@ mesures:
         valeur: 3.7
         unite: Md€/an (2025)
         bareme: cvae_restante
-      f: *id003
+      f:
+        valeur: 1.2177
+        bareme: facteur_pib_2025_2032
+        unite: facteur 2025→2032
+        note: facteur PIB nominal (FMI WEO octobre 2026, plan/hypotheses.yaml), indiqué en tête de chiffrage/baremes.yaml
       deja_supprimee_2032:
         valeur: 1.0
         unite: part
@@ -675,17 +774,21 @@ mesures:
   verification:
     statut: ok
     par: verificateur-sonnet
-    date: '2026-09-29'
-    commentaire: "Citation retrouvée dans la source (récupérée le 2026-09-29). Effet nul en 2032 exact : suppression de la CVAE déjà votée pour 2030 (REFERENCE.md). Aucun coût 2028-2029 non représenté n'est compté (choix explicite, règle du 2032). Recalé sur les conventions communes du 29/09 : facteur de projection renvoyé au barème facteur_pib_2025_2032 (valeur inchangée). Recalé sur le FMI WEO d'octobre 2026 : central 0 inchangé (bornes inchangées)."
+    date: '2026-12-30'
+    commentaire: 'Citation retrouvée dans la source (récupérée le 2026-09-29). Effet nul en 2032 exact : suppression de la
+      CVAE déjà votée pour 2030 (REFERENCE.md). Aucun coût 2028-2029 non représenté n''est compté (choix explicite, règle
+      du 2032). Recalé sur les conventions communes du 29/09 : facteur de projection renvoyé au barème facteur_pib_2025_2032
+      (valeur inchangée). Recalé sur le FMI WEO d''octobre 2026 : central 0 inchangé (bornes inchangées). Citation du programme
+      de décembre 2026.'
 - id: taxes-dissolution-surtaxe-is
   libelle: Revenir sur les taxes créées depuis la dissolution (dont surtaxe d'IS)
   domaine: fiscalité des entreprises
   citation:
-    texte: Excluant toute hausse d'impôt durant son quinquennat, il promet de revenir sur plusieurs taxes décidées depuis
-      la dissolution et de poursuivre la baisse des impôts de production.
-    url: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-    date: '2026-07-03'
-    support: site du candidat (compte rendu de l'entretien au Parisien)
+    texte: Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution et poursuivre la baisse des impôts
+      de production.
+    url: https://attalpresident.fr/programme/mesures/aucune-hausse-impots
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: vague
   interpretation: 'L''Opinion (3 juillet 2026) : « entend au contraire abaisser les impôts et surtaxes sur les sociétés ».
     Liste des taxes à établir (contribution exceptionnelle sur les bénéfices des grandes entreprises si prolongée, taxe sur
@@ -705,16 +808,20 @@ mesures:
     sources:
     - https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Recettes-fiscales.pdf
     - facteur_pib_2025_2032
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Programme de décembre 2026 : engagement repris, liste des taxes toujours absente.'
 - id: enseignants-200-500-euros
   libelle: Revaloriser les enseignants de 200 € nets par mois (jusqu'à 500 € en milieu de carrière) dès 2027
   domaine: éducation
   citation:
-    texte: Il propose une augmentation de 200 euros nets par mois pour tous les enseignants , pouvant atteindre 500 euros
-      nets pour les enseignants en milieu de carrière , dont les rémunérations sont particulièrement en décalage avec celles
-      observées dans d’autres pays.
-    url: https://attalpresident.fr/actualites/france-2-gabriel-attal-fait-de-l-ecole-une-priorite-pour-preparer-l-avenir-du-pays
-    date: '2026-09-01'
-    support: site du candidat (entretien France 2)
+    texte: Une revalorisation de 200 euros nets par mois pour les enseignants dès 2027, qui peut atteindre 500 euros nets
+      en milieu de carrière.
+    url: https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: precise
   interpretation: Hausse nette ; coût employeur = net × (1 + cotisations salariales et patronales), profil par échelon à reconstituer.
   chiffrages_tiers:
@@ -757,43 +864,40 @@ mesures:
         bareme: fp_ratio_net_brut
         unite: net/brut
         source: https://www.fonction-publique.gouv.fr/files/files/publications/rapport-annuel/cc-2025-web.pdf
-        note: "INSEE Première n° 2100 : salaire net moyen 3 267 € pour 4 025 € brut (fonctionnaires de l'État, 2024), soit 0,81"
+        note: 'INSEE Première n° 2100 : salaire net moyen 3 267 € pour 4 025 € brut (fonctionnaires de l''État, 2024), soit
+          0,81'
       retour:
         valeur: 0.28
         unite: part de la rémunération brute revenant aux APU
         bareme: retour_prelevements_salaires_publics
-    explication: >-
-      Convention commune 1 : hausse nette convertie en brut hors cotisations employeurs (793 863 ETPT d'enseignants
-      du public, barème enseignants_etpt_public, × 200 € nets × 12 / 0,81, ratio net/brut du barème
-      fp_ratio_net_brut ≈ 2,35 Md€), nette des prélèvements qui reviennent aux APU (× (1 − 0,28)) : 1,69 Md€. Le
-      candidat annonce 2,5 à 3 Md€ (coût chargé, consigné en chiffrage tiers). Bas : +300 € en moyenne (200 € en
-      début et fin de carrière, 500 € en milieu), retour 0,25, plus ≈ 0,2 Md€ de pensions induites en 2032
-      (convention 2) : 2,85. Haut : retour 0,32 : 1,60. Montant nominal (hausse en euros nets, point d'indice gelé).
-      Montée : rentrée 2027 par loi de finances rectificative, puis année pleine.
+    explication: 'Convention commune 1 : hausse nette convertie en brut hors cotisations employeurs (793 863 ETPT d''enseignants
+      du public, barème enseignants_etpt_public, × 200 € nets × 12 / 0,81, ratio net/brut du barème fp_ratio_net_brut ≈ 2,35
+      Md€), nette des prélèvements qui reviennent aux APU (× (1 − 0,28)) : 1,69 Md€. Le candidat annonce 2,5 à 3 Md€ (coût
+      chargé, consigné en chiffrage tiers). Bas : +300 € en moyenne (200 € en début et fin de carrière, 500 € en milieu),
+      retour 0,25, plus ≈ 0,2 Md€ de pensions induites en 2032 (convention 2) : 2,85. Haut : retour 0,32 : 1,60. Montant nominal
+      (hausse en euros nets, point d''indice gelé). Montée : rentrée 2027 par loi de finances rectificative, puis année pleine.'
   confiance: moyenne
   verification:
     statut: corrige
     par: verificateur-sonnet
-    date: '2026-09-29'
-    commentaire: >-
-      Citation retrouvée dans la source (récupérée le 2026-09-29). Coût du candidat (2,5 à 3 Md€) cohérent avec un
-      contrôle indépendant : 0,79 M ETPT × 200 € × 12 × ≈ 1,45 (charges hors CAS) ≈ 2,7 Md€ avant retour ; la
-      mention « jusqu'à 500 € en milieu de carrière » pourrait pousser vers le haut (bas -3,0). Le retour de 25 %
-      n'est pas sourcé (voir fonctionnaires-moins-100000). Recalé sur les conventions communes du 29/09 : coût
-      recalculé en brut hors cotisations employeurs × (1 − 0,28) (convention 1) au lieu du coût chargé du candidat ×
-      (1 − un quart non sourcé) ; central −2,06 → −1,71, bas −3,0 → −2,88, haut −1,88 → −1,62. Harmonisation des
-      paramètres (30/09/2026) : ratio net/brut aligné sur le barème fp_ratio_net_brut (0,8 → 0,81, INSEE Première n°
-      2100) ; effectifs sur enseignants_etpt_public ; central −1,71 → −1,69, bas −2,88 → −2,85, haut −1,62 → −1,60.
+    date: '2026-12-30'
+    commentaire: 'Citation retrouvée dans la source (récupérée le 2026-09-29). Coût du candidat (2,5 à 3 Md€) cohérent avec
+      un contrôle indépendant : 0,79 M ETPT × 200 € × 12 × ≈ 1,45 (charges hors CAS) ≈ 2,7 Md€ avant retour ; la mention «
+      jusqu''à 500 € en milieu de carrière » pourrait pousser vers le haut (bas -3,0). Le retour de 25 % n''est pas sourcé
+      (voir fonctionnaires-moins-100000). Recalé sur les conventions communes du 29/09 : coût recalculé en brut hors cotisations
+      employeurs × (1 − 0,28) (convention 1) au lieu du coût chargé du candidat × (1 − un quart non sourcé) ; central −2,06
+      → −1,71, bas −3,0 → −2,88, haut −1,88 → −1,62. Harmonisation des paramètres (30/09/2026) : ratio net/brut aligné sur
+      le barème fp_ratio_net_brut (0,8 → 0,81, INSEE Première n° 2100) ; effectifs sur enseignants_etpt_public ; central −1,71
+      → −1,69, bas −2,88 → −2,85, haut −1,62 → −1,60. Programme de décembre 2026 : mêmes montants, chiffrage inchangé.'
 - id: aesh-revalorisation-corps
   libelle: Revaloriser les AESH et en faire un corps professionnel
   domaine: éducation
   citation:
-    texte: Gabriel Attal veut également poursuivre la revalorisation des accompagnants d’élèves en situation de handicap.
-      Après avoir augmenté leur rémunération de 100 euros nets par mois lorsqu’il était ministre de l’Éducation nationale,
-      il considère qu’il est nécessaire d’aller plus loin.
-    url: https://attalpresident.fr/actualites/france-2-gabriel-attal-fait-de-l-ecole-une-priorite-pour-preparer-l-avenir-du-pays
-    date: '2026-09-01'
-    support: site du candidat (entretien France 2)
+    texte: Gabriel Attal veut poursuivre cette revalorisation. Les moyens libérés par la baisse du nombre d'élèves doivent
+      servir à mieux rémunérer les professeurs et les personnels comme les AESH.
+    url: https://attalpresident.fr/programme/mesures/aesh-cent-euros-corps-dedie
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: vague
   interpretation: 'Montant non précisé ; ordre de grandeur de la précédente mesure : +100 € nets/mois.'
   chiffrable: false
@@ -808,17 +912,20 @@ mesures:
     sources:
     - https://www.senat.fr/rap/l25-139-313/l25-139-31310.html
     - retour_prelevements_salaires_publics
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Programme de décembre 2026 : corps professionnel confirmé, montant toujours absent.'
 - id: classes-moins-20-remplacants
   libelle: Moins de 20 élèves par classe en primaire et postes de remplaçants, grâce à la baisse démographique
   domaine: éducation
   citation:
-    texte: Alors que la baisse démographique va entraîner une diminution du nombre d’élèves, Gabriel Attal refuse d’en faire
-      une occasion de réaliser des économies sur l’École. Il veut au contraire utiliser cette évolution pour ramener les classes
-      du primaire à moins de 20 élèves . Dans les collèges et les lycées, la baisse des effectifs doit permettre de recréer
-      des postes de remplaçants .
-    url: https://attalpresident.fr/actualites/dans-le-monde-gabriel-attal-devoile-son-projet-pour-faire-notre-ecole-la-meilleure-d-europe
-    date: '2026-08-25'
-    support: site du candidat (compte rendu de l'entretien au Monde)
+    texte: Gabriel Attal veut que les moyens libérés par la démographie restent à l'École et servent à ramener les classes
+      du primaire à moins de vingt élèves d'ici cinq ans.
+    url: https://attalpresident.fr/programme/mesures/vingt-eleves-par-classe
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   interpretation: 'Redéploiement des postes libérés par la démographie : effet nul par rapport à une référence à effectifs
     d''enseignants constants ; coût seulement si des postes supplémentaires sont nécessaires. À arbitrer en phase 2 selon
@@ -827,15 +934,19 @@ mesures:
   raison_non_chiffrable: 'Redéploiement des postes libérés par la baisse démographique : effet nul par rapport à une référence
     sans tendanciel de dépense (REFERENCE.md) ; aucun poste supplémentaire annoncé.'
   sens_probable: neutre
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation du programme de décembre 2026.
 - id: choc-des-savoirs-certificat
   libelle: Rétablir le Choc des savoirs, certificat d'études en fin de CM2 et année passerelle
   domaine: éducation
   citation:
-    texte: Comme ministre de l’Éducation nationale, j’ai pris des décisions fortes en lançant le Choc des savoirs et comme
-      président de la République, l’une de mes premières décisions sera d’en rétablir les mesures.
-    url: https://attalpresident.fr/programme/education
-    date: consulté le 2026-09-29
-    support: site du candidat (programme)
+    texte: Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège.
+    url: https://attalpresident.fr/programme/mesures/groupes-de-niveau-college
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   interpretation: Groupes de niveau au collège (besoin d'heures d'enseignement) et année passerelle (une année de scolarité
     supplémentaire pour une partie des élèves).
@@ -847,22 +958,28 @@ mesures:
     central: -0.15
     bas: -0.4
     haut: -0.05
-    lecture: 'Groupes de niveau rétablis au collège (≈ 2 300 postes, comme à la rentrée 2024) et année passerelle pour une partie
-      des élèves, au coût d''un enseignant entrant (24 850 € net pour le solde, barème du 29/09) et à la marge d''une année de scolarité. Bas
-      : groupes dans toutes les matières et année passerelle large ; haut : moyens pris sur la baisse démographique.'
+    lecture: 'Groupes de niveau rétablis au collège (≈ 2 300 postes, comme à la rentrée 2024) et année passerelle pour une
+      partie des élèves, au coût d''un enseignant entrant (24 850 € net pour le solde, barème du 29/09) et à la marge d''une
+      année de scolarité. Bas : groupes dans toutes les matières et année passerelle large ; haut : moyens pris sur la baisse
+      démographique.'
     sources:
     - https://attalpresident.fr/programme/education
     - cout_enseignant_apu
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Citation du programme de décembre 2026 (année passerelle et certificat d''études : fiches annee-passerelle
+      et certificat-etudes-cm2).'
 - id: assistant-ia-eleves
   libelle: Assistant d'IA gratuit pour chaque élève
   domaine: éducation / numérique
   citation:
-    texte: Il souhaite également mettre gratuitement à disposition de chaque élève un assistant d’intelligence artificielle
-      sécurisé, souverain et validé par l’Éducation nationale. Cet outil pourrait réexpliquer une notion mal comprise, proposer
-      des exercices adaptés au niveau de l’élève ou encore identifier ses lacunes afin de l’aider à progresser.
-    url: https://attalpresident.fr/actualites/dans-le-monde-gabriel-attal-devoile-son-projet-pour-faire-notre-ecole-la-meilleure-d-europe
-    date: '2026-08-25'
-    support: site du candidat (compte rendu de l'entretien au Monde)
+    texte: Un tuteur d'intelligence artificielle gratuit, sécurisé, souverain et validé par l'Éducation nationale pour chaque
+      élève.
+    url: https://attalpresident.fr/programme/mesures/tuteur-numerique-souverain
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   interpretation: Commande publique à des entreprises (POLITICO, 24 sept. 2026) ; coût = licences × élèves. Le même entretien
     évoque un assistant médical IA pour tous les Français.
@@ -877,66 +994,82 @@ mesures:
       compris. Bas : 30 € par élève ; haut : outil public mutualisé. Pourrait être imputé sur le plan France 2040 (déjà chiffré).'
     sources:
     - https://attalpresident.fr/programme/education
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation du programme de décembre 2026.
 - id: plan-ia-france-2040
-  libelle: 'Plan « France 2040 » : 200 Md€ pour l''IA, la tech et l''innovation, moitié public'
+  libelle: 'Plan « France 2040 » : 200 Md€ pour l''IA et l''innovation d''ici 2040, moitié public'
   domaine: numérique / innovation
   citation:
-    texte: Pour ce plan d'ampleur, il convient de viser un objectif de 200 milliards d'euros, partagé à parité stricte entre
-      le financement public et privé. Pour que cet argent serve directement la croissance, il propose de rompre avec la culture
-      de la subvention pour adopter une logique de contrat et de commande publique
-    url: https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
-    date: '2026-06-17'
-    support: site du candidat (compte rendu de l'entretien aux Échos)
-  precision: partielle
-  interpretation: 100 Md€ publics sur 10 ans (« d’ici 10 ans ») soit ~10 Md€/an si linéaire ; part des crédits existants (France
-    2030) et part européenne (dette commune) à déduire.
+    texte: Gabriel Attal veut porter l'effort à 200 milliards d'euros d'ici 2040, partagés à égalité entre financement public
+      et privé.
+    url: https://attalpresident.fr/programme/mesures/plan-france-2040
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  interpretation: '100 Md€ publics d''ici 2040, soit treize budgets de 2028 à 2040 en rythme linéaire. Une autre fiche du
+    programme (interessement-vers-epargne-retraite) dit encore « d''ici dix ans » : lecture retenue en borne basse.'
   chiffrable: true
   nature: depense
   effet_solde_primaire:
-    central: -10.0
+    central: -7.69
     bas: -10.0
-    haut: -5.0
-    montee_en_charge: *id001
+    haut: -3.85
+    montee_en_charge:
+      '2027': 0
+      '2028': 0.2
+      '2029': 0.4
+      '2030': 0.6
+      '2031': 0.8
+      '2032': 1
   calcul:
     formule: -plan * part_publique / duree * (1 - part_ue)
     parametres:
       plan:
         valeur: 200
         unite: Md€
-        source: https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
+        source: https://attalpresident.fr/programme/mesures/plan-france-2040
       part_publique:
         valeur: 0.5
         unite: part
-        source: https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
-        note: « partagé à parité stricte entre le financement public et privé »
+        source: https://attalpresident.fr/programme/mesures/plan-france-2040
+        note: « partagés à égalité entre financement public et privé »
       duree:
-        valeur: 10
+        valeur: 13
         unite: ans
-        source: https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
-        note: « d’ici 10 ans »
+        source: https://attalpresident.fr/programme/mesures/plan-france-2040
+        note: '« d''ici 2040 » : budgets 2028 à 2040'
       part_ue:
         valeur: 0.0
         unite: part financée par la dette commune européenne
-        source: https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
-        note: 'le candidat veut « adosser » un plan européen à un endettement commun ; central : tout sur budget national'
-    explication: '100 Md€ publics sur dix ans, soit 10 Md€ par an en rythme linéaire (nominal). Haut : moitié portée par une
-      dette commune européenne (hors solde français). France 2030 s''achève en 2030 : pas de recouvrement avec la référence
-      en 2032.'
+        source: https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune
+        note: '« financée par le budget européen et par l''endettement commun » : politique européenne distincte ; central
+          : tout sur budget national'
+    explication: '100 Md€ publics sur treize ans (2028-2040), soit 7,69 Md€ par an en rythme linéaire (nominal). Bas : dix
+      ans (autre horizon cité par le programme), 10 Md€ par an. Haut : moitié portée par une dette commune européenne (hors
+      solde français), 3,85. France 2030 s''achève en 2030 : pas de recouvrement avec la référence en 2032.'
   confiance: faible
   verification:
-    statut: ok
+    statut: corrige
     par: passe-sources
-    date: '2026-09-29'
-    commentaire: "Passe sources : compte rendu des Échos relu ; aucune durée explicite pour les 200 Md€. Deux lectures : « d'ici 10 ans » (seul horizon cité, 10 Md€ publics par an, central et bas) ou horizon du nom du plan, 2040 (≈ 14 ans de 2027 à 2040, ≈ 7,1 Md€ par an), comprise dans la fourchette (haut −5, dette commune européenne). Montants inchangés. Vérification précédente (verificateur-sonnet, 29/09, ok) : Citation retrouvée : 200 Md€ à parité public/privé ; « d'ici 10 ans » porte sur l'objectif de première puissance européenne d'IA et non expressément sur le calendrier des 200 Md€ (durée de 10 ans = hypothèse). Confiance faible, cohérent."
+    date: '2026-12-30'
+    commentaire: 'Passe sources : compte rendu des Échos relu ; aucune durée explicite pour les 200 Md€. Deux lectures : «
+      d''ici 10 ans » (seul horizon cité, 10 Md€ publics par an, central et bas) ou horizon du nom du plan, 2040 (≈ 14 ans
+      de 2027 à 2040, ≈ 7,1 Md€ par an), comprise dans la fourchette (haut −5, dette commune européenne). Montants inchangés.
+      Vérification précédente (verificateur-sonnet, 29/09, ok) : Citation retrouvée : 200 Md€ à parité public/privé ; « d''ici
+      10 ans » porte sur l''objectif de première puissance européenne d''IA et non expressément sur le calendrier des 200
+      Md€ (durée de 10 ans = hypothèse). Confiance faible, cohérent. Programme de décembre 2026 : durée explicite (« d''ici
+      2040 ») ; central −10,0 → −7,69, haut −5,0 → −3,85, bas inchangé.'
 - id: credit-impot-productivite-ia
   libelle: Crédit d'impôt productivité pour l'adoption de l'IA par les entreprises
   domaine: fiscalité des entreprises / numérique
   citation:
-    texte: il propose la création d’un crédit d’impôt productivité qui permettrait de financer l’adoption, la généralisation
-      et la diffusion de l’IA dans les entreprises françaises.
-    url: https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
-    date: '2026-06-17'
-    support: site du candidat (compte rendu de l'entretien aux Échos)
+    texte: Gabriel Attal propose aussi un crédit d'impôt productivité pour aider les PME et les ETI à adopter l'IA
+    url: https://attalpresident.fr/programme/mesures/plan-france-2040
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: vague
   interpretation: Taux, assiette et plafond non précisés.
   chiffrable: false
@@ -952,14 +1085,20 @@ mesures:
     sources:
     - https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Depenses-fiscales.pdf
     - depenses_fiscales_total
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Programme de décembre 2026 : bénéficiaires précisés (PME et ETI), taux et plafond toujours absents.'
 - id: formation-ia-20-millions
-  libelle: Former 20 millions de salariés à l'IA d'ici 2030
+  libelle: Former 20 millions de salariés à l'IA
   domaine: formation / numérique
   citation:
-    texte: Il fixe un objectif national d'urgence consistant à former 20 millions de salariés français à l'IA d'ici à 2030
-    url: https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
-    date: '2026-06-17'
-    support: site du candidat (compte rendu de l'entretien aux Échos)
+    texte: 'Gabriel Attal fixe un objectif national d''urgence : former 20 millions de salariés à l''IA, à tous les niveaux
+      de qualification'
+    url: https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: precise
   interpretation: Coût public = part non financée par les entreprises (CPF, plan de formation) × coût unitaire d'une formation
     courte.
@@ -971,23 +1110,27 @@ mesures:
     bas: -1.5
     haut: 0.0
     lecture: '20 millions de formations courtes (≈ 300 €) d''ici 2030, dont un tiers à la charge du CPF (France compétences,
-      dans les APU) : ≈ 0,5 Md€ par an jusqu''en 2030, moins en 2032 une fois l''objectif atteint. Bas : part publique de moitié
-      et poursuite après 2030 ; haut : financement par les entreprises.'
+      dans les APU) : ≈ 0,5 Md€ par an jusqu''en 2030, moins en 2032 une fois l''objectif atteint. Bas : part publique de
+      moitié et poursuite après 2030 ; haut : financement par les entreprises.'
     sources:
     - https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation du programme de décembre 2026.
 - id: garde-enfants-livret-200000
   libelle: Livret d'épargne garde d'enfants et formation de 200 000 professionnels de la petite enfance d'ici 2030
   domaine: politique familiale
   citation:
-    texte: Je propose un nouveau livret d’épargne , sur le modèle du livret A, pour orienter l’épargne des Français vers le
-      financement de nouvelles places en crèche. Je propose également de former 200 000 professionnels de la petite enfance
-      d’ici 2030.
-    url: https://attalpresident.fr/programme/travail-salaires
-    date: consulté le 2026-09-29
-    support: site du candidat (programme)
+    texte: Gabriel Attal veut créer un livret garde d'enfant, sur le modèle du livret A. L'épargne qu'il collecte finance
+      de nouvelles places en crèche.
+    url: https://attalpresident.fr/programme/mesures/livret-garde-d-enfant
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   interpretation: Livret sur le modèle du livret A (exonération d'IR et de prélèvements sociaux → dépense fiscale) ; formation
-    de 200 000 professionnels (coût de formation).
+    de 200 000 professionnels (coût de formation). Les 90 000 places de crèche sont chiffrées à part (creches-90000-places).
   chiffrable: false
   raison_non_chiffrable: Paramètres du livret (exonération, plafond) et coût de formation non précisés ; le livret mobilise
     de l'épargne privée.
@@ -996,19 +1139,24 @@ mesures:
     central: -0.2
     bas: -0.6
     haut: -0.05
-    lecture: 'Livret défiscalisé de 10 à 20 Md€ d''encours rémunéré 2 à 3 % (IR et prélèvements sociaux perdus ≈ 0,1 Md€) et
-      formation de 200 000 professionnels en partie financée par l''État et les régions. Bas : encours élevé et formation publique
-      ; haut : encours faible, formation par les employeurs.'
+    lecture: 'Livret défiscalisé de 10 à 20 Md€ d''encours rémunéré 2 à 3 % (IR et prélèvements sociaux perdus ≈ 0,1 Md€)
+      et formation de 200 000 professionnels en partie financée par l''État et les régions. Bas : encours élevé et formation
+      publique ; haut : encours faible, formation par les employeurs.'
     sources:
     - https://attalpresident.fr/actualites/gabriel-attal-annonce-ses-premieres-mesures-pour-les-familles-monoparentales-a-la-premiere-universite-d-ete
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation du programme de décembre 2026.
 - id: pensions-alimentaires-defiscalisation
   libelle: Défiscaliser les pensions alimentaires reçues pour les enfants
   domaine: fiscalité des ménages
   citation:
-    texte: Défiscaliser les pensions alimentaires reçues pour les enfants.
-    url: https://attalpresident.fr/actualites/gabriel-attal-annonce-ses-premieres-mesures-pour-les-familles-monoparentales-a-la-premiere-universite-d-ete
-    date: '2026-08-28'
-    support: site du candidat
+    texte: Ne plus imposer les pensions alimentaires perçues pour les enfants.
+    url: https://attalpresident.fr/programme/mesures/defiscaliser-pensions-alimentaires
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: precise
   interpretation: Suppression de l'imposition à l'IR des pensions alimentaires reçues pour les enfants ; question de la déduction
     symétrique chez le parent versant (maintenue ?).
@@ -1018,7 +1166,13 @@ mesures:
     central: -0.4
     bas: -0.47
     haut: -0.4
-    montee_en_charge: *id002
+    montee_en_charge:
+      '2027': 0
+      '2028': 1
+      '2029': 1
+      '2030': 1
+      '2031': 1
+      '2032': 1
   calcul:
     formule: -cout
     parametres:
@@ -1040,20 +1194,19 @@ mesures:
   verification:
     statut: ok
     par: verificateur-sonnet
-    date: '2026-09-29'
-    commentaire: "Citation retrouvée dans la source (récupérée le 2026-09-29). Extrait du Sénat relu (« coût évalué à 400 millions d'euros »), estimation du sénateur, sans chiffrage DGFiP ; la mesure de 400 M€ est plutôt un majorant (le texte lui-même le dit)."
+    date: '2026-12-30'
+    commentaire: Citation retrouvée dans la source (récupérée le 2026-09-29). Extrait du Sénat relu (« coût évalué à 400 millions
+      d'euros »), estimation du sénateur, sans chiffrage DGFiP ; la mesure de 400 M€ est plutôt un majorant (le texte lui-même
+      le dit). Citation du programme de décembre 2026 ; chiffrage inchangé.
 - id: carburant-bareme-bonus-e85
-  libelle: 'Carburants : barème kilométrique revalorisé, bonus électrique occasion, moitié du boîtier E85, prime employeur
-    1 000 €'
+  libelle: Voiture électrique à 10 000 €, leasing social et bonus étendus à l'occasion, boîtiers E85, barème kilométrique
   domaine: énergie / pouvoir d'achat
   citation:
-    texte: Il propose notamment de revaloriser le barème kilométrique pour les salariés du privé, les indépendants et les
-      agents publics , d’étendre le bonus électrique aux véhicules d’occasion et de financer la moitié du coût d’installation
-      d’un boîtier E85. Il soutient également l’élargissement des aides aux gros rouleurs et le relèvement à 1 000 euros de
-      la prime carburant pouvant être versée par les employeurs sans charges ni impôts.
-    url: https://attalpresident.fr/actualites/gabriel-attal-presente-un-plan-de-desendettement-et-un-messmer-ii-pour-sortir-des-dependances-francaises
-    date: '2026-09-23'
-    support: site du candidat
+    texte: Le leasing social et le bonus électrique étendus aux voitures d'occasion, et un leasing pour les travailleurs de
+      première ligne.
+    url: https://attalpresident.fr/programme/mesures/leasing-electrique-premiere-ligne
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   interpretation: 'Quatre sous-mesures (dépense fiscale IR, bonus, aide à l''équipement, exonération). Le plafond de la prime
     employeur a été porté à 1 000 € par le gouvernement le 22 sept. 2026 : vérifier si la mesure est déjà dans la législation
@@ -1073,77 +1226,21 @@ mesures:
     sources:
     - https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Depenses-fiscales.pdf
     - ir_rendement
-- id: heures-supplementaires-defiscalisation
-  libelle: Défiscaliser les heures supplémentaires
-  domaine: fiscalité des ménages
-  citation:
-    texte: Défiscaliser les heures supplémentaires.
-    url: https://www.ifrap.org/comparateurs/presidentielles-2027
-    date: consulté le 2026-09-29
-    support: comparateur de programmes (Fondation IFRAP), source primaire non retrouvée
-  precision: vague
-  interpretation: 'Source primaire introuvable (recherche du 30/09/2026) : ni le site de campagne (programme « Travail & salaires »
-    et 136 pages du site relues le 30 septembre 2026) ni les entretiens repris ne promettent de défiscalisation ; la page Travail & salaires promet
-    seulement de « supprimer le plafond d''heures supplémentaires fixé par le Code du travail » (mesure heures-sup-plafond-constitution-travail).
-    Origine probable de la ligne IFRAP : l''entretien au Figaro du 30 avril 2026 (rapporté par l''AFP, https://www.france24.com/fr/info-en-continu/20260430-attal-continue-de-d%C3%A9velopper-la-th%C3%A9matique-travail-en-vue-de-2027),
-    où le candidat défend la défiscalisation existante contre les 37 heures de Jordan Bardella (« sa proposition empêcherait
-    les Français de bénéficier de la majoration et de la défiscalisation des heures supplémentaires », passage reproduit sur X,
-    https://x.com/Solange__C/status/2049950818363932971) : c''est un maintien du droit en vigueur, pas une promesse nouvelle.
-    Les heures supplémentaires sont déjà exonérées d''IR jusqu''à 7 500 €/an (la défiscalisation totale votée en première lecture
-    du PLF 2026 n''a pas été retenue) ; lecture possible : relèvement ou suppression du plafond.'
-  chiffrable: false
-  raison_non_chiffrable: 'Source secondaire seulement (comparateur IFRAP), source primaire introuvable ; les heures supplémentaires
-    sont déjà exonérées d''IR jusqu''à 7 500 € (barème hs_exoneration_cout) : promesse non distinguable du droit en vigueur.'
-  sens_probable: neutre
   verification:
     statut: ok
-    par: passe-sources
-    date: '2026-09-29'
-    commentaire: 'Phrase retrouvée dans le comparateur IFRAP (rubrique Emploi & travail) ; aucune source primaire (site de campagne
-      entier relu, recherche web) ; maintenue en non chiffrable, sens neutre. Recherche du 30/09/2026 : source primaire toujours
-      introuvable ; l''entretien au Figaro du 30 avril 2026 défend la défiscalisation existante, ce qui confirme la lecture
-      « droit en vigueur » (sens neutre).'
-- id: impots-classes-moyennes-2md
-  libelle: Baisser de 2 Md€ les impôts des classes moyennes
-  domaine: fiscalité des ménages
-  citation:
-    texte: Baisser de 2 Md€ les impôts pour les classes moyennes.
-    url: https://www.ifrap.org/comparateurs/presidentielles-2027
-    date: consulté le 2026-09-29
-    support: comparateur de programmes (Fondation IFRAP), source primaire non retrouvée
-  precision: precise
-  interpretation: 'Source primaire de campagne introuvable (site de campagne relu en entier le 29 septembre 2026, recherche
-    web ; nouvelle recherche du 30 septembre 2026 sur les 136 pages du site et dans la presse, sans résultat). Le montant correspond à l''engagement de 2023-2024 de l''exécutif, que Gabriel Attal, Premier ministre, promettait de
-    tenir (« l''engagement d''une baisse de 2 milliards d''euros pour les ménages "sera tenu" », franceinfo, 18 avril 2024,
-    https://www.franceinfo.fr/economie/impots/impots-gabriel-attal-promet-que-l-engagement-d-une-baisse-de-2-milliards-d-euros-pour-les-menages-sera-tenu_6494729.html)
-    ; rien n''établit sa reprise dans le programme 2027 (le candidat dit « aucune hausse d''impôt », pas de baisse chiffrée).'
-  chiffrable: false
-  raison_non_chiffrable: 'Engagement gouvernemental de 2024 rapporté par un comparateur, sans source de campagne 2026 : non
-    retenu dans le solde principal ; ordre de grandeur en estimation indicative.'
-  sens_probable: cout
-  estimation_indicative:
-    central: -2.0
-    bas: -2.0
-    haut: 0.0
-    lecture: '2 Md€ nominaux de baisse d''impôt sur le revenu si la promesse de 2024 est reprise (montant du comparateur IFRAP)
-      ; haut 0 : promesse non reprise.'
-    sources:
-    - https://www.ifrap.org/comparateurs/presidentielles-2027
-    - https://www.franceinfo.fr/economie/impots/impots-gabriel-attal-promet-que-l-engagement-d-une-baisse-de-2-milliards-d-euros-pour-les-menages-sera-tenu_6494729.html
-  verification:
-    statut: corrige
-    par: passe-sources
-    date: '2026-09-29'
-    commentaire: "Passe sources : aucune source primaire de campagne ; le chiffre remonte à l'engagement de 2023-2024 (franceinfo, 18 avril 2024). Mesure passée en non chiffrable avec estimation indicative (−2 ; bas −2 ; haut 0) : le solde principal gagne 2,0 Md€. Vérification précédente (verificateur-sonnet, 29/09, ok) : le comparateur IFRAP contient bien la phrase attribuée à Gabriel Attal ; source secondaire, haut 0 défendable, montant nominal."
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Citation du programme de décembre 2026 (boîtiers E85 : fiche boitiers-e85 ; barème kilométrique : plan du
+      23 septembre) ; ni volume ni montant publiés.'
 - id: logement-statut-bailleur-prive
   libelle: Statut du bailleur privé et incitations aux maires bâtisseurs
   domaine: logement
   citation:
-    texte: Il propose notamment un véritable statut du bailleur privé , une simplification massive des règles de construction
-      et davantage d’incitations pour les maires qui autorisent de nouveaux logements.
-    url: https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027
-    date: '2026-08-27'
-    support: site du candidat (compte rendu du débat du Medef)
+    texte: 'Gabriel Attal veut réformer le statut du bailleur privé : une fiscalité stable et lisible, qui reconnaît le propriétaire
+      qui loue comme un investisseur utile au pays.'
+    url: https://attalpresident.fr/programme/mesures/statut-du-bailleur-prive
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: vague
   interpretation: 'Statut fiscal (amortissement du bien locatif) : dépense fiscale ; le dispositif Jeanbrun (LF 2026) est
     déjà dans la référence. Objectif de 400 000 logements/an selon le comparateur IFRAP, absent du site de campagne (recherche
@@ -1160,16 +1257,19 @@ mesures:
       : coût supplémentaire de l''ordre de 0,5 Md€. Bas : amortissement ouvert au stock ; haut : simple reconduction du Jeanbrun.'
     sources:
     - https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Depenses-fiscales.pdf
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation du programme de décembre 2026.
 - id: justice-3000-magistrats-prisons
   libelle: Recruter 3 000 magistrats et greffiers et construire des places de prison
   domaine: justice
   citation:
-    texte: Cette modernisation doit également s’accompagner d’un effort continu en matière de ressources humaines, avec le
-      recrutement de 3 000 magistrats et greffiers supplémentaires afin d’accélérer le traitement des procédures et de désengorger
-      les juridictions.
-    url: https://attalpresident.fr/actualites/gabriel-attal-dans-le-figaro-appelle-a-une-nouvelle-justice
-    date: '2026-06-12'
-    support: site du candidat (compte rendu de l'entretien au Figaro)
+    texte: Gabriel Attal veut recruter 3 000 magistrats et greffiers supplémentaires.
+    url: https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   interpretation: '3 000 ETP (répartition magistrats/greffiers à supposer) ; places de prison : nombre non précisé (loi d''exception
     « Notre-Dame »).'
@@ -1179,7 +1279,13 @@ mesures:
     central: -0.09
     bas: -0.13
     haut: -0.09
-    montee_en_charge: *id001
+    montee_en_charge:
+      '2027': 0
+      '2028': 0.2
+      '2029': 0.4
+      '2030': 0.6
+      '2031': 0.8
+      '2032': 1
   calcul:
     formule: -(magistrats * cout_magistrat + (etp - magistrats) * cout_greffier) / 1e9
     parametres:
@@ -1192,8 +1298,8 @@ mesures:
         unite: ETP
         source: https://www.justice.gouv.fr/actualites/espace-presse/renforcement-historique-du-nombre-magistrats-greffiers-perspectives-lannee-2026
         note: 'répartition non précisée par le candidat. Convention : même proportion que la LOPJ 2023-2027 (« le recrutement
-          de 1 500 magistrats, 1 800 greffiers et 1 100 attachés de justice ») : 3 000 × 1 500 / 3 300 ≈ 1 364 magistrats et
-          1 636 greffiers'
+          de 1 500 magistrats, 1 800 greffiers et 1 100 attachés de justice ») : 3 000 × 1 500 / 3 300 ≈ 1 364 magistrats
+          et 1 636 greffiers'
       cout_magistrat:
         valeur: 37000
         unite: € par ETP et par an
@@ -1203,18 +1309,25 @@ mesures:
         unite: € par ETP et par an
         bareme: cout_greffier_apu
     explication: 'Convention commune 1 (postes créés) : 3 000 ETP, répartis comme la LOPJ 2023-2027 (1 364 magistrats, 1 636
-      greffiers), au coût d''un
-      entrant pour le solde des APU (cout_magistrat_apu 37 000 €, cout_greffier_apu 24 790 € : brut hors cotisations
-      employeurs, net des retours). Point d''indice gelé en référence : pas de projection au PIB. Bas : agents moyens (haut
-      des barèmes : 62 200 € et 28 770 €).
-      Haut : greffiers au bas du barème (23 410 €). Places de prison
-      non chiffrées (nombre non précisé).'
+      greffiers), au coût d''un entrant pour le solde des APU (cout_magistrat_apu 37 000 €, cout_greffier_apu 24 790 € : brut
+      hors cotisations employeurs, net des retours). Point d''indice gelé en référence : pas de projection au PIB. Bas : agents
+      moyens (haut des barèmes : 62 200 € et 28 770 €). Haut : greffiers au bas du barème (23 410 €). Places de prison non
+      chiffrées (nombre non précisé).'
   confiance: moyenne
   verification:
     statut: corrige
     par: passe-sources
-    date: '2026-09-29'
-    commentaire: "Passe sources : répartition moitié-moitié (hypothèse) remplacée par la proportion de la LOPJ 2023-2027 (1 500 magistrats pour 1 800 greffiers, justice.gouv.fr) ; effet < 0,01 Md€, montants inchangés à l'arrondi (−0,09 ; bas −0,13 ; haut −0,09). Vérification précédente (verificateur-sonnet, 29/09, corrige) : Citation retrouvée dans la source (récupérée le 2026-09-29). Effectif (3 000 magistrats et greffiers « supplémentaires ») exact. Peut recouper la LOPJ 2023-2027 déjà en référence (« effort continu ») : haut plausible. Places de prison non chiffrées (aucun nombre). Recalé sur les conventions communes du 29/09 : barèmes cout_magistrat_apu et cout_greffier_apu (coût d'un entrant pour le solde des APU, convention 1) au lieu du coût moyen hors CAS d'un magistrat × (1 − un quart non sourcé) ; central −0,22 → −0,09, bas −0,42 → −0,13 (agents moyens), haut −0,11 → −0,09. Recalé sur les barèmes sourcés du 29/09 : cout_greffier_apu 23 300 → 24 790 € (haut 26 700 → 28 770, bas 22 100 → 23 410) ; montants inchangés à l'arrondi (−0,091 ; bas −0,132 ; haut −0,089)."
+    date: '2026-12-30'
+    commentaire: 'Passe sources : répartition moitié-moitié (hypothèse) remplacée par la proportion de la LOPJ 2023-2027 (1
+      500 magistrats pour 1 800 greffiers, justice.gouv.fr) ; effet < 0,01 Md€, montants inchangés à l''arrondi (−0,09 ; bas
+      −0,13 ; haut −0,09). Vérification précédente (verificateur-sonnet, 29/09, corrige) : Citation retrouvée dans la source
+      (récupérée le 2026-09-29). Effectif (3 000 magistrats et greffiers « supplémentaires ») exact. Peut recouper la LOPJ
+      2023-2027 déjà en référence (« effort continu ») : haut plausible. Places de prison non chiffrées (aucun nombre). Recalé
+      sur les conventions communes du 29/09 : barèmes cout_magistrat_apu et cout_greffier_apu (coût d''un entrant pour le
+      solde des APU, convention 1) au lieu du coût moyen hors CAS d''un magistrat × (1 − un quart non sourcé) ; central −0,22
+      → −0,09, bas −0,42 → −0,13 (agents moyens), haut −0,11 → −0,09. Recalé sur les barèmes sourcés du 29/09 : cout_greffier_apu
+      23 300 → 24 790 € (haut 26 700 → 28 770, bas 22 100 → 23 410) ; montants inchangés à l''arrondi (−0,091 ; bas −0,132
+      ; haut −0,089). Programme de décembre 2026 : effectif confirmé ; places de prison toujours sans nombre.'
 - id: geoenergie-fonds-chaleur
   libelle: Doubler les aides à la géoénergie (80 → 160 M€) à enveloppe constante
   domaine: énergie
@@ -1258,65 +1371,91 @@ mesures:
   chiffrable: false
   raison_non_chiffrable: 'Instrument non précisé (régulation, contrats EDF, fiscalité) : effet budgétaire non identifiable.'
   sens_probable: incertain
-- id: defense-moyens
-  libelle: Continuer à augmenter les moyens de la défense
+- id: defense-3-pct-pib-2032
+  libelle: Porter l'effort de défense à 3 % du PIB en 2032, puis 3,5 % en 2035
   domaine: défense
   citation:
-    texte: Dans un monde où la guerre refait surface, où les empires avancent, où les cyberattaques se multiplient, nous devons
-      continuer à augmenter les moyens de notre défense et surtout, surtout, la préparer aux guerres de demain.
-    url: https://attalpresident.fr/programme/frontieres
-    date: consulté le 2026-09-29
-    support: site du candidat (programme)
-  precision: vague
-  chiffrable: false
-  raison_non_chiffrable: 'Trop vague : aucune cible au-delà de la LPM (nouveau livre blanc annoncé).'
-  sens_probable: cout
-  estimation_indicative:
-    central: -1.8
+    texte: Gabriel Attal veut porter l'effort de défense à 3 % de la richesse nationale d'ici 2032, puis à 3,5 % en 2035.
+    url: https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  interpretation: 'Écart avec la référence : la loi de programmation militaire actualisée vise 2,5 % au moins en 2030 et 3,5
+    % à l''horizon 2035, soit environ 2,9 % en 2032 par interpolation (convention du barème).'
+  chiffrable: true
+  nature: depense
+  effet_solde_primaire:
+    central: -3.6
     bas: -7.2
     haut: 0.0
-    lecture: 'La référence du chiffrage prolonge déjà la LPM actualisée vers 3,5 % du PIB en 2035 (≈ 2,9 % en 2032, barème
-      defense_0_1_point_pib_2032). Le candidat ne donne aucune cible : il renvoie à « un nouveau Livre blanc de la défense dès
-      2027 » et à une revue des programmes (Aix-en-Provence, 3 juillet 2026 ; Eurosatory, 16 juin 2026). Convention : dépassement
-      de 0,05 point de PIB au central (1,8 Md€) parce que « continuer à augmenter » ne dit pas d''aller au-delà de la trajectoire
-      déjà votée et que le candidat lie la souveraineté à l''équilibre budgétaire en dix ans ; bas : 0,2 point (7,2 Md€) ;
-      haut : trajectoire de référence (0).'
-    sources:
-    - defense_0_1_point_pib_2032
-    - https://attalpresident.fr/actualites/aux-rencontres-economiques-d-aix-en-provence-gabriel-attal-appelle-la-france-a-preparer-les-guerres-de-demain
+    montee_en_charge:
+      '2027': 0
+      '2028': 0.2
+      '2029': 0.4
+      '2030': 0.6
+      '2031': 0.8
+      '2032': 1
+  calcul:
+    formule: -(cible - reference) * 10 * dixieme
+    parametres:
+      cible:
+        valeur: 3.0
+        unite: '% du PIB en 2032'
+        source: https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035
+      reference:
+        valeur: 2.9
+        unite: '% du PIB en 2032'
+        source: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054694832
+        note: 2,5 % en 2030 et 3,5 % en 2035, interpolation linéaire
+      dixieme:
+        valeur: 3.6
+        bareme: defense_0_1_point_pib_2032
+        unite: Md€ par 0,1 point de PIB
+    explication: '0,1 point de PIB de plus que la référence en 2032 : 3,6 Md€. Bas : trajectoire de référence à 2,8 % (0,2
+      point) : 7,2. Haut : la référence atteint déjà 3 % en 2032 : 0.'
+  confiance: faible
   verification:
     statut: ok
-    par: passe-sources
-    date: '2026-09-29'
-    commentaire: Aucune cible chiffrée dans les sources de campagne (programme Frontières, Eurosatory, Aix-en-Provence) ; le
-      dépassement de 0,05 point est écrit comme convention, fourchette 0 à 0,2 point.
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Remplace defense-moyens (non chiffrable faute de cible) : le programme de décembre 2026 donne une cible
+      datée. Très sensible à la convention de référence 2030-2035, non votée année par année.'
 - id: regle-or-referendum
   libelle: Règle d'or d'équilibre budgétaire dans la Constitution par référendum, « impunité zéro »
   domaine: institutions
   citation:
-    texte: Surtout, il propose d'inscrire par référendum une « règle d'or » d'équilibre budgétaire dans la Constitution, inspirée
-      directement du modèle allemand.
-    url: https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037
-    date: '2026-07-03'
-    support: site du candidat (compte rendu de l'entretien au Parisien)
+    texte: 'Une double règle d''or inscrite dans la Constitution par référendum : plus de déficit public en dehors d''une
+      crise, et des générations futures qui ne soient plus sacrifiées.'
+    url: https://attalpresident.fr/programme/mesures/regle-d-or-constitution
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: partielle
   chiffrable: false
   raison_non_chiffrable: 'NON_BUDGETAIRE : règle constitutionnelle et responsabilité politique, sans effet mécanique.'
   sens_probable: neutre
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation du programme de décembre 2026.
 - id: loi-stabilite-fiscale-10-ans
-  libelle: Loi de stabilité fiscale et économique sur dix ans (CIR, pacte Dutreil)
+  libelle: Loi de paix fiscale et normative sur cinq ans (CIR, pacte Dutreil)
   domaine: fiscalité
   citation:
-    texte: Pour mettre fin à l’incertitude fiscale qui pèse sur les entreprises depuis la dissolution, Gabriel Attal propose
-      dès 2027 une loi de stabilité fiscale et économique sur dix ans . Celle-ci garantirait notamment la pérennité du crédit
-      d’impôt recherche et du pacte Dutreil.
-    url: https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027
-    date: '2026-08-27'
-    support: site du candidat (compte rendu du débat du Medef)
+    texte: Gabriel Attal propose, dès 2027, une loi de paix fiscale et normative sur cinq ans, pour plus de visibilité et
+      moins de normes.
+    url: https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: precise
   chiffrable: false
   raison_non_chiffrable: 'Maintien de dispositifs existants : aucun effet par rapport à la référence.'
   sens_probable: neutre
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: 'Programme de décembre 2026 : durée ramenée de dix à cinq ans (identifiant conservé).'
 - id: epargne-salariale-per
   libelle: Fléchage obligatoire de 50 % de l'intéressement et de la participation vers l'épargne retraite
   domaine: épargne
@@ -1361,16 +1500,20 @@ mesures:
   libelle: Suppression du juge d'application des peines, comparution immédiate des mineurs
   domaine: justice
   citation:
-    texte: Il a notamment rappelé sa loi sur la justice des mineurs, qui prévoit notamment la comparution immédiate pour les
-      mineurs récidivistes et la remise en cause de l’excuse de minorité, n'excluant pas une évolution de la Constitution
-      après les censures du Conseil constitutionnel.
-    url: https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne
-    date: '2026-06-01'
-    support: site du candidat (entretien RTL)
+    texte: Supprimer le juge de l'application des peines pour libérer 450 postes de magistrat et les affecter là où la justice
+      manque.
+    url: https://attalpresident.fr/programme/mesures/suppression-juge-application-peines
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: precise
   chiffrable: false
   raison_non_chiffrable: 'NON_BUDGETAIRE : procédure pénale.'
   sens_probable: neutre
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Citation du programme de décembre 2026 ; 450 postes réaffectés, sans effet sur le solde.
 - id: ukraine-avoirs-russes
   libelle: Financer l'aide à l'Ukraine par la saisie des avoirs russes gelés
   domaine: international
@@ -1384,44 +1527,18 @@ mesures:
   chiffrable: false
   raison_non_chiffrable: 'NON_BUDGETAIRE : financement européen, hors solde des administrations françaises.'
   sens_probable: neutre
-- id: mutuelle-publique-1-euro
-  libelle: Complémentaire santé publique à 1 € par jour
-  domaine: santé
-  citation:
-    texte: Dans le volet santé, Gabriel Attal a défendu l'idée d'une mise en place d'une complémentaire santé "publique" à
-      "1 euro par jour" pour ceux qui ne sont pas couverts par une mutuelle.
-    url: https://www.egora.fr/actus-pro/politiques/attal-promet-une-mutuelle-1-euro-par-jour
-    date: '2024-06-15'
-    support: presse (campagne des législatives 2024)
-  precision: vague
-  chiffrable: false
-  raison_non_chiffrable: Promesse des législatives de 2024 (Premier ministre), non retrouvée dans les sources de campagne
-    2026 (site de campagne relu en entier le 29 septembre 2026 ; source primaire introuvable) ; reprise par certains agrégateurs.
-    Non retenue en l'état.
-  sens_probable: cout
-  estimation_indicative:
-    central: -0.5
-    bas: -1.5
-    haut: -0.1
-    lecture: 'Complémentaire publique à 365 € par an ouverte aux personnes sans mutuelle (≈ 4 % de la population, dont une partie
-      déjà éligible à la complémentaire santé solidaire) : 1 à 1,5 million d''adhérents, au déficit moyen de 300 à 400 € (prestations
-      complémentaires moyennes ≈ 700 €, sélection adverse). Bas : 3 millions d''adhérents ; haut : faible recours. Promesse
-      de 2024, non reconfirmée en 2026.'
-    sources:
-    - https://www.egora.fr/actus-pro/politiques/attal-promet-une-mutuelle-1-euro-par-jour
 - id: batiments-scolaires-adaptation-climat
-  libelle: Adapter l'ensemble des établissements scolaires au changement climatique en cinq ans
+  libelle: Lancer en cinq ans l'adaptation de tous les établissements scolaires et des hôpitaux au changement climatique
   domaine: éducation
   citation:
-    texte: Il annonce aussi vouloir augmenter les moyens de l'Education nationale, en relevant nettement le salaire des enseignants,
-      et promet d'adapter en cinq ans l'ensemble des bâtiments scolaires au changement climatique.
-    url: https://www.franceinfo.fr/politique/gabriel-attal/je-veux-etre-le-president-qui-parlera-a-la-jeunesse-parce-qu-il-la-comprend-en-meeting-a-lyon-gabriel-attal-tente-de-relancer-sa-campagne-en-pleine-mobilisation-lyceenne_8231377.html
-    date: '2026-10-10'
-    support: 'presse (compte rendu du meeting de Lyon) ; AFP (Orange Actu, même jour) : donnera « cinq ans » à son gouvernement
-      pour adapter « l’ensemble de nos établissements scolaires »'
+    texte: Élu Président de la République, il fera lancer en cinq ans l'adaptation au changement climatique de tous les établissements
+      scolaires et des hôpitaux.
+    url: https://attalpresident.fr/programme/mesures/ecoles-adaptees-changement-climatique
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
   precision: vague
-  interpretation: 'Bâti scolaire relevant surtout des collectivités (communes, départements, régions) ; ni montant, ni part
-    de l''État, ni nature des travaux (rafraîchissement, isolation, végétalisation) annoncés.'
+  interpretation: Bâti scolaire relevant surtout des collectivités (communes, départements, régions) ; ni montant, ni part
+    de l'État, ni nature des travaux (rafraîchissement, isolation, végétalisation) annoncés.
   chiffrable: false
   raison_non_chiffrable: Ni enveloppe, ni périmètre de travaux, ni répartition entre l'État et les collectivités ; le coût
     dépend entièrement du niveau d'adaptation retenu.
@@ -1429,28 +1546,495 @@ mesures:
   verification:
     statut: ok
     par: veille-2026-10-11
-    date: '2026-10-11'
-    commentaire: Citation relue dans l'article franceinfo du 10 octobre 2026 (extraction texte, sous-chaîne exacte) et confirmée
-      par la dépêche AFP reprise par Orange Actu le même jour. Aucun chiffre publié ; non chiffrable.
-- id: engagement-civique-un-mois
-  libelle: Un mois d'engagement civique pour chaque jeune avant 25 ans
+    date: '2026-12-30'
+    commentaire: 'Citation relue dans l''article franceinfo du 10 octobre 2026 (extraction texte, sous-chaîne exacte) et confirmée
+      par la dépêche AFP reprise par Orange Actu le même jour. Aucun chiffre publié ; non chiffrable. Programme de décembre
+      2026 : hôpitaux ajoutés, toujours sans enveloppe.'
+- id: service-civique-obligatoire-un-mois
+  libelle: Service civique obligatoire d’un mois avant 25 ans
   domaine: jeunesse
   citation:
-    texte: mais également que chaque jeune puisse donner un mois de son temps lors d'un engagement civique, et ce, avant 25
-      ans.
-    url: https://www.franceinfo.fr/politique/gabriel-attal/je-veux-etre-le-president-qui-parlera-a-la-jeunesse-parce-qu-il-la-comprend-en-meeting-a-lyon-gabriel-attal-tente-de-relancer-sa-campagne-en-pleine-mobilisation-lyceenne_8231377.html
-    date: '2026-10-10'
-    support: presse (compte rendu du meeting de Lyon)
-  precision: vague
-  interpretation: 'Caractère obligatoire ou volontaire, indemnisation et encadrement non précisés (« puisse donner » suggère
-    un droit ouvert plutôt qu''une obligation).'
+    texte: Chaque jeune donne un mois de son temps aux autres ou à la collectivité avant ses 25 ans, par un service civique
+      obligatoire.
+    url: https://attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: partielle
+  interpretation: 'Obligation et durée désormais écrites. Indemnité non précisée : lue aux conditions du service civique existant,
+    comme pour Raphaël Glucksmann.'
+  chiffrable: true
+  nature: depense
+  effet_solde_primaire:
+    central: -0.5
+    bas: -0.99
+    haut: -0.08
+    montee_en_charge:
+      '2027': 0
+      '2028': 1
+      '2029': 1
+      '2030': 1
+      '2031': 1
+      '2032': 1
+  calcul:
+    formule: -classe * mois * cout_mensuel / 1e9
+    parametres:
+      classe:
+        valeur: 818565
+        bareme: classe_age_18_ans_2032
+        unite: jeunes par an
+      mois:
+        valeur: 1
+        unite: mois
+        source: https://attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes
+      cout_mensuel:
+        valeur: 604.98
+        bareme: service_civique_cout_mensuel_etat
+        unite: € par mois
+    explication: 'Une classe d''âge (818 565 jeunes) × un mois × 604,98 € (indemnité et tutorat du service civique) = 0,50
+      Md€ par an. Bas : coût doublé par l''encadrement et l''hébergement (convention). Haut : mois non indemnisé, tutorat
+      seul (100 € par jeune) : 0,08.'
+  confiance: faible
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Remplace engagement-civique-un-mois (non chiffrable en octobre faute d'obligation et de cadre) ; mêmes barèmes
+      que glucksmann-place-publique/service-civique-obligatoire.
+- id: annee-blanche-etat-operateurs
+  libelle: Année blanche en 2028 pour l'État et ses opérateurs, hors école et régalien (10 Md€ annoncés)
+  domaine: finances publiques
+  citation:
+    texte: Année blanche pour l’État et ses opérateurs (hors école et régalien) 10 Mds€
+    url: https://doc.attal.app/programme.pdf
+    date: '2026-12-02'
+    support: programme « Prenons un temps d’avance » (PDF, 72 pages, présenté le 2 décembre 2026), p. 21
+  precision: partielle
   chiffrable: false
-  raison_non_chiffrable: Ni caractère obligatoire, ni indemnisation, ni taux de participation annoncés ; coût compris entre
-    quasi nul (dispositif volontaire existant) et plusieurs centaines de millions d'euros (classe d'âge entière indemnisée).
+  raison_non_chiffrable: 'Levier identifiable, mais sans effet par rapport à notre référence : aucune loi n''indexe les crédits
+    de l''État, et la référence ne leur prête aucune hausse automatique (chiffrage/REFERENCE.md, « Un gel promis coûte zéro
+    » pour le point d''indice). Les prestations sociales sont au contraire indexées par la loi : leur gel est compté (annee-blanche-2028).
+    Les 10 Md€ restent dans la borne haute de l''enveloppe.'
+  sens_probable: economie
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: creches-90000-places
+  libelle: Ouvrir 90 000 places de crèche en cinq ans
+  domaine: politique familiale
+  citation:
+    texte: Gabriel Attal veut former 200 000 professionnels de la petite enfance d'ici 2030 et ouvrir 90 000 places en crèche
+      en cinq ans.
+    url: https://attalpresident.fr/programme/mesures/former-200000-professionnels-petite-enfance
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  interpretation: 'Places nouvelles, sans gratuité annoncée : la participation des familles est maintenue. Le livret garde
+    d''enfant est un emprunt auprès des épargnants : il finance la trésorerie, pas la dépense publique, qui reste comptée.'
+  chiffrable: true
+  nature: depense
+  effet_solde_primaire:
+    central: -1.56
+    bas: -2.83
+    haut: -1.18
+    montee_en_charge:
+      '2027': 0
+      '2028': 0.2
+      '2029': 0.4
+      '2030': 0.6
+      '2031': 0.8
+      '2032': 1
+  calcul:
+    formule: -places / 500000 * ((fonctionnement - economie_cmg) * f21 + investissement / 5 * f16)
+    parametres:
+      places:
+        valeur: 90000
+        unite: places
+        source: https://attalpresident.fr/programme/mesures/former-200000-professionnels-petite-enfance
+      fonctionnement:
+        valeur: 4.3
+        unite: Md€ par an pour 500 000 places (vers 2021), participation des familles déduite
+        source: https://web.archive.org/web/20220404165131/https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/creer-un-service-public-de-la-petite-enfance-et-ouvrir-500-000-places-en-creche/
+      economie_cmg:
+        valeur: 2.25
+        unite: Md€ par an pour 500 000 places
+        source: https://web.archive.org/web/20220404165131/https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/creer-un-service-public-de-la-petite-enfance-et-ouvrir-500-000-places-en-creche/
+        note: complément de mode de garde évité
+      investissement:
+        valeur: 17.5
+        unite: Md€ sur cinq ans pour 500 000 places (coûts de 2016)
+        source: https://web.archive.org/web/20220404165131/https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/creer-un-service-public-de-la-petite-enfance-et-ouvrir-500-000-places-en-creche/
+        note: estimation médiane (11 à 24 Md€)
+      f21:
+        valeur: 1.4521
+        bareme: facteur_pib_2021_2032
+        unite: facteur 2021→2032
+      f16:
+        valeur: 1.6319
+        bareme: facteur_pib_2016_2032
+        unite: facteur 2016→2032
+    explication: 'Même méthode que la mesure équivalente de Jean-Luc Mélenchon (Institut Montaigne, 2022), ramenée à 90 000
+      places (× 0,18) et sans gratuité : fonctionnement (4,3 − 2,25) × 1,4521 = 2,98 Md€ et dernière tranche d''investissement
+      17,5 / 5 × 1,6319 = 5,71 Md€ pour 500 000 places, soit 1,56 Md€. Bas : gratuité (7,69 Md€ de fonctionnement) et investissement
+      haut (24 Md€) : 2,83. Haut : investissement bas (11 Md€) : 1,18.'
+  confiance: faible
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure nouvelle (programme de décembre 2026) ; paramètres identiques à ceux de melenchon-lfi/petite-enfance-500000-places,
+      hors gratuité.
+- id: retention-3000-places
+  libelle: Créer 3 000 places de rétention administrative en plus d’ici 2030
+  domaine: immigration
+  citation:
+    texte: Gabriel Attal veut créer 3 000 places de rétention supplémentaires d'ici 2030.
+    url: https://attalpresident.fr/programme/mesures/places-de-retention-3-000-en-plus-2030
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  interpretation: '« Supplémentaires » lu au sens propre : 3 000 places de plus que les 1 959 existantes en métropole (2 187
+    avec l''outre-mer). La loi de 2023 (LOPMI) vise déjà 3 000 places au total, objectif que le Sénat juge hors d''atteinte
+    avant fin 2030 : si la promesse n''est que cet objectif, elle ne coûte rien de plus (haut).'
+  chiffrable: true
+  nature: depense
+  effet_solde_primaire:
+    central: -0.45
+    bas: -0.7
+    haut: 0.0
+    montee_en_charge:
+      '2027': 0
+      '2028': 0.2
+      '2029': 0.5
+      '2030': 1
+      '2031': 1
+      '2032': 1
+  calcul:
+    formule: -places * cout_parc / parc * f / 1000
+    parametres:
+      places:
+        valeur: 3000
+        unite: places
+        source: https://attalpresident.fr/programme/mesures/places-de-retention-3-000-en-plus-2030
+      cout_parc:
+        valeur: 265
+        unite: M€ par an (2024)
+        source: https://www.senat.fr/fileadmin/cru-1758178896/Commissions/Finances/2025-2026/Controles/Essentiel_post_commission_controle_CRA.pdf
+        note: « coût direct annuel de la rétention administrative », personnels de police et de gendarmerie compris
+      parc:
+        valeur: 2187
+        unite: places (France entière, outre-mer compris)
+        source: https://www.senat.fr/fileadmin/cru-1758178896/Commissions/Finances/2025-2026/Controles/Essentiel_post_commission_controle_CRA.pdf
+        note: même périmètre que les 265 M€
+      f:
+        valeur: 1.2408
+        bareme: facteur_pib_2024_2032
+        unite: facteur 2024→2032
+    explication: '265 M€ par an pour 2 187 places (121 000 € par place, forces de l''ordre et investissement courant compris)
+      × 3 000 places × 1,2408 = 0,45 Md€. Construction (≈ 1 Md€ au coût de 350 M€ pour environ 1 040 places, Sénat, budget
+      2027, https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_post_commission_Immigration_PLF27.pdf)
+      achevée en 2030, hors régime de croisière. Bas : un quart de la construction encore à payer en 2032 : 0,70. Haut : objectif
+      déjà voté, 0.'
+  confiance: faible
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure nouvelle (programme de décembre 2026) ; rapport du Sénat relu (265 M€, 2 187 places).
+- id: assistants-medicaux-20000
+  libelle: Plus de 20 000 assistants médicaux
+  domaine: santé
+  citation:
+    texte: Plus de 20 000 assistants médicaux pour soulager les médecins de l’administratif
+    url: https://doc.attal.app/programme.pdf
+    date: '2026-12-02'
+    support: programme « Prenons un temps d’avance » (PDF, 72 pages, présenté le 2 décembre 2026), p. 48
+  precision: partielle
+  interpretation: Lu comme un total de 20 000 contrats aidés, contre environ 10 000 en 2026. Aide de l'assurance maladie au
+    médecin employeur, en régime stable (troisième année et suivantes).
+  chiffrable: true
+  nature: depense
+  effet_solde_primaire:
+    central: -0.22
+    bas: -0.44
+    haut: -0.11
+    montee_en_charge:
+      '2027': 0
+      '2028': 0.2
+      '2029': 0.4
+      '2030': 0.6
+      '2031': 0.8
+      '2032': 1
+  calcul:
+    formule: -(cible - existant) * aide / 1e9
+    parametres:
+      cible:
+        valeur: 20000
+        unite: assistants
+        source: https://doc.attal.app/programme.pdf
+      existant:
+        valeur: 10000
+        unite: assistants
+        source: https://www.macsf.fr/actualites/assistant-medical-emploi-formation-salaire
+        note: 9 304 contrats signés fin 2025 ; cible de 10 000 attendue en 2026
+      aide:
+        valeur: 22000
+        unite: € par an et par temps plein
+        source: https://www.caducee.net/upld/2024/12/2024-12_dispositif-assistants-medicaux_points-de-repere-55_assurance-maladie.pdf
+        note: 'convention médicale de juin 2024 : 38 000 € la première année, 28 000 € la deuxième, 22 000 € ensuite (davantage
+          pour les plus grosses patientèles)'
+    explication: '10 000 assistants de plus × 22 000 € par an = 0,22 Md€. Bas : 20 000 assistants en plus de l''existant (autre
+      lecture possible de « plus de 20 000 ») : 0,44. Haut : contrats à mi-temps (11 000 €) : 0,11. Consultations supplémentaires
+      remboursées non comptées.'
+  confiance: faible
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure nouvelle (programme de décembre 2026).
+- id: donations-petits-enfants
+  libelle: Aligner les donations aux petits-enfants sur celles aux enfants (100 000 € sans impôt par grand-parent)
+  domaine: fiscalité des ménages
+  citation:
+    texte: Chaque grand-parent pourra donner jusqu'à 100 000 euros sans impôt à chacun de ses petits-enfants.
+    url: https://attalpresident.fr/programme/mesures/faciliter-donations
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  interpretation: Abattement porté de 31 865 à 100 000 € tous les quinze ans ; petits-neveux et petites-nièces évoqués sans
+    montant.
+  chiffrable: false
+  raison_non_chiffrable: 'La part des petits-enfants dans les droits de donation (4,4 Md€ prévus en 2026) n''est pas publiée
+    : aucune base pour un montant central.'
+  sens_probable: cout
+  estimation_indicative:
+    central: -0.7
+    bas: -2.0
+    haut: -0.2
+    lecture: 'Convention : environ un huitième des droits de donation (4,4 Md€ en 2026, projetés à 5,3 Md€ en 2032). Bas :
+      donations avancées qui échappent ensuite aux droits de succession ; haut : effet limité aux donations existantes entre
+      31 865 et 100 000 €.'
+    sources:
+    - dmtg_rendement
+    - https://www.senat.fr/rap/l25-139-1/l25-139-1_mono.html
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: plus-value-immobiliere-deux-ans
+  libelle: Exonérer d'impôt les plus-values de vente de logements pendant deux ans
+  domaine: logement / fiscalité
+  citation:
+    texte: Gabriel Attal veut supprimer pendant deux ans l'impôt sur la plus-value lors de la vente d'un logement.
+    url: https://attalpresident.fr/programme/mesures/deux-ans-sans-impot-plus-value-immobiliere
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  chiffrable: false
+  raison_non_chiffrable: 'Mesure temporaire (deux ans) : effet nul en 2032, année de chiffrage. Elle coûterait en 2027-2029.'
+  sens_probable: neutre
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: garantie-loyers-universelle
+  libelle: L'État caution de tous les locataires (garantie Visale étendue)
+  domaine: logement
+  citation:
+    texte: Gabriel Attal veut que l'État se porte caution pour tous les locataires, en étendant à tous la garantie Visale,
+      aujourd'hui réservée à certains publics.
+    url: https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: Taux d'impayés pris en charge, taux de recouvrement, plafonds de loyer et financeur (État ou Action
+    Logement) non précisés.
   sens_probable: cout
   verification:
     statut: ok
-    par: veille-2026-10-11
-    date: '2026-10-11'
-    commentaire: Citation relue dans l'article franceinfo du 10 octobre 2026 (sous-chaîne exacte de la phrase). Source primaire
-      (discours) non publiée sur attalpresident.fr au 11 octobre 2026.
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: banque-nationale-logement
+  libelle: 'Banque nationale pour le logement : l''État copropriétaire pour réduire les mensualités'
+  domaine: logement
+  citation:
+    texte: Accéder à la propriété pour moins cher grâce à une Banque nationale pour le logement
+    url: https://doc.attal.app/programme.pdf
+    date: '2026-12-02'
+    support: programme « Prenons un temps d’avance » (PDF, 72 pages, présenté le 2 décembre 2026), p. 56
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: Ni dotation, ni nombre de logements, ni part achetée. L'achat de parts de logements est en principe
+    une opération financière, hors déficit, sauf perte ou loyer réduit.
+  sens_probable: incertain
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: outre-mer-plan-dix-ans
+  libelle: Plan d'investissement de dix ans pour les Outre-mer
+  domaine: outre-mer
+  citation:
+    texte: Gabriel Attal veut un plan d'investissement sur dix ans pour l'eau potable, le logement, les écoles, la santé et
+      le traitement des déchets.
+    url: https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: vague
+  chiffrable: false
+  raison_non_chiffrable: Aucun montant annoncé.
+  sens_probable: cout
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: internats-reconversions
+  libelle: 20 000 places d'internat d'excellence et 50 000 reconversions financées par an
+  domaine: éducation / formation
+  citation:
+    texte: chaque année, 50 000 actifs peu diplômés accompagnés
+    url: https://doc.attal.app/programme.pdf
+    date: '2026-12-02'
+    support: programme « Prenons un temps d’avance » (PDF, 72 pages, présenté le 2 décembre 2026), p. 60
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: Volumes annoncés, mais ni coût par place, ni rémunération pendant la formation, ni part des dispositifs
+    existants.
+  sens_probable: cout
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: sante-prevention-psychologues
+  libelle: Remboursement des psychologues, bilans de santé mentale et de fertilité, vaccination HPV obligatoire
+  domaine: santé
+  citation:
+    texte: un bilan auprès d’un professionnel au moins deux fois avant 18 ans
+    url: https://doc.attal.app/programme.pdf
+    date: '2026-12-02'
+    support: programme « Prenons un temps d’avance » (PDF, 72 pages, présenté le 2 décembre 2026), p. 48
+  precision: vague
+  chiffrable: false
+  raison_non_chiffrable: Taux de remboursement, nombre de séances et tarifs non précisés ; un remboursement partiel existe
+    déjà (Mon soutien psy).
+  sens_probable: cout
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: ase-allocations-famille-elargie
+  libelle: 'Aide sociale à l''enfance : allocations versées dès le placement, proches rémunérés'
+  domaine: enfance
+  citation:
+    texte: Cesser de verser les allocations familiales aux parents dès que leur enfant est placé, pour réallouer environ 500
+      millions d'euros par an à l'aide sociale à l'enfance.
+    url: https://attalpresident.fr/programme/mesures/allocations-familiales-versees-a-l-ase-des-le-placement
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: Transfert entre administrations (500 M€ des caisses d'allocations familiales vers les départements),
+    neutre sur le solde ; rémunération des proches accueillants sans barème annoncé.
+  sens_probable: neutre
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: repit-parents-solos
+  libelle: Droit au répit pour les parents seuls (heures de garde financées par la CAF)
+  domaine: politique familiale
+  citation:
+    texte: Des heures de garde en soirée, le week-end et en urgence pour les parents qui élèvent seuls leurs enfants.
+    url: https://attalpresident.fr/programme/mesures/droit-au-repit
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: Nombre d'heures, reste à charge et conditions de ressources non précisés.
+  sens_probable: cout
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: parlementaires-350-200
+  libelle: Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs
+  domaine: institutions
+  citation:
+    texte: Réduire le nombre de députés de 577 à 350 et celui des sénateurs de 348 à 200
+    url: https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: precise
+  chiffrable: false
+  raison_non_chiffrable: Le candidat annonce « plusieurs centaines de millions d'euros » par an sans calcul ; l'économie dépend
+    du sort des dotations fixes des deux assemblées, votées par elles-mêmes.
+  sens_probable: economie
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: reservistes-47000
+  libelle: Mobiliser 47 000 réservistes de police et de gendarmerie sur la voie publique
+  domaine: sécurité
+  citation:
+    texte: Mobiliser 47 000 réservistes de la police et de la gendarmerie en priorité sur la voie publique.
+    url: https://attalpresident.fr/programme/mesures/reservistes-police-gendarmerie-voie-publique
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: Emploi prioritaire de réservistes dont une grande partie est déjà engagée ; jours de mobilisation
+    non précisés.
+  sens_probable: cout
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: messmer-2-nucleaire
+  libelle: 'Plan Messmer II : électrification et nouveau nucléaire'
+  domaine: énergie
+  citation:
+    texte: Un plan Messmer II pour atteindre la neutralité carbone en 2050
+    url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: Part financée par l'État (prêts, contrats, subventions) non précisée ; les prêts à EDF sont des opérations
+    financières, hors déficit.
+  sens_probable: cout
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.
+- id: prix-planchers-agricoles
+  libelle: Prix planchers agricoles indexés sur les coûts de production
+  domaine: agriculture
+  citation:
+    texte: Des prix planchers indexés sur les coûts réels de production pour le lait, la viande et les céréales
+    url: https://attalpresident.fr/programme/mesures/prix-planchers-agricoles
+    date: consulté le 2026-12-30
+    support: site du candidat (fiche mesure du programme)
+  precision: partielle
+  chiffrable: false
+  raison_non_chiffrable: 'NON_BUDGETAIRE : obligation pesant sur les acheteurs, sans dépense publique annoncée.'
+  sens_probable: neutre
+  verification:
+    statut: ok
+    par: passe-programme-2026-12
+    date: '2026-12-30'
+    commentaire: Mesure ajoutée à la lecture du programme publié le 2 décembre 2026 ; citation relue dans la source.

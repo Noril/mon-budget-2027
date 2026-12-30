@@ -179,3 +179,14 @@ intégré aux programmes ; chaque point demande de lire la source primaire.
 - **Droit de référence.** PLF et PLFSS 2027 présentés en Conseil des ministres le 1er octobre 2026 (54 Md€ d'effort,
   déficit visé 5,0 %) : non votés, ils ne changent pas la référence (droit voté au 29 septembre 2026). À suivre :
   vote de l'Assemblée prévu le 17 novembre.
+
+## Passe Attal du 30 décembre 2026
+
+- Programme publié le 2 décembre 2026 (PDF de 72 pages, 224 fiches du site) lu en entier ; citations remplacées, formules rejouées, relecture
+  indépendante faite. Solde central 2032 : −39,65 → −73,68 Md€.
+- **Droit au brut** : la suppression de la CSG sur les 3 000 premiers euros de chaque salaire remplace la baisse de cotisation vieillesse de
+  juillet (−40,91 → −70,92). Le candidat annonce 40 Md€ ; son programme rattache ce montant tantôt à tous les salaires (fiche), tantôt aux
+  seuls salaires inférieurs à 3 000 € (PDF, p. 17 : −29,4 dans notre calcul, borne haute). À revoir si le candidat précise.
+- **150 Md€ d'économies** : règle 6 précisée pour les tableaux par poste (seules les lignes à levier identifiable comptent, 15,99 Md€).
+- Mesures ajoutées : défense à 3 % du PIB, crèches, rétention, assistants médicaux, service civique obligatoire ; plan IA étalé jusqu'en 2040.
+- Limites : la distribution des salaires est en équivalent temps plein ; la baisse induite de la prime d'activité n'est pas comptée.

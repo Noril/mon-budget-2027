@@ -1,6 +1,6 @@
 # Barèmes complémentaires : Gabriel Attal (Renaissance)
 
-Ce fichier recense les coûts unitaires et les paramètres dont le chiffrage du programme (`chiffrage/programmes/attal-renaissance.yaml`) avait besoin, et indique lesquels figurent désormais dans les barèmes communs (`chiffrage/baremes.yaml`). **Statut (état au 29 septembre 2026) : toutes les mesures du programme sont chiffrées ou classées non chiffrables ; aucune n'est en attente.** Les listes par domaine sont les recherches menées, avec des pistes de sources (ce ne sont pas des sources citées : chaque paramètre retenu porte sa propre source dans la mesure qui l'utilise) ; l'identifiant entre parenthèses ou après la flèche est celui de la mesure concernée. Un paramètre « non inscrit » est sourcé directement dans la mesure : il pourrait devenir un barème commun. Montants en Md€ courants, régime de croisière 2032, référence : législation au 1er janvier 2027 (`chiffrage/REFERENCE.md`).
+Ce fichier recense les coûts unitaires et les paramètres dont le chiffrage du programme (`chiffrage/programmes/attal-renaissance.yaml`) avait besoin, et indique lesquels figurent désormais dans les barèmes communs (`chiffrage/baremes.yaml`). **Statut (état au 30 décembre 2026, programme complet) : toutes les mesures du programme sont chiffrées ou classées non chiffrables ; aucune n'est en attente.** Les listes par domaine sont les recherches menées, avec des pistes de sources (ce ne sont pas des sources citées : chaque paramètre retenu porte sa propre source dans la mesure qui l'utilise) ; l'identifiant entre parenthèses ou après la flèche est celui de la mesure concernée. Un paramètre « non inscrit » est sourcé directement dans la mesure : il pourrait devenir un barème commun. Montants en Md€ courants, régime de croisière 2032, référence : législation au 1er janvier 2027 (`chiffrage/REFERENCE.md`).
 
 ## Prestations sociales et retraites
 - Coût d'un point de revalorisation, par prestation indexée : pensions de base et complémentaires, prestations familiales, aides au logement, RSA, prime d'activité, AAH, minimum vieillesse (DSS, PLFSS, CNAF). Inflation prévue 2028. → `annee-blanche-2028`
@@ -9,13 +9,11 @@ Ce fichier recense les coûts unitaires et les paramètres dont le chiffrage du 
 - Naissances annuelles (INSEE). → `capitalisation-1000-euros-naissance`
 
 ## Travail, prélèvements
-- Masse des cotisations salariales par tranche de salaire ; coût d'un point de cotisation salariale ; salariés au salaire médian (DSS, INSEE, Acoss). → `droit-au-brut-13e-mois`
+- CSG payée par les salariés du privé et du public (CCSS) et part de la masse salariale sous 3 000 € bruts par mois (déciles Insee ; une distribution des salaires mensuels réels, temps partiels compris, réduirait l'incertitude). → `droit-au-brut-csg-3000-euros`
 - Inventaire chiffré des hausses du coût du travail depuis 2024 : refonte des allègements généraux (LFSS 2025-2026), aides à l'apprentissage, JEI, autres. → `cout-travail-hausses-2024`
 - Rendement de la CVAE restant dû et calendrier de suppression en vigueur ; rendement des taxes créées depuis 2024 (contribution exceptionnelle sur les bénéfices des grandes entreprises, taxe sur les rachats d'actions…) et leur date d'extinction légale. → `cvae-suppression`, `taxes-dissolution-surtaxe-is`
 - Économie de la réforme d'assurance chômage de 2024 (Unédic, DG Trésor). → `assurance-chomage-5md`
 - Dépense d'indemnités journalières maladie. → `arrets-maladie`
-- Coût de l'exonération des heures supplémentaires (IR et cotisations) et effet d'un relèvement de plafond. → `heures-supplementaires-defiscalisation`
-- Coût des baisses d'IR ciblées (point de barème de la 1re/2e tranche). → `impots-classes-moyennes-2md`
 
 ## Fonction publique, collectivités, justice
 - Coût moyen chargé d'un ETP (État hors ministères sanctuarisés, fonction publique territoriale) ; coût d'une indemnité de départ volontaire. → `fonctionnaires-moins-100000`
