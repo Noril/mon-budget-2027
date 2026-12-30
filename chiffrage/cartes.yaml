@@ -155,14 +155,14 @@ cartes:
   - id: effectifs-publics
     personnage: directeur-budget
     levier: effectifs-publics
-    texte: "136 700 agents publics partent à la retraite chaque année. On en remplace moins, pour environ 100 000 postes en moins ?"
+    texte: "Environ 680 000 agents publics partiront à la retraite en cinq ans. On n'en remplace pas un sur sept, soit 100 000 postes en moins au total ?"
     gauche: {libelle: "Effectifs stables", option: stables, suite: effectifs-creations}
     droite: {libelle: "100 000 postes en moins", option: moins-100000, suite: effectifs-250000}
   - id: effectifs-250000
     suite_seulement: true
     personnage: economiste
     levier: effectifs-publics
-    texte: "Et ne remplacer que deux départs à la retraite sur trois, soit 250 000 postes en cinq ans ?"
+    texte: "Et aller jusqu'à un départ sur trois non remplacé, soit environ 250 000 postes en moins en cinq ans ?"
     gauche: {libelle: "Environ 100 000 postes", option: moins-100000}
     droite: {libelle: "250 000 postes en moins", option: moins-250000, suite: effectifs-400000}
   - id: effectifs-creations
@@ -176,7 +176,7 @@ cartes:
     suite_seulement: true
     personnage: economiste
     levier: effectifs-publics
-    texte: "Et aller jusqu'à plus de 400 000 postes en moins sur le quinquennat, en ne remplaçant pas les départs ?"
+    texte: "Et aller jusqu'à plus d'un départ sur deux non remplacé, soit 400 000 postes en moins en cinq ans ?"
     gauche: {libelle: "250 000 postes en moins", option: moins-250000}
     droite: {libelle: "400 000 postes en moins", option: moins-400000, suite: effectifs-800000}
   - id: effectifs-800000
