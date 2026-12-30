@@ -74,8 +74,11 @@ main{max-width:72rem;margin:0 auto;padding:0 16px}
 .bulletin a:hover,.bulletin a:focus-visible{transform:rotate(0) translateY(-4px)}
 .bulletin .nom{display:block;font-weight:700;font-size:1.02rem;line-height:1.25}
 .bulletin .parti{display:block;color:var(--muted);font-size:.84rem;line-height:1.3;margin:.15rem 0 .8rem}
-.bulletin .solde{display:block;margin-top:auto;font-family:var(--titre);font-weight:800;font-size:clamp(2.1rem,4.4vw,2.9rem);line-height:1;
-  padding-top:.7rem;border-top:1px solid var(--line)}
+.bulletin .sens{display:block;margin:auto -.9rem 0;padding:.4rem .4rem;font-weight:700;font-size:.92rem;line-height:1.2;
+  background:var(--line);color:var(--fg)}
+.bulletin .sens.neg{background:var(--neg);color:var(--card)}.bulletin .sens.pos{background:var(--pos);color:var(--card)}
+.bulletin .solde{display:block;font-family:var(--titre);font-weight:800;font-size:clamp(2.1rem,4.4vw,2.9rem);line-height:1;padding-top:.7rem}
+.bulletin .solde.neg{color:var(--neg)}.bulletin .solde.pos{color:var(--pos)}
 .bulletin .unite{display:block;color:var(--muted);font-size:.8rem;margin-top:.2rem}
 @media (prefers-reduced-motion:no-preference){
   .bulletin a{animation:tombe .7s cubic-bezier(.2,.8,.25,1) both;animation-delay:calc(var(--i) * 70ms)}
@@ -155,6 +158,10 @@ def effet_deficit(solde: float) -> tuple[str, str]:
     return "0", "sans effet net sur le déficit (2032)"
 
 
+# Bandeau des bulletins : le sens se lit au texte, à la flèche et au signe du montant, pas seulement à la couleur.
+SENS_DEFICIT = {"neg": "▲ Déficit en plus", "pos": "▼ Déficit en moins", "": "Déficit inchangé"}
+
+
 def urne() -> str:
     """Les programmes en bulletins, dans l'ordre alphabétique des noms, comme sur les panneaux électoraux."""
     fichier = RACINE / "data" / "chiffrage.json"
@@ -167,10 +174,12 @@ def urne() -> str:
         c = a["croisiere"]["central"]
         signe = "neg" if c < -0.05 else "pos" if c > 0.05 else ""
         r = ((i * 37) % 7 - 3) * 0.55
+        montant, prefixe, sens = effet_deficit(c)[0], {"neg": "+", "pos": "−"}.get(signe, ""), SENS_DEFICIT[signe]
         items.append(
             f'<li class="bulletin" style="--i:{i};--r:{r:.2f}deg"><a href="programme-{html.escape(a["id"])}.html">'
             f'<span class="nom">{html.escape(a["candidat"])}</span><span class="parti">{html.escape(a["parti"])}</span>'
-            f'<span class="solde {signe}">{effet_deficit(c)[0]}</span><span class="unite">{effet_deficit(c)[1]}</span></a></li>')
+            f'<span class="sens {signe}">{sens}</span><span class="solde {signe}">{prefixe}{montant}</span>'
+            '<span class="unite">Md€ par an en 2032</span></a></li>')
     colonnes = 4 if len(items) % 4 == 0 or len(items) % 3 else 3  # 9 bulletins : trois rangées de trois
     return f'<div class="urne"><ul class="bulletins" style="--colonnes:{colonnes}">{"".join(items)}</ul></div>'
 
