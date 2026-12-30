@@ -155,14 +155,14 @@ cartes:
   - id: effectifs-publics
     personnage: directeur-budget
     levier: effectifs-publics
-    texte: "136 700 agents publics partent à la retraite chaque année. On en remplace moins, pour environ 100 000 postes en moins ?"
+    texte: "Environ 680 000 agents publics partiront à la retraite en cinq ans. On n'en remplace pas un sur sept, soit 100 000 postes en moins au total ?"
     gauche: {libelle: "Effectifs stables", option: stables, suite: effectifs-creations}
     droite: {libelle: "100 000 postes en moins", option: moins-100000, suite: effectifs-250000}
   - id: effectifs-250000
     suite_seulement: true
     personnage: economiste
     levier: effectifs-publics
-    texte: "Et ne remplacer que deux départs à la retraite sur trois, soit 250 000 postes en cinq ans ?"
+    texte: "Et aller jusqu'à un départ sur trois non remplacé, soit environ 250 000 postes en moins en cinq ans ?"
     gauche: {libelle: "Environ 100 000 postes", option: moins-100000}
     droite: {libelle: "250 000 postes en moins", option: moins-250000, suite: effectifs-400000}
   - id: effectifs-creations
@@ -176,12 +176,12 @@ cartes:
     suite_seulement: true
     personnage: economiste
     levier: effectifs-publics
-    texte: "Et aller jusqu'à plus de 400 000 postes en moins sur le quinquennat, en ne remplaçant pas les départs ?"
+    texte: "Et aller jusqu'à plus d'un départ sur deux non remplacé, soit 400 000 postes en moins en cinq ans ?"
     gauche: {libelle: "250 000 postes en moins", option: moins-250000}
     droite: {libelle: "400 000 postes en moins", option: moins-400000, suite: effectifs-800000}
   - id: effectifs-800000
     suite_seulement: true
-    personnage: patronne-pme
+    personnage: directeur-budget
     levier: effectifs-publics
     texte: "Pourquoi pas ne remplacer aucun départ dans les fonctions administratives, soit 800 000 postes ?"
     gauche: {libelle: "400 000 postes", option: moins-400000}
@@ -255,7 +255,7 @@ cartes:
     droite: {libelle: "+3 Md€", valeur: 3, suite: securite-justice-plus}
   - id: securite-justice-plus
     suite_seulement: true
-    personnage: directeur-budget
+    personnage: maire-rural
     levier: securite-justice
     texte: "Et créer en plus 15 000 places en structures éducatives fermées pour les mineurs primo-délinquants ? Environ 9 Md€ par an au total."
     gauche: {libelle: "+3 Md€", valeur: 3}
@@ -321,7 +321,7 @@ cartes:
     droite: {libelle: "Hausse modérée", option: hausse-moderee, suite: successions-grands-heritages}
   - id: successions-grands-heritages
     suite_seulement: true
-    personnage: etudiante
+    personnage: syndicaliste
     levier: successions
     texte: "Plutôt créer de nouvelles tranches, très élevées, sur les plus grands héritages ?"
     gauche: {libelle: "Hausse modérée", option: hausse-moderee}
@@ -447,14 +447,14 @@ cartes:
     droite: {libelle: "0,7 % du revenu national", option: 0-7-pct}
   - id: aide-developpement-reduction
     suite_seulement: true
-    personnage: general
+    personnage: economiste
     levier: aide-developpement
     texte: "Certains estiment que l'aide au développement sert trop peu les intérêts de la France. On la réduit de 10 à 20 % ?"
     gauche: {libelle: "Niveau actuel", option: inchangee}
     droite: {libelle: "Réduire de 10 à 20 %", option: reduction, suite: aide-developpement-suppression}
   - id: aide-developpement-suppression
     suite_seulement: true
-    personnage: agriculteur
+    personnage: directeur-budget
     levier: aide-developpement
     texte: "Et la supprimer, Agence française de développement comprise ?"
     gauche: {libelle: "Réduire de 10 à 20 %", option: reduction}
@@ -498,7 +498,7 @@ cartes:
     droite: {libelle: "+10 % ciblés", option: indexation-hausse-ciblee, suite: point-indice-10-tous}
   - id: point-indice-10-tous
     suite_seulement: true
-    personnage: etudiante
+    personnage: medecin-hospitaliere
     levier: point-indice
     texte: "Pourquoi pas +10 % pour tous les agents, puis l'indexation ?"
     gauche: {libelle: "+10 % ciblés", option: indexation-hausse-ciblee}
@@ -520,7 +520,7 @@ cartes:
     droite: {libelle: "Économies sur les achats", option: achats-publics, suite: etat-audiovisuel}
   - id: etat-audiovisuel
     suite_seulement: true
-    personnage: patronne-pme
+    personnage: directeur-budget
     levier: agences-dotations
     texte: "Plutôt tailler dans les structures : privatiser l'audiovisuel public, supprimer des agences et des subventions ?"
     gauche: {libelle: "Achats publics seulement", option: achats-publics}
@@ -622,7 +622,7 @@ cartes:
     droite: {libelle: "Rétablir l'ISF", option: isf, suite: grands-patrimoines-plancher}
   - id: grands-patrimoines-plancher
     suite_seulement: true
-    personnage: militante-ecologiste
+    personnage: syndicaliste
     levier: grands-patrimoines
     texte: "Selon l'Institut des politiques publiques, les milliardaires paient en proportion moins d'impôts que les autres très hauts revenus. On ajoute un impôt plancher de 2 % sur leur patrimoine ?"
     gauche: {libelle: "ISF seul", option: isf}
@@ -637,7 +637,7 @@ cartes:
 
   # 22. Conditions des prestations
   - id: conditions-prestations
-    personnage: eurodeputee
+    personnage: directeur-budget
     levier: conditions-prestations
     texte: "Le RSA exige déjà cinq ans de séjour régulier des étrangers hors Union européenne. On étend cette condition aux autres aides ?"
     gauche: {libelle: "Conditions actuelles", option: inchangees, suite: prestations-ame}
@@ -651,14 +651,14 @@ cartes:
     droite: {libelle: "AME limitée à l'urgence", option: ame-urgence}
   - id: prestations-travail
     suite_seulement: true
-    personnage: agriculteur
+    personnage: patronne-pme
     levier: conditions-prestations
     texte: "Plutôt conditionner à cinq ans de travail en France, avec l'AME réduite à l'urgence ?"
     gauche: {libelle: "Cinq ans de résidence", option: cinq-ans-residence}
     droite: {libelle: "Cinq ans de travail", option: cinq-ans-travail, suite: prestations-nationalite}
   - id: prestations-nationalite
     suite_seulement: true
-    personnage: retraitee
+    personnage: eurodeputee
     levier: conditions-prestations
     texte: "Ou réserver les prestations non contributives aux Français et supprimer l'AME ?"
     gauche: {libelle: "Cinq ans de travail", option: cinq-ans-travail}
@@ -732,14 +732,14 @@ cartes:
 
   # 26. Revenus du capital
   - id: revenus-capital
-    personnage: etudiante
+    personnage: syndicaliste
     levier: revenus-capital
     texte: "Les dividendes sont imposés à 31,4 %, prélèvements sociaux compris. Est-ce assez, face aux hauts salaires ? On relève ce prélèvement de 3 points ?"
     gauche: {libelle: "Prélèvement à 31,4 %", option: pfu, suite: revenus-capital-bareme}
     droite: {libelle: "+3 points et taxe renforcée", option: pfu-plus-3, suite: revenus-capital-taxes}
   - id: revenus-capital-bareme
     suite_seulement: true
-    personnage: eurodeputee
+    personnage: economiste
     levier: revenus-capital
     texte: "Sans relever les taux, on peut imposer les revenus du capital au barème, comme les salaires."
     gauche: {libelle: "Prélèvement à 31,4 %", option: pfu}
