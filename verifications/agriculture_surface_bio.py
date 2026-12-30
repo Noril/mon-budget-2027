@@ -2,10 +2,11 @@
 
 from __future__ import annotations
 
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
+
 import duckdb
 
 from pipelines.commun import NORMALISE
-from verifications._arrondi import arrondi
 
 FICHIER = NORMALISE / "agencebio-surfaces-departement.parquet"
 FICHIER_COG = NORMALISE / "insee-cog-departements.parquet"
@@ -18,18 +19,24 @@ def _lignes(fichier) -> list[dict]:
     return [dict(zip(colonnes, ligne)) for ligne in curseur.fetchall()]
 
 
-def _nombre(valeur):
+def _nombre(valeur) -> Decimal | None:
+    """Décimal exact lu dans le texte de la source : en flottant, 2548,365 × 100 passe sous le demi."""
     try:
-        return float(valeur)
-    except (TypeError, ValueError):
+        d = Decimal(valeur)
+    except (TypeError, ValueError, InvalidOperation):
         return None
+    return d if d.is_finite() else None
+
+
+def arrondi(x: Decimal, decimales: int) -> float:
+    return float(x.quantize(Decimal(1).scaleb(-decimales), rounding=ROUND_HALF_UP))
 
 
 def calculer() -> list[dict]:
     cog = {l["DEP"]: l["LIBELLE"] for l in _lignes(FICHIER_COG)}
 
     resultat: list[dict] = []
-    totaux_france: dict[str, float] = {}
+    totaux_france: dict[str, Decimal] = {}
 
     for ligne in _lignes(FICHIER):
         surf = _nombre(ligne["surfbio"])
@@ -38,7 +45,7 @@ def calculer() -> list[dict]:
         periode = ligne["annee"]
         code_dep = ligne["codedepartement"]
 
-        totaux_france[periode] = totaux_france.get(periode, 0.0) + surf
+        totaux_france[periode] = totaux_france.get(periode, Decimal(0)) + surf
 
         libelle = cog.get(code_dep)
         if libelle is not None:
