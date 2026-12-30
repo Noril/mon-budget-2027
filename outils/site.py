@@ -276,7 +276,8 @@ question n'a que deux réponses, l'autre réponse vaut 0. Sur les curseurs (sant
 en proportion de l'écart.</li>
 <li><b>Score.</b> Moyenne de ces points sur les questions où le candidat a une position. Dans le jeu, seules comptent
 les questions des thèmes joués, un thème étoilé compte double et un candidat n'est classé que s'il a une position sur au
-moins {jeu.MIN_POSITIONS} questions jouées. Dans le simulateur, toutes les questions comptent, celles que vous n'avez
+moins {jeu.MIN_POSITIONS} questions jouées. Une question passée (« Je ne sais pas ») ne
+compte pas dans le score ; le budget y garde le droit actuel. Dans le simulateur, toutes les questions comptent, celles que vous n'avez
 pas modifiées au droit actuel.</li>
 <li><b>Exemple.</b> Sur quatre questions, vous êtes d'accord avec A et avec B sur deux d'entre elles. Sur les deux
 autres, A est à l'opposé de vous, B à une réponse près : A obtient 50 %, B 75 %. Être d'accord sur quelques points et à
@@ -369,7 +370,8 @@ dans le simulateur restent dans votre navigateur.</p>
 pages vues, le site d'où vient la visite, le pays, le type d'appareil et de navigateur. Une visite n'est pas suivie
 d'un jour à l'autre ni d'un site à l'autre, et ces mesures ne sont pas reliées aux parties du jeu.</p>
 <p>À la fin du jeu, vos choix sont enregistrés automatiquement, de façon anonyme, pour établir des statistiques sur
-chaque décision. Sont enregistrés uniquement : vos réponses aux décisions du jeu et le jour de la partie. Ne sont
+chaque décision. Sont enregistrés uniquement : vos réponses aux décisions du jeu (« Je ne
+sais pas » compris), les thèmes choisis, le nombre de cartes vues, la version du jeu et le jour de la partie. Ne sont
 enregistrés ni votre adresse IP, ni l'heure, ni aucun cookie ou identifiant : une partie enregistrée ne peut pas être
 reliée à une personne. Ces données ne sont pas publiées et ne sont ni vendues ni cédées. Elles sont hébergées dans
 l'Union européenne (base Postgres Neon). Les résultats des joueurs ne constituent pas un sondage et ne sont pas

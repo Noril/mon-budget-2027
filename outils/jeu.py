@@ -116,9 +116,10 @@ __THEME__
 .piste i{position:absolute;top:0;bottom:0;border-radius:4px;transition:all .35s}
 .piste b{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--muted)}
 .apercu{height:14px;font-size:.72rem;font-weight:700}
-#table{flex:1;display:flex;align-items:center;justify-content:center;position:relative;min-height:400px;margin-top:10px;touch-action:none}
-.carte{position:absolute;width:100%;max-width:380px;background:var(--card);border:1px solid var(--line);border-radius:4px;
+#table{flex:1 0 auto;display:flex;align-items:center;justify-content:center;position:relative;min-height:400px;margin-top:10px;touch-action:none}
+.carte{position:relative;width:100%;max-width:380px;background:var(--card);border:1px solid var(--line);border-radius:4px;
   box-shadow:0 8px 30px #0002;padding:18px 18px 22px;user-select:none;cursor:grab;will-change:transform}
+.passer{touch-action:manipulation}
 .carte.anim{transition:transform .3s ease,opacity .3s}
 .choix-haut{display:flex;justify-content:space-between;gap:8px;min-height:44px;font-weight:700;font-size:.95rem}
 .choix-haut span{opacity:0;transition:opacity .1s;max-width:48%}.choix-haut .d{text-align:right}
@@ -130,6 +131,8 @@ __THEME__
 .boutons button{font:inherit;font-weight:700;font-size:.85rem;padding:10px;border-radius:4px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
 __COMMUN_CSS__
 .impact{display:block;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.passer{display:block;width:100%;font:inherit;font-size:.85rem;margin-top:10px;padding:9px;border:1px dashed var(--line);border-radius:4px;background:none;color:var(--muted);cursor:pointer}
+.passer:hover{color:var(--fg);border-color:var(--muted)}.passer small{display:block;font-size:.75rem}
 .bas{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem;margin-top:10px}
 .bas a{color:var(--acc)}
 .fin h1{font-size:clamp(2.4rem,9vw,3.4rem);margin:.5em 0 .1em;display:inline-block}.fin .kpi{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
@@ -206,14 +209,15 @@ const JAUGES = [
   {id: "prel", ic: "🧾", nom: "Impôts", min: -120, max: 120, ref: 0, f: b => b.prel, u: " Md€"},
 ];
 let envoye = false, choix = {}, file = [], vues = 0, total = 0, historique = [], bases = 0, basesVues = 0;
+let passes = [];  // leviers des questions passées (« je ne sais pas ») : droit actuel dans le budget, hors proximité
 // état des thèmes : 0 exclu, 1 inclus, 2 favori (★, compte double) ; tous inclus par défaut
 let etatThemes = Object.fromEntries(C.themes.map(t => [t.id, 1]));
 const P = __PARAMS__;
 const themeDe = Object.fromEntries(C.themes.flatMap(t => t.leviers.map(l => [l, t.id])));
 const racines = () => C.cartes.filter(c => !c.suite_seulement && etatThemes[themeDe[c.levier]] > 0);
-// tous les leviers des thèmes choisis comptent, y compris ceux où le joueur a gardé le droit actuel (absents de choix)
+// tous les leviers des thèmes choisis comptent, y compris ceux où le joueur a gardé le droit actuel, sauf les questions passées
 const poidsJoues = () => Object.fromEntries(C.themes.filter(t => etatThemes[t.id] > 0)
-  .flatMap(t => t.leviers.map(l => [l, etatThemes[t.id] === 2 ? P.favori : 1])));
+  .flatMap(t => t.leviers.filter(l => !passes.includes(l)).map(l => [l, etatThemes[t.id] === 2 ? P.favori : 1])));
 const melanger = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const SUITES_PAR_BASE = __SUITES_PAR_BASE__;
 const app = document.getElementById("app");
@@ -251,7 +255,8 @@ function avec(carte, cote) { return {...choix, [carte.levier]: valeur(carte, cot
 
 function accueil() {
   app.innerHTML = `<div class="accueil"><div class="pile" aria-hidden="true"><span></span><span></span><span></span></div><h1>Le jeu du budget</h1>
-    <p>Vous venez d'être élu·e. Chaque carte pose une question débattue par les candidats. Glissez-la à gauche ou à droite.
+    <p>Vous venez d'être élu·e. Chaque carte pose une question débattue par les candidats. Glissez-la à gauche ou à droite,
+    ou répondez « Je ne sais pas ».
     Votre programme se construit au fil des cartes, et sa facture avec lui.</p>
     <h2 class="t-themes">Vos thèmes</h2>
     <p class="petit">Touchez un thème pour l'inclure ou l'exclure. Touchez-le une deuxième fois pour l'étoiler ★ : il comptera double pour trouver les candidats qui vous ressemblent.</p>
@@ -281,7 +286,7 @@ function majThemes() {
   go.disabled = !ok;
 }
 function demarrer() {
-  choix = {}; historique = []; vues = 0; envoye = false; basesVues = 0;
+  choix = {}; passes = []; historique = []; vues = 0; envoye = false; basesVues = 0;
   file = melanger(racines().map(c => c.id));
   total = bases = file.length;
   app.innerHTML = htmlTable();
@@ -299,7 +304,7 @@ function annuler() {
     app.innerHTML = htmlTable();
     document.getElementById("annuler").onclick = e => { e.preventDefault(); annuler(); };
   }
-  choix = h.choix; file = h.file; vues = h.vues; total = h.total; basesVues = h.basesVues; suivante();
+  choix = h.choix; passes = h.passes; file = h.file; vues = h.vues; total = h.total; basesVues = h.basesVues; suivante();
 }
 function suivante() {
   reinitGlossaire();
@@ -317,14 +322,15 @@ function suivante() {
     <div class="perso" aria-hidden="true">${esc(p.emoji)}</div><div class="nom" style="color:${esc(p.couleur)}">${esc(p.nom)}</div>
     <div class="texte">${annoter(carte.texte)}</div>
     <div class="boutons"><button id="bg">← ${esc(carte.gauche.libelle)}</button><button id="bd">${esc(carte.droite.libelle)} →</button></div>
-    <div class="impacts"><div>${impact(carte, "gauche")}</div><div>${impact(carte, "droite")}</div></div></div>`;
+    <div class="impacts"><div>${impact(carte, "gauche")}</div><div>${impact(carte, "droite")}</div></div>
+    <button class="passer" id="bp">Je ne sais pas${carte.suite_seulement ? "<small>garder ma réponse précédente</small>" : ""}</button></div>`;
   const el = document.getElementById("carte"), g = el.querySelector(".g"), d = el.querySelector(".d");
   let x0 = null, dx = 0;
   const montrer = () => {
     g.style.opacity = dx < -20 ? Math.min(1, -dx / 90) : 0; d.style.opacity = dx > 20 ? Math.min(1, dx / 90) : 0;
     majJauges(dx < -20 ? avec(carte, "gauche") : dx > 20 ? avec(carte, "droite") : null);
   };
-  el.addEventListener("pointerdown", e => { if (e.target.tagName === "BUTTON" || e.target.closest(".gl")) return; x0 = e.clientX; el.setPointerCapture(e.pointerId); el.classList.remove("anim"); });
+  el.addEventListener("pointerdown", e => { if (e.target.closest("button, .gl")) return; x0 = e.clientX; el.setPointerCapture(e.pointerId); el.classList.remove("anim"); });
   el.addEventListener("pointermove", e => { if (x0 === null) return; dx = e.clientX - x0; el.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`; montrer(); });
   const lacher = () => { if (x0 === null) return; x0 = null;
     if (Math.abs(dx) > 90) decider(carte, dx < 0 ? "gauche" : "droite");
@@ -332,20 +338,36 @@ function suivante() {
   el.addEventListener("pointerup", lacher); el.addEventListener("pointercancel", lacher);
   document.getElementById("bg").onclick = () => decider(carte, "gauche");
   document.getElementById("bd").onclick = () => decider(carte, "droite");
+  document.getElementById("bp").onclick = () => passer(carte);
   const bg = document.getElementById("bg"), bd = document.getElementById("bd");
   for (const [b, c] of [[bg, "gauche"], [bd, "droite"]]) { b.onmouseenter = () => majJauges(avec(carte, c)); b.onmouseleave = () => majJauges(); }
 }
+function memoriser() { historique.push({choix: {...choix}, passes: [...passes], file: [...file], vues, total, basesVues}); }
+function avancer() {
+  if (!file.length || !C.cartes.find(c => c.id === file[0]).suite_seulement) basesVues++;
+  setTimeout(suivante, 260);
+}
+function passer(carte) {
+  if (document.getElementById("carte").dataset.jouee) return;
+  memoriser();
+  const el = document.getElementById("carte"); el.dataset.jouee = 1;
+  el.classList.add("anim"); el.style.transform = "translateY(60px)"; el.style.opacity = 0;
+  // carte de précision : la réponse déjà donnée sur ce levier est gardée ; question de base : levier laissé au droit actuel
+  if (!carte.suite_seulement) passes.push(carte.levier);
+  file.shift(); vues++;
+  avancer();
+}
 function decider(carte, cote) {
-  historique.push({choix: {...choix}, file: [...file], vues, total, basesVues});
-  const el = document.getElementById("carte");
+  if (document.getElementById("carte").dataset.jouee) return;  // double clic pendant l'animation
+  memoriser();
+  const el = document.getElementById("carte"); el.dataset.jouee = 1;
   el.classList.add("anim"); el.style.transform = `translateX(${cote === "gauche" ? -600 : 600}px) rotate(${cote === "gauche" ? -30 : 30}deg)`; el.style.opacity = 0;
   choix[carte.levier] = valeur(carte, cote);
   file.shift(); vues++;
   // pas de plafond : couper les cartes de précision ferait disparaître les positions qu'elles seules permettent
   // d'atteindre ; la longueur se règle par le choix des thèmes
   const s = carte[cote].suite; if (s) { file.unshift(s); total++; }
-  if (!file.length || !C.cartes.find(c => c.id === file[0]).suite_seulement) basesVues++;
-  setTimeout(suivante, 260);
+  avancer();
 }
 document.addEventListener("keydown", e => {
   const el = document.getElementById("carte"); if (!el) return;
@@ -378,7 +400,8 @@ function themesJoues() {
   return Object.fromEntries(C.themes.filter(t => etatThemes[t.id] > 0).map(t => [t.id, etatThemes[t.id]]));
 }
 function lienResultat() {
-  return location.origin + location.pathname + "#r=" + encodeURIComponent(JSON.stringify(choix)) + "&t=" + encodeURIComponent(JSON.stringify(themesJoues()));
+  return location.origin + location.pathname + "#r=" + encodeURIComponent(JSON.stringify(choix)) + "&t=" + encodeURIComponent(JSON.stringify(themesJoues()))
+    + (passes.length ? "&p=" + encodeURIComponent(JSON.stringify(passes)) : "");
 }
 async function imageResultat(b, proches) {
   try { await Promise.all(['800 80px "Big Shoulders Display"', '700 30px Luciole', '400 30px Luciole'].map(f => document.fonts.load(f))); } catch (e) {}
@@ -396,7 +419,7 @@ async function imageResultat(b, proches) {
   x.fillStyle = "#1c2230"; x.font = `800 140px ${T}`; x.fillText(n, 96, 400);
   x.fillStyle = "#505a69"; x.font = `400 24px ${L}`; x.fillText(lib, 96, 448);
   x.fillText(`Dette publique en 2032 : ${fmt(b.dette, false)} % du PIB`, 96, 482);
-  x.fillStyle = "#1c2230"; x.font = `700 30px ${L}`; x.fillText("Candidats les plus proches", 700, 280);
+  x.fillStyle = "#1c2230"; x.font = `700 30px ${L}`; if (proches.length) x.fillText("Candidats les plus proches", 700, 280);
   proches.slice(0, 3).forEach((r, i) => {
     x.fillStyle = r.c.couleur; x.font = `700 30px ${L}`; x.fillText(r.c.nom, 700, 332 + i * 74);
     x.fillStyle = "#505a69"; x.font = `400 24px ${L}`; x.fillText(`${Math.round(r.pct)} % d'accord`, 700, 362 + i * 74);
@@ -415,6 +438,8 @@ function fin(partage = false) {
   const proches = D.candidats.map(c => ({c, ...accord(c, choix, poids)})).filter(r => r.n >= P.minPositions).sort((a, b) => b.pct - a.pct);
   const tj = themesJoues(), tous = Object.keys(tj).length === C.themes.length;
   const libThemes = C.themes.filter(t => t.id in tj).map(t => esc(t.nom) + (tj[t.id] === 2 ? " ★" : "")).join(", ");
+  const nbQ = C.themes.filter(t => t.id in tj).reduce((s, t) => s + t.leviers.length, 0), nbP = passes.length, nbR = nbQ - nbP;
+  const infoPasses = nbP ? `<p class="petit">${nbP} question${nbP > 1 ? "s" : ""} sur ${nbQ} sans réponse (« Je ne sais pas ») : le droit actuel y est conservé, sans compter dans la proximité avec les candidats.${proches.length && nbR < P.min ? " Avec si peu de réponses, cette proximité est fragile." : ""}</p>` : "";
   const lien = "simulateur.html#b=" + encodeURIComponent(JSON.stringify(choix));
   app.innerHTML = `<div class="fin">${partage ? `<p class="partage-recu">Voici le programme de quelqu'un qui a joué. <button class="principal" id="mien">Faire le mien</button></p>` : ""}
     <h1>${partage ? "Son programme" : "Votre programme"}</h1> <span class="tampon" aria-hidden="true">A voté</span>
@@ -424,8 +449,9 @@ function fin(partage = false) {
       ni identifiant (<a href="mentions-legales.html#donnees">détails</a>).</p>`}
     ${partage ? "" : `<div class="partager"><button class="principal" id="partager">Partager mon résultat</button><button id="copier">Copier le lien</button><button id="image">Télécharger l'image</button><span class="petit" id="msg-partage" role="status"></span></div>`}
     <h3>${partage ? "Ses mesures" : "Vos mesures"}</h3>${faits.length ? `<ul>${faits.map(f => `<li>${f.lib} <b class="${f.e < 0 ? "neg" : f.e > 0 ? "pos" : ""}">${fmt(f.e)} Md€</b></li>`).join("")}</ul>` : `<p class="petit">Aucun changement : le droit actuel est conservé.</p>`}
+    ${infoPasses}
     <h3>Les candidats les plus proches</h3>
-    <p class="petit">${tous ? "Tous les thèmes" : "Thèmes joués : " + libThemes}${Object.values(tj).includes(2) ? " (★ compte double)" : ""}.</p><ol>${proches.slice(0, 5).map(r => `<li><b style="color:${esc(r.c.couleur)}">${esc(r.c.nom)}</b><span class="barre-acc" style="width:${r.pct * .6}px"></span><span class="petit">${Math.round(r.pct)} % d'accord (${r.n} décisions)</span></li>`).join("")}</ol><p class="petit">Proximité sur les seules décisions budgétaires du jeu, pas sur l'ensemble des programmes : un programme se juge aussi sur ce qu'il change pour les gens, ses effets et sa faisabilité. <a href="methode.html#proximite">Comment est calculé ce pourcentage ?</a> · <a href="methode.html#criteres">Le coût n'est pas le seul critère</a>.</p>
+    <p class="petit">${tous ? "Tous les thèmes" : "Thèmes joués : " + libThemes}${Object.values(tj).includes(2) ? " (★ compte double)" : ""}.</p>${proches.length ? "" : `<p>Pas assez de réponses pour vous comparer aux candidats.</p>`}<ol>${proches.slice(0, 5).map(r => `<li><b style="color:${esc(r.c.couleur)}">${esc(r.c.nom)}</b><span class="barre-acc" style="width:${r.pct * .6}px"></span><span class="petit">${Math.round(r.pct)} % d'accord (${r.n} décisions)</span></li>`).join("")}</ol><p class="petit">Proximité sur les seules décisions budgétaires du jeu, pas sur l'ensemble des programmes : un programme se juge aussi sur ce qu'il change pour les gens, ses effets et sa faisabilité. <a href="methode.html#proximite">Comment est calculé ce pourcentage ?</a> · <a href="methode.html#criteres">Le coût n'est pas le seul critère</a>.</p>
     <h3>Positions par thème</h3>${htmlAxes(choix)}
     <h3>Dépenses et impôts</h3>${carte(b)}
     <p>${partage ? "" : `<button id="retour">↶ Revenir à la dernière carte</button>`}<button id="rejouer">${partage ? "Faire le mien" : "Rejouer"}</button><a class="bt" href="${lien}">Ajuster dans le simulateur détaillé</a></p>
@@ -436,7 +462,7 @@ function fin(partage = false) {
   if (!envoye) {  // enregistrement anonyme de la partie, une seule fois
     envoye = true;
     fetch("/api/resultat", {method: "POST", headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({choix, themes: themesJoues(), decisions: vues})}).catch(() => {});
+      body: JSON.stringify({choix, themes: themesJoues(), passes, decisions: vues})}).catch(() => {});
   }
   const msg = t => { document.getElementById("msg-partage").textContent = t; };
   const telecharger = blob => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "mon-budget-2027.png"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
@@ -459,11 +485,14 @@ function fin(partage = false) {
 function resultatPartage() {
   if (!location.hash.startsWith("#r=")) return false;
   try {
-    const [rc, rt] = location.hash.slice(3).split("&t=");
+    const [rc, ...reste] = location.hash.slice(3).split("&");
+    const param = k => reste.find(x => x.startsWith(k + "="))?.slice(k.length + 1), rt = param("t"), rp = param("p");
     const c = JSON.parse(decodeURIComponent(rc));
     let t = {}; try { t = rt ? JSON.parse(decodeURIComponent(rt)) : {}; } catch (e) { t = {}; }
     // thèmes absents d'un lien ancien : tous inclus ; valeurs inconnues ignorées
     etatThemes = Object.fromEntries(C.themes.map(x => [x.id, rt ? ([1, 2].includes(t[x.id]) ? t[x.id] : 0) : 1]));
+    let p = []; try { p = rp ? JSON.parse(decodeURIComponent(rp)) : []; } catch (e) { p = []; }
+    passes = Array.isArray(p) ? D.leviers.map(l => l.id).filter(i => p.includes(i) && !(i in c) && etatThemes[themeDe[i]] > 0) : [];
     choix = {};
     for (const l of D.leviers) {
       if (!(l.id in c)) continue;

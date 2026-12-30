@@ -24,7 +24,13 @@ function nettoyer(choix) {
     if (!l) continue;
     if (l.options ? l.options.includes(v) : typeof v === "number" && Number.isFinite(v) && v >= l.min && v <= l.max) propre[id] = v;
   }
-  return Object.keys(propre).length ? propre : null;
+  return propre;
+}
+
+function nettoyerPasses(passes, choix) {
+  // questions passées (« je ne sais pas ») : leviers connus, sans réponse par ailleurs, sans doublon
+  if (!Array.isArray(passes)) return [];
+  return Object.keys(LEVIERS).filter(id => passes.includes(id) && !(id in choix));
 }
 
 function nettoyerThemes(themes) {
@@ -57,16 +63,17 @@ export default async function handler(req, res) {
   const corps = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   if (JSON.stringify(corps).length > 4000) return res.status(400).json({ erreur: "requête refusée" });
   const choix = nettoyer(corps.choix);
-  if (!choix || Object.keys(choix).length < 10) return res.status(400).json({ erreur: "partie incomplète" });
+  const passes = nettoyerPasses(corps.passes, choix || {});
+  if (!choix || Object.keys(choix).length + passes.length < 10) return res.status(400).json({ erreur: "partie incomplète" });
   const themes = nettoyerThemes(corps.themes);
   const decisions = Number.isInteger(corps.decisions) && corps.decisions > 0 && corps.decisions <= 200 ? corps.decisions : null;
   try {
     await sql(`CREATE TABLE IF NOT EXISTS parties (id BIGSERIAL PRIMARY KEY, jour DATE NOT NULL DEFAULT CURRENT_DATE,
       version TEXT NOT NULL, choix JSONB NOT NULL)`, []);
-    // colonnes ajoutées avec le choix des thèmes (parties antérieures : NULL)
-    await sql("ALTER TABLE parties ADD COLUMN IF NOT EXISTS themes JSONB, ADD COLUMN IF NOT EXISTS decisions INTEGER", []);
-    await sql("INSERT INTO parties (version, choix, themes, decisions) VALUES ($1, $2, $3, $4)",
-      [VERSION, JSON.stringify(choix), JSON.stringify(themes), decisions]);
+    // colonnes ajoutées avec le choix des thèmes, puis avec « je ne sais pas » (parties antérieures : NULL)
+    await sql("ALTER TABLE parties ADD COLUMN IF NOT EXISTS themes JSONB, ADD COLUMN IF NOT EXISTS decisions INTEGER, ADD COLUMN IF NOT EXISTS passes JSONB", []);
+    await sql("INSERT INTO parties (version, choix, themes, decisions, passes) VALUES ($1, $2, $3, $4, $5)",
+      [VERSION, JSON.stringify(choix), JSON.stringify(themes), decisions, JSON.stringify(passes)]);
     return res.status(204).end();
   } catch (e) {
     return res.status(500).json({ erreur: "enregistrement impossible" });

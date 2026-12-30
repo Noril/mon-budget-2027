@@ -10,7 +10,7 @@
 
 Les parties antérieures au choix des thèmes (version sans suffixe « -themes ») ont joué toutes les questions ; leurs
 colonnes themes et decisions sont vides. Les répartitions par levier ne comptent que les parties qui ont vu
-le levier : une question d'un thème non choisi n'est pas « non vue » mais hors partie.
+le levier et y ont répondu (« je ne sais pas » est compté à part) : une question d'un thème non choisi n'est pas « non vue » mais hors partie.
 
 Échantillon auto-sélectionné (les joueurs du site) : ce ne sont pas des sondages, à ne jamais présenter comme
 l'opinion des Français (loi n° 77-808 du 19 juillet 1977 relative aux sondages).
@@ -56,10 +56,11 @@ def parties(version: str | None = None) -> list[dict]:
     # la table est créée par la fonction du site à la première partie enregistrée ; on la crée ici si besoin
     sql("""CREATE TABLE IF NOT EXISTS parties (id BIGSERIAL PRIMARY KEY, jour DATE NOT NULL DEFAULT CURRENT_DATE,
         version TEXT NOT NULL, choix JSONB NOT NULL)""")
-    sql("ALTER TABLE parties ADD COLUMN IF NOT EXISTS themes JSONB, ADD COLUMN IF NOT EXISTS decisions INTEGER")
+    sql("ALTER TABLE parties ADD COLUMN IF NOT EXISTS themes JSONB, ADD COLUMN IF NOT EXISTS decisions INTEGER, "
+        "ADD COLUMN IF NOT EXISTS passes JSONB")
     if version:
-        return sql("SELECT version, choix, themes, decisions FROM parties WHERE version = $1", [version])
-    return sql("SELECT version, choix, themes, decisions FROM parties")
+        return sql("SELECT version, choix, themes, decisions, passes FROM parties WHERE version = $1", [version])
+    return sql("SELECT version, choix, themes, decisions, passes FROM parties")
 
 
 def avec_themes(p: dict) -> bool:
@@ -81,12 +82,15 @@ def repartition(version: str | None = None) -> None:
         return
     for id_levier, (question, options) in libelles().items():
         vues = [p for p in lignes if id_levier in p["choix"]]
-        if not vues:
+        passees = sum(id_levier in (p.get("passes") or []) for p in lignes)
+        if not vues and not passees:
             continue
         valeurs = Counter(str(p["choix"][id_levier]) for p in vues)
         print(f"{question}  ({len(vues)} parties)")
         for v, k in valeurs.most_common():
             print(f"  {100 * k / len(vues):5.1f} %  {options.get(v, v)}")
+        if passees:
+            print(f"  « Je ne sais pas » : {passees} parties, en plus des réponses ci-dessus")
         print()
 
 
